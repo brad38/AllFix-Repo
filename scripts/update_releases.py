@@ -5,6 +5,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -302,7 +303,12 @@ def collect(root, catalog, previews, transport, seed=False):
     # Keep old content-addressed shards available to clients with an older manifest.
     expired = time.time() - 7 * 86400
     for path in (root / "release-history").glob("*.json"):
-        if path.stem not in active and path.stat().st_mtime < expired:
+        if path.stem in active:
+            continue
+        commit_time = subprocess.run(
+            ["git", "log", "-1", "--format=%ct", "--", str(path.relative_to(root))],
+            cwd=root, capture_output=True, text=True, check=False).stdout.strip()
+        if commit_time.isdecimal() and int(commit_time) < expired:
             path.unlink()
 
 
@@ -348,6 +354,7 @@ def main():
     parser.add_argument("--http-cache", type=Path)
     parser.add_argument("--seed", action="store_true", help="Generate an honest pending snapshot without calling project APIs")
     parser.add_argument("--validate", action="store_true")
+    parser.add_argument("--allow-pending-catalog", action="store_true")
     args = parser.parse_args()
     root = args.root
     catalog = (root / "catalog.json").read_bytes().replace(b"\r\n", b"\n")
@@ -355,7 +362,16 @@ def main():
     if any(not isinstance(ref, str) or not REF.fullmatch(ref) for ref in refs):
         parser.error("Invalid preview ref")
     if args.validate:
-        validate(index_path(root, ""), source_map(json.loads(catalog)), None, fingerprint(catalog), root)
+        path = index_path(root, "")
+        current = read(path, {})
+        if args.allow_pending_catalog and not current:
+            print("Release index has not been published.")
+            return
+        if args.allow_pending_catalog and current["catalog_sha256"] != fingerprint(catalog):
+            print("Release metadata is pending for this catalog revision.")
+            validate(path, current["projects"], None, current["catalog_sha256"], root)
+        else:
+            validate(path, source_map(json.loads(catalog)), None, fingerprint(catalog), root)
         for ref in refs:
             path = index_path(root, ref)
             index = read(path)
