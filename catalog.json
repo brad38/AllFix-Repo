@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "catalog_version": "2026-11-28-fighting-ports",
+  "catalog_version": "2026-11-28-getall-additions",
   "language": "pt-BR",
   "requirements_file": "requirements.json",
   "about_file": "about.json",
@@ -1841,8 +1841,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -2253,8 +2253,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         },
         {
@@ -2273,8 +2273,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         },
         {
@@ -2293,8 +2293,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -3856,8 +3856,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         },
         {
@@ -3876,8 +3876,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -3910,8 +3910,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -4114,8 +4114,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         },
         {
@@ -4134,8 +4134,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -4508,8 +4508,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -4542,8 +4542,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -4576,8 +4576,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial."
           }
         }
       ],
@@ -4610,8 +4610,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Na primeira abertura, selecione a pasta game no launcher oficial."
           }
         }
       ],
@@ -4712,8 +4712,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Este perfil usa a edição americana; as edições europeias continuam em prévia no upstream."
           }
         }
       ],
@@ -4746,8 +4746,8 @@
           "eligibility": {
             "classification": "functional_with_limitations",
             "reviewed_at": "2026-11-28",
-            "automation_availability": "temporarily_unavailable",
-            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+            "automation_availability": "available_contract",
+            "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Este perfil usa a edição americana; as edições europeias continuam em prévia no upstream."
           }
         }
       ],

@@ -19,6 +19,7 @@ on:
     branches:
       - 'work/catalog-eligibility-*'
       - 'work/catalog-release-index'
+      - work/catalog-addon-additions-20261128
   workflow_dispatch:
 
 permissions:

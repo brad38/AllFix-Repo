@@ -2,7 +2,7 @@
 
 Fonte: https://github.com/brad38/AllFix-Repo
 
-A revisão de 27/11/2026 contém **108 jogos e 137 projetos ativos**, a partir de 110 jogos e 148 projetos. Os 11 projetos retirados ficam em um registro separado para reavaliação. Não existe meta artificial de quantidade.
+A revisão atual de 28/11/2026 contém **122 jogos e 152 projetos ativos**. Os 11 projetos arquivados permanecem no registro separado para reavaliação. Esta continuação acrescenta os [contratos GetAll dos 15 projetos novos](docs/audits/catalog-additions-20261128/INTEGRACOES.md), preservando IDs, datas e evidências upstream.
 
 O catálogo oferece ports e recompilações que permitem jogar e possuem fonte ou distribuição oficial verificável. A funcionalidade upstream é independente da disponibilidade ou homologação do GetAll. Um projeto funcional pode permanecer com instalação automática temporariamente indisponível.
 
