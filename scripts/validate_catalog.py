@@ -24,6 +24,7 @@ ALLOWED_PLATFORM_GROUPS = frozenset({
     "Android", "Arcade", "Game Boy Advance", "GameCube", "Nintendo 64",
     "Nintendo Switch", "Nintendo Switch 2", "PlayStation 1",
     "PlayStation 2", "PlayStation 3", "PlayStation 4", "PlayStation 5",
+    "PlayStation Portable",
     "SEGA Dreamcast", "SEGA Mega Drive", "SNES", "Wii", "Wii U",
     "Xbox 360", "Xbox Original",
 })
@@ -38,6 +39,15 @@ EDITION_CORRECTIONS = {
     ("dead-rising-2-case-west-xenon-recomp", "dead-rising-2-case-zero-case-west", "dead-rising-2-case-west"),
     ("sonic-1-forever", "sonic-the-hedgehog-1-2-2013", "sonic-the-hedgehog-2013"),
     ("sonic-2-absolute", "sonic-the-hedgehog-1-2-2013", "sonic-the-hedgehog-2-2013"),
+}
+
+
+# This launcher builds independent Windows games from different original discs.
+SHARED_GAME_REPOSITORIES = {
+    "drummingbird1/gow-psp-recomp": {
+        ("god-of-war-chains-of-olympus", "gow-psp-recomp-chains-of-olympus"),
+        ("god-of-war-ghost-of-sparta", "gow-psp-recomp-ghost-of-sparta"),
+    },
 }
 
 
@@ -140,6 +150,12 @@ def validate_archival_history(catalog: dict, excluded: dict, base: dict,
 
 
 
+def validate_repository_associations(repositories: dict[str, set[tuple[str, str]]]) -> None:
+    for repository, identities in repositories.items():
+        require(len(identities) == 1 or identities == SHARED_GAME_REPOSITORIES.get(repository),
+                f"Repositório GitHub repetido: {repository}")
+
+
 def validate(require_dates: bool = False, compare_with: str | None = None) -> None:
     catalog = load("catalog.json")
     requirements = load("requirements.json")
@@ -159,7 +175,7 @@ def validate(require_dates: bool = False, compare_with: str | None = None) -> No
 
     game_ids: set[str] = set()
     project_to_game: dict[str, str] = {}
-    repositories: set[str] = set()
+    repositories: dict[str, set[tuple[str, str]]] = {}
 
     for game in games:
         require(isinstance(game, dict), "Jogo deve ser objeto")
@@ -194,9 +210,7 @@ def validate(require_dates: bool = False, compare_with: str | None = None) -> No
                 repo_name = source.get("github_repository")
                 require(isinstance(repo_name, str) and "/" in repo_name,
                         f"{pid}: github_repository inválido")
-                require(repo_name.casefold() not in repositories,
-                        f"Repositório GitHub repetido: {repo_name}")
-                repositories.add(repo_name.casefold())
+                repositories.setdefault(repo_name.casefold(), set()).add((gid, pid))
                 releases_url = source.get("releases_url")
                 require(releases_url is None or valid_url(releases_url),
                         f"{pid}: releases_url inválida")
@@ -208,6 +222,7 @@ def validate(require_dates: bool = False, compare_with: str | None = None) -> No
             require(isinstance(windows.get("installation_enabled"), bool),
                     f"{pid}: installation_enabled deve ser booleano")
 
+    validate_repository_associations(repositories)
     expected_projects = set(project_to_game)
     require(set(requirements["projects"]) == expected_projects,
             "IDs de requirements.projects diferem dos IDs do catálogo")

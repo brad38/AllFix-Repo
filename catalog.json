@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "catalog_version": "2026-11-28-game-editions",
+  "catalog_version": "2026-11-28-fighting-ports",
   "language": "pt-BR",
   "requirements_file": "requirements.json",
   "about_file": "about.json",
@@ -1816,6 +1816,40 @@
       "added_at": "2026-11-22"
     },
     {
+      "id": "naruto-clash-of-ninja-2",
+      "title": "Naruto: Clash of Ninja 2",
+      "platform_group": "GameCube",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//f6e605e1-d91b-47d7-be0d-69139224e490.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "clashofninja-recomp-naruto2",
+          "source": {
+            "url": "https://github.com/mapleleafjack/ClashOfNinja-recomp",
+            "provider": "github",
+            "github_repository": "mapleleafjack/ClashOfNinja-recomp",
+            "releases_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases"
+          },
+          "fallback_name": "Clash of Ninja Recomp — Clash of Ninja 2",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2006-09-26",
+      "added_at": "2026-11-28"
+    },
+    {
       "id": "the-legend-of-zelda-a-link-to-the-past",
       "title": "The Legend of Zelda: A Link to the Past",
       "platform_group": "SNES",
@@ -2201,6 +2235,66 @@
             "reviewed_at": "2026-11-27",
             "automation_availability": "available_contract",
             "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente."
+          }
+        },
+        {
+          "id": "gow-native-pc-vnnc1",
+          "source": {
+            "url": "https://github.com/Vnnc1/gow-native-pc",
+            "provider": "github",
+            "github_repository": "Vnnc1/gow-native-pc",
+            "releases_url": "https://github.com/Vnnc1/gow-native-pc/releases"
+          },
+          "fallback_name": "God of War Native PC (Vnnc1)",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        },
+        {
+          "id": "tobiichi-port",
+          "source": {
+            "url": "https://github.com/YYOzcan/Tobiichi-Port",
+            "provider": "github",
+            "github_repository": "YYOzcan/Tobiichi-Port",
+            "releases_url": "https://github.com/YYOzcan/Tobiichi-Port/releases"
+          },
+          "fallback_name": "Tobiichi Port",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        },
+        {
+          "id": "god-of-war-pc-otavix",
+          "source": {
+            "url": "https://github.com/otavix010/god-of-war-pc",
+            "provider": "github",
+            "github_repository": "otavix010/god-of-war-pc",
+            "releases_url": "https://github.com/otavix010/god-of-war-pc/releases"
+          },
+          "fallback_name": "God of War — Otavix",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
           }
         }
       ],
@@ -3737,6 +3831,94 @@
       "added_at": "2026-11-23"
     },
     {
+      "id": "god-of-war-ascension",
+      "title": "God of War: Ascension",
+      "platform_group": "PlayStation 3",
+      "category": null,
+      "cover": "https://gamesdb-images.launchbox.gg/r2_2daaf852-3d13-4bc4-b8d0-458740942e7b.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "gow-ascension-pc-otavix",
+          "source": {
+            "url": "https://github.com/otavix010/gow-ascension-pc",
+            "provider": "github",
+            "github_repository": "otavix010/gow-ascension-pc",
+            "releases_url": "https://github.com/otavix010/gow-ascension-pc/releases"
+          },
+          "fallback_name": "God of War: Ascension — Otavix",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        },
+        {
+          "id": "gow-ascension-recomp",
+          "source": {
+            "url": "https://github.com/bc160201983/GoW-Ascension-Recomp",
+            "provider": "github",
+            "github_repository": "bc160201983/GoW-Ascension-Recomp",
+            "releases_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases"
+          },
+          "fallback_name": "GoW: Ascension Recomp",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2013-03-12",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "god-of-war-ii-hd",
+      "title": "God of War II HD",
+      "platform_group": "PlayStation 3",
+      "category": null,
+      "cover": "https://vgcollect.com/images/front-box-art/92949.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "gow2hd-windows",
+          "source": {
+            "url": "https://github.com/sethlikepie/Gow2HD-Windows",
+            "provider": "github",
+            "github_repository": "sethlikepie/Gow2HD-Windows",
+            "releases_url": "https://github.com/sethlikepie/Gow2HD-Windows/releases"
+          },
+          "fallback_name": "Gow2HD-Windows",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2010-11-02",
+      "added_at": "2026-11-28"
+    },
+    {
       "id": "gran-turismo-7",
       "title": "Gran Turismo 7",
       "platform_group": "PlayStation 4",
@@ -3905,6 +4087,60 @@
       ],
       "release_date": "2007-03-05",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "dragon-ball-z-budokai-tenkaichi-3",
+      "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+      "platform_group": "PlayStation 2",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//fe9979fa-0959-498a-849a-52577cdfa089.png",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "tenkaichi3decomp",
+          "source": {
+            "url": "https://github.com/z3xox/Tenkaichi3Decomp",
+            "provider": "github",
+            "github_repository": "z3xox/Tenkaichi3Decomp",
+            "releases_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases"
+          },
+          "fallback_name": "Tenkaichi3Decomp",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        },
+        {
+          "id": "bt3-recomp",
+          "source": {
+            "url": "https://github.com/z3xox/BT3-Recomp",
+            "provider": "github",
+            "github_repository": "z3xox/BT3-Recomp",
+            "releases_url": "https://github.com/z3xox/BT3-Recomp/releases"
+          },
+          "fallback_name": "BT3-Recomp",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2007-11-13",
+      "added_at": "2026-11-28"
     },
     {
       "id": "god-of-war-iii-remastered",
@@ -4247,6 +4483,142 @@
       "added_at": "2026-11-23"
     },
     {
+      "id": "dragon-ball-z-budokai-3-hd",
+      "title": "Dragon Ball Z: Budokai 3 HD",
+      "platform_group": "Xbox 360",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//31ac6700-a037-436d-94b0-834f69b52bc3.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "dbz-budokai-3-hd-collection",
+          "source": {
+            "url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection",
+            "provider": "github",
+            "github_repository": "novapowers0/DBZ-Budokai-3-HD-Collection",
+            "releases_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases"
+          },
+          "fallback_name": "DBZ Budokai 3 HD Collection",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2012-11-06",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "naruto-rise-of-a-ninja",
+      "title": "Naruto: Rise of a Ninja",
+      "platform_group": "Xbox 360",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//abb60e80-5178-40fe-bc4b-9d525edbdf75.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "naruto-rise-recomp",
+          "source": {
+            "url": "https://github.com/jorjbarbosa/naruto-rise-recomp",
+            "provider": "github",
+            "github_repository": "jorjbarbosa/naruto-rise-recomp",
+            "releases_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases"
+          },
+          "fallback_name": "Naruto: Rise of a Ninja Recomp",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2007-10-30",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "naruto-the-broken-bond",
+      "title": "Naruto: The Broken Bond",
+      "platform_group": "Xbox 360",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//54cd8932-bf39-47cb-9c47-abbc6b2a5dac.png",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "broken-bond-recomp",
+          "source": {
+            "url": "https://github.com/jorjbarbosa/broken-bond-recomp",
+            "provider": "github",
+            "github_repository": "jorjbarbosa/broken-bond-recomp",
+            "releases_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases"
+          },
+          "fallback_name": "Naruto: The Broken Bond Recomp",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2008-11-18",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "naruto-shippuden-ultimate-ninja-storm-generations",
+      "title": "Naruto Shippuden: Ultimate Ninja Storm Generations",
+      "platform_group": "Xbox 360",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//2028d3bd-ee39-4594-a661-16430bd8b2ef.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "naruto-storm-generations-port-nativo",
+          "source": {
+            "url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo",
+            "provider": "github",
+            "github_repository": "Masterllgod/naruto-storm-generations-port-nativo",
+            "releases_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases"
+          },
+          "fallback_name": "Naruto STORM Generations — Port Nativo",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2012-03-13",
+      "added_at": "2026-11-28"
+    },
+    {
       "id": "donkey-kong-bananza",
       "title": "Donkey Kong Bananza",
       "platform_group": "Nintendo Switch 2",
@@ -4313,6 +4685,74 @@
       ],
       "release_date": "2025-06-05",
       "added_at": "2026-11-23"
+    },
+    {
+      "id": "god-of-war-chains-of-olympus",
+      "title": "God of War: Chains of Olympus",
+      "platform_group": "PlayStation Portable",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//ffc00702-865d-492b-b85e-a9a6e75d4fff.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "gow-psp-recomp-chains-of-olympus",
+          "source": {
+            "url": "https://github.com/DrummingBird1/gow-psp-recomp",
+            "provider": "github",
+            "github_repository": "DrummingBird1/gow-psp-recomp",
+            "releases_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases"
+          },
+          "fallback_name": "GoW PSP Recomp — Chains of Olympus",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2008-03-04",
+      "added_at": "2026-11-28"
+    },
+    {
+      "id": "god-of-war-ghost-of-sparta",
+      "title": "God of War: Ghost of Sparta",
+      "platform_group": "PlayStation Portable",
+      "category": null,
+      "cover": "https://images.launchbox-app.com//de0a80d8-3ba6-4ee3-b28c-843deef070be.jpg",
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
+        {
+          "id": "gow-psp-recomp-ghost-of-sparta",
+          "source": {
+            "url": "https://github.com/DrummingBird1/gow-psp-recomp",
+            "provider": "github",
+            "github_repository": "DrummingBird1/gow-psp-recomp",
+            "releases_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases"
+          },
+          "fallback_name": "GoW PSP Recomp — Ghost of Sparta",
+          "windows": {
+            "installation_enabled": false
+          },
+          "added_at": "2026-11-28",
+          "eligibility": {
+            "classification": "functional_with_limitations",
+            "reviewed_at": "2026-11-28",
+            "automation_availability": "temporarily_unavailable",
+            "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente."
+          }
+        }
+      ],
+      "release_date": "2010-11-02",
+      "added_at": "2026-11-28"
     }
   ],
   "addons": [],

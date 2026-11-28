@@ -6,7 +6,9 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from eligibility_rules import validate_assessment, validate_registers
-from validate_catalog import validate_addition_history, validate_archival_history
+from validate_catalog import (
+    validate_addition_history, validate_archival_history, validate_repository_associations,
+)
 
 
 def reviewed():
@@ -118,6 +120,19 @@ class AdmissionTests(unittest.TestCase):
         after["games"][0]["projects"][0]["added_at"] = "2026-11-28"
         with self.assertRaisesRegex(ValueError, "data de inclusão"):
             validate_addition_history(after, before)
+
+    def test_shared_launcher_can_provide_two_independent_games(self):
+        psp = {
+            ("god-of-war-chains-of-olympus", "gow-psp-recomp-chains-of-olympus"),
+            ("god-of-war-ghost-of-sparta", "gow-psp-recomp-ghost-of-sparta"),
+        }
+        validate_repository_associations({"drummingbird1/gow-psp-recomp": psp})
+        with self.assertRaisesRegex(ValueError, "repetido"):
+            validate_repository_associations({"other/launcher": psp})
+        with self.assertRaisesRegex(ValueError, "repetido"):
+            validate_repository_associations({
+                "drummingbird1/gow-psp-recomp": psp | {("third-game", "third-port")}
+            })
 
     def test_existing_exclusion_cannot_be_dropped_or_reactivated_with_new_dates(self):
         previous = {"projects": {"port": {

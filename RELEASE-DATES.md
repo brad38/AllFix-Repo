@@ -122,6 +122,16 @@ As datas de inclusão vieram da primeira inclusão efetiva dos IDs no histórico
 | ssx-2012 | 2012-02-28 | [Referência](https://gamesdb.launchbox-app.com/games/details/12523) | Edição de Xbox 360. |
 | donkey-kong-bananza | 2025-07-17 | [Referência](https://www.nintendo.com/us/store/games/games-with-donkey-kong/) | Edição de Switch 2. |
 | mario-kart-world | 2025-06-05 | [Referência](https://www.nintendo.com/us/store/games/games-with-donkey-kong/) | Edição de Switch 2. |
+| dragon-ball-z-budokai-tenkaichi-3 | 2007-11-13 | [Referência](https://gamesdb.launchbox-app.com/games/details/6928-dragon-ball-z-budokai-tenkaichi-3) | Edição norte-americana de PS2, SLUS-21678. |
+| dragon-ball-z-budokai-3-hd | 2012-11-06 | [Referência](https://www.mobygames.com/game/77125/dragon-ball-z-budokai-hd-collection/) | Versão norte-americana da coletânea de Xbox 360. O port executa apenas Budokai 3 HD. |
+| naruto-rise-of-a-ninja | 2007-10-30 | [Referência](https://gamesdb.launchbox-app.com/games/details/16250) | Edição de Xbox 360. |
+| naruto-the-broken-bond | 2008-11-18 | [Referência](https://gamesdb.launchbox-app.com/games/details/16249) | Edição de Xbox 360. |
+| naruto-shippuden-ultimate-ninja-storm-generations | 2012-03-13 | [Referência](https://www.mobygames.com/game/108906/naruto-shippuden-ultimate-ninja-storm-generations/releases/xbox360/) | Edição norte-americana de Xbox 360. |
+| naruto-clash-of-ninja-2 | 2006-09-26 | [Referência](https://gamefaqs.gamespot.com/gamecube/919144-naruto-clash-of-ninja-2/data) | Edição norte-americana de GameCube usada pelo port, GNUEDA. |
+| god-of-war-ascension | 2013-03-12 | [Referência](https://gamesdb.launchbox-app.com/games/details/12909-god-of-war-ascension) | Lançamento norte-americano de PS3. |
+| god-of-war-ii-hd | 2010-11-02 | [Referência](https://blog.playstation.com/2010/10/20/god-of-war-collection-on-the-playstation-store-112/) | Lançamento digital individual norte-americano de PS3, NPUA80491. |
+| god-of-war-chains-of-olympus | 2008-03-04 | [Referência](https://blog.playstation.com/2008/03/04/god-of-war-chains-of-olympus-out-today/) | Lançamento norte-americano de PSP. |
+| god-of-war-ghost-of-sparta | 2010-11-02 | [Referência](https://blog.playstation.com/2010/08/02/god-of-war-ghost-of-sparta-official-release-date-and-pre-order-pack/) | Lançamento norte-americano de PSP. |
 
 
 ### Revisão de agrupamentos

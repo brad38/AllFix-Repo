@@ -7895,6 +7895,891 @@
         "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente.",
         "official_repository": "https://github.com/goliathret/EdgeOfTimeRecomp"
       }
+    },
+    "tenkaichi3decomp": {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, GPU com Vulkan, cerca de 4 GB livres. O autor recomenda CPU x86-64 intermediária recente. O projeto oferece OpenGL como alternativa quando Vulkan falha.",
+      "installation": "Extraia o ZIP oficial, abra Tenkaichi3Decomp-setup.exe e selecione sua ISO original norte-americana de PS2 sem modificações (SLUS-21678).",
+      "build": "Distribuição oficial com binário Windows. O repositório documenta a compilação do port a partir das fontes.",
+      "general": "O online está em desenvolvimento. Há relatos de falhas ao entrar em arenas em algumas configurações.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/blob/48d66c1f66fdcaf71428a06c9fa9eb036e994e2b/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/issues/290"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Extraia o ZIP oficial, abra Tenkaichi3Decomp-setup.exe e selecione sua ISO original norte-americana de PS2 sem modificações (SLUS-21678).",
+        "limitations_pt": [
+          "O online está em desenvolvimento. Há relatos de falhas ao entrar em arenas em algumas configurações."
+        ],
+        "evidence": [
+          {
+            "kind": "user_gameplay_report",
+            "url": "https://github.com/z3xox/Tenkaichi3Decomp/issues/290",
+            "observed": "O jogador relata que reproduz no próprio port os replays das lutas e pede exportação em vídeo. O upstream também registra partida em rede entre Windows e Linux.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/z3xox/Tenkaichi3Decomp"
+      }
+    },
+    "bt3-recomp": {
+      "game_id": "dragon-ball-z-budokai-tenkaichi-3",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/README.md",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, CPU SSE4.1, OpenGL 3.3 como mínimo informado, 8 GB de RAM e cerca de 6 GB de espaço.",
+      "installation": "Forneça sua ISO de PS2 dos EUA (SLUS-21678) ao build oficial do projeto. A saída Windows inicia pelo executável gerado.",
+      "build": "Build por scripts do autor com Visual Studio 2022 Build Tools e Clang, CMake, Ninja, Python e Git. A documentação oficial descreve a geração do pacote portátil.",
+      "general": "Os testes documentam cerca de 22 a 27 FPS em combate no Windows, falhas visuais e FMVs puladas. A disponibilidade de binário público foi verificada como ausente nesta revisão.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/README.md"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/scripts/build-windows.ps1"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/docs/BOTTLENECK-INVESTIGATION.md"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Forneça sua ISO de PS2 dos EUA (SLUS-21678) ao build oficial do projeto. A saída Windows inicia pelo executável gerado.",
+        "limitations_pt": [
+          "Os testes documentam cerca de 22 a 27 FPS em combate no Windows, falhas visuais e FMVs puladas. A disponibilidade de binário público foi verificada como ausente nesta revisão."
+        ],
+        "evidence": [
+          {
+            "kind": "maintainer_gameplay_report",
+            "url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/docs/BOTTLENECK-INVESTIGATION.md",
+            "observed": "O autor mede uma luta renderizada na janela no Windows com o modo gráfico padrão e documenta o desempenho e os problemas por subsistema.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/z3xox/BT3-Recomp"
+      }
+    },
+    "dbz-budokai-3-hd-collection": {
+      "game_id": "dragon-ball-z-budokai-3-hd",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1",
+      "verified_at": "2026-11-28",
+      "system": "Windows x64 com GPU e driver compatíveis com Direct3D 12. DLSS depende de placa compatível.",
+      "installation": "Abra dbz3.exe do ZIP oficial e forneça sua ISO completa de Xbox 360 ou a pasta DBZ3 com o executável e os dados US ou EU correspondentes.",
+      "build": "O ZIP Windows é distribuído pelo mantenedor. O kit de criação de mods é separado.",
+      "general": "O port executa Budokai 3 HD. Importar assets de outros jogos para mods é um recurso distinto. Modos Tag Team e online são beta.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/blob/550fe4575750a206a907230c198344617e90edb7/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/blob/550fe4575750a206a907230c198344617e90edb7/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/issues/83"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Abra dbz3.exe do ZIP oficial e forneça sua ISO completa de Xbox 360 ou a pasta DBZ3 com o executável e os dados US ou EU correspondentes.",
+        "limitations_pt": [
+          "O port executa Budokai 3 HD. Importar assets de outros jogos para mods é um recurso distinto. Modos Tag Team e online são beta."
+        ],
+        "evidence": [
+          {
+            "kind": "user_gameplay_report",
+            "url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/issues/83",
+            "observed": "Relato de partidas e da câmera durante o combate, com reprodução sem mods e confirmação posterior de que o comportamento foi resolvido na configuração da pessoa.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection"
+      }
+    },
+    "naruto-rise-recomp": {
+      "game_id": "naruto-rise-of-a-ninja",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
+      "verified_at": "2026-11-28",
+      "system": "Windows x64, GPU e driver com Direct3D 12 ou Vulkan. Controle SDL recomendado.",
+      "installation": "Use o ZIP Windows da beta oficial v0.4.2 e selecione a cópia própria de Xbox 360, como ISO ou pasta completa contendo default.xex e os dados do disco.",
+      "build": "A release v0.4.2-beta pertence à implementação ReXGlue. A branch atual foi reescrita com XenonRecomp e documenta compilação própria.",
+      "general": "Beta com relatos de falhas e elementos de cenário ausentes em algumas arenas.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/blob/dab93aa86be54e67b9bb214af236d946ac6579a3/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/blob/dab93aa86be54e67b9bb214af236d946ac6579a3/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/issues/112"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Use o ZIP Windows da beta oficial v0.4.2 e selecione a cópia própria de Xbox 360, como ISO ou pasta completa contendo default.xex e os dados do disco.",
+        "limitations_pt": [
+          "Beta com relatos de falhas e elementos de cenário ausentes em algumas arenas."
+        ],
+        "evidence": [
+          {
+            "kind": "gameplay_issue",
+            "url": "https://github.com/jorjbarbosa/naruto-rise-recomp/issues/112",
+            "observed": "O relato descreve objetos e shaders ausentes em arenas do modo luta, com contexto e capturas de partidas. O upstream documenta mundo aberto e lutas no Windows.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/jorjbarbosa/naruto-rise-recomp"
+      }
+    },
+    "broken-bond-recomp": {
+      "game_id": "naruto-the-broken-bond",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
+      "verified_at": "2026-11-28",
+      "system": "Windows x64, runtime Microsoft Visual C++ x64 e GPU Direct3D 12 ou Vulkan 1.2.",
+      "installation": "Extraia o ZIP oficial, execute broken_bond.exe e indique sua ISO ou a pasta completa do disco de Xbox 360 (Title ID 55530825, Media ID 09FFE047).",
+      "build": "O ZIP portátil contém o runtime. O build de fonte usa as ferramentas C++ do Visual Studio e o guia oficial.",
+      "general": "Beta. Há relatos de falhas em sessões, incluindo durante o treino de Rasengan. Preserve seus saves.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/blob/37b72e657c24022df8057f0cb1b718b81830c77a/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/blob/37b72e657c24022df8057f0cb1b718b81830c77a/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/issues/10"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Extraia o ZIP oficial, execute broken_bond.exe e indique sua ISO ou a pasta completa do disco de Xbox 360 (Title ID 55530825, Media ID 09FFE047).",
+        "limitations_pt": [
+          "Beta. Há relatos de falhas em sessões, incluindo durante o treino de Rasengan. Preserve seus saves."
+        ],
+        "evidence": [
+          {
+            "kind": "gameplay_issue",
+            "url": "https://github.com/jorjbarbosa/broken-bond-recomp/issues/10",
+            "observed": "O relato no Windows 11 mostra o treino de Rasengan com Jiraiya durante a campanha, acompanhado de imagens. O autor também descreve testes prolongados de lutas e exploração em Windows.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/jorjbarbosa/broken-bond-recomp"
+      }
+    },
+    "naruto-storm-generations-port-nativo": {
+      "game_id": "naruto-shippuden-ultimate-ninja-storm-generations",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, CPU com AVX, Vulkan 1.1, 4 GB de RAM.",
+      "installation": "Use o ZIP Windows x64 da tag v0.3.5, abra NarutoStormGenerations.exe e selecione a pasta extraída da sua cópia norte-americana de Xbox 360 (Title ID 4E4D0842).",
+      "build": "O port é de código fechado. O ZIP oficial v0.3.5 foi conferido pelo SHA-256 publicado e contém o executável Windows. A documentação atribui a recompilação a XenonRecomp.",
+      "general": "Há relatos de estalos no áudio, problemas com controle e travamento ao minimizar no Windows. As mudanças recentes do Android podem não estar no ZIP para PC. O código-fonte do port não é público.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/blob/9d8897e568f3f63a7ec0ce5a47657afa3a3b7a91/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/blob/9d8897e568f3f63a7ec0ce5a47657afa3a3b7a91/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/issues/32"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Use o ZIP Windows x64 da tag v0.3.5, abra NarutoStormGenerations.exe e selecione a pasta extraída da sua cópia norte-americana de Xbox 360 (Title ID 4E4D0842).",
+        "limitations_pt": [
+          "Há relatos de estalos no áudio, problemas com controle e travamento ao minimizar no Windows. As mudanças recentes do Android podem não estar no ZIP para PC."
+        ],
+        "evidence": [
+          {
+            "kind": "user_gameplay_report",
+            "url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/issues/32",
+            "observed": "A pessoa relata a sessão em PC, incluindo falhas de áudio, conexão de controle com o jogo rodando e bloqueio ao voltar de uma minimização. O projeto publica cenas de lutas e documenta o executável Windows.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo"
+      }
+    },
+    "clashofninja-recomp-naruto2": {
+      "game_id": "naruto-clash-of-ninja-2",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, conexão para baixar as ferramentas oficiais na primeira compilação e uma pasta sem espaços no caminho.",
+      "installation": "Abra NarutoLauncher, selecione Naruto: Clash of Ninja 2 e indique sua imagem GNUEDA. O launcher extrai o disco e compila o executável individual naruto2.",
+      "build": "O pacote Windows provisiona MinGW-w64 e ferramentas auxiliares. A documentação descreve também o build da versão naruto2 a partir da linha de comando.",
+      "general": "O upstream demonstrou uma partida reproduzível com entrada roteirizada. A cobertura dos outros modos e de sessões longas ainda é limitada.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/blob/6f112e0292ed6ac010852c73803b7f134c51e686/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/blob/6f112e0292ed6ac010852c73803b7f134c51e686/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/blob/6f112e0292ed6ac010852c73803b7f134c51e686/docs/RECOMPILATION.md#status"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Abra NarutoLauncher, selecione Naruto: Clash of Ninja 2 e indique sua imagem GNUEDA. O launcher extrai o disco e compila o executável individual naruto2.",
+        "limitations_pt": [
+          "O upstream demonstrou uma partida reproduzível com entrada roteirizada. A cobertura dos outros modos e de sessões longas ainda é limitada."
+        ],
+        "evidence": [
+          {
+            "kind": "maintainer_gameplay_report",
+            "url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/blob/6f112e0292ed6ac010852c73803b7f134c51e686/docs/RECOMPILATION.md#status",
+            "observed": "Registro upstream de entrada roteirizada em Single Player e partida Naruto contra Neji, com HUD e arena 3D, identificado pelo disco GNUEDA.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/mapleleafjack/ClashOfNinja-recomp"
+      }
+    },
+    "gow-ascension-pc-otavix": {
+      "game_id": "god-of-war-ascension",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, GPU Direct3D 12 e 16 GB de RAM. AVX2 recomendado. O modo compatível exige SSE4.2 e tem desempenho menor.",
+      "installation": "Forneça ao Otavix Launcher sua cópia em pasta de PS3 em uma edição listada na documentação, além do firmware oficial e da atualização 1.04 quando solicitados.",
+      "build": "A geração reproduzível usa o gerador do autor com Python e Visual Studio 2022 Build Tools com Clang. O launcher oferece o mesmo fluxo.",
+      "general": "Pode engasgar na compilação de shaders ou perder FPS em cenas com muitos efeitos. O port possui ajuste de limite a 60 FPS.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/otavix010/gow-ascension-pc/releases/tag/v2026.11.25"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Forneça ao Otavix Launcher sua cópia em pasta de PS3 em uma edição listada na documentação, além do firmware oficial e da atualização 1.04 quando solicitados.",
+        "limitations_pt": [
+          "Pode engasgar na compilação de shaders ou perder FPS em cenas com muitos efeitos. O port possui ajuste de limite a 60 FPS."
+        ],
+        "evidence": [
+          {
+            "kind": "documented_playthrough",
+            "url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md",
+            "observed": "O mantenedor registra campanha jogada do primeiro ao último capítulo no Windows em 08/11/2026, com motor 0.11.2, incluindo saves e vídeos.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/otavix010/gow-ascension-pc"
+      }
+    },
+    "gow-ascension-recomp": {
+      "game_id": "god-of-war-ascension",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64. O guia oficial lista as dependências do compilador para build a partir das fontes.",
+      "installation": "Use o pacote Windows v0.2.0 e selecione a ISO ou pasta de uma edição de disco compatível de PS3 (BCUS98232 ou BCES01741).",
+      "build": "A release documenta importação direta no launcher. Para compilar a partir das fontes, siga o guia do autor para a edição e o EBOOT compatíveis.",
+      "general": "Há relatos de queda de FPS em templos e engasgos na primeira compilação de shaders. Partidas online exigem a mesma região e o passe original.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/blob/f4f19dc05840222668e4469241ac9ecd9178c56f/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/blob/f4f19dc05840222668e4469241ac9ecd9178c56f/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/issues/43"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Use o pacote Windows v0.2.0 e selecione a ISO ou pasta de uma edição de disco compatível de PS3 (BCUS98232 ou BCES01741).",
+        "limitations_pt": [
+          "Há relatos de queda de FPS em templos e engasgos na primeira compilação de shaders. Partidas online exigem a mesma região e o passe original."
+        ],
+        "evidence": [
+          {
+            "kind": "user_gameplay_report",
+            "url": "https://github.com/bc160201983/GoW-Ascension-Recomp/issues/43",
+            "observed": "O usuário relata quedas de desempenho ao passar por uma porta quebrável no templo, depois de atravessar a área anterior, e fornece contexto da sessão de campanha.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/bc160201983/GoW-Ascension-Recomp"
+      }
+    },
+    "gow2hd-windows": {
+      "game_id": "god-of-war-ii-hd",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, CPU AVX2, GPU Direct3D 12 e cerca de 7,5 a 14 GB livres conforme a origem da mídia.",
+      "installation": "Forneça a versão PSN americana NPUA80491 v01.00, em pasta ou pacote próprio, e sua licença correspondente ou o executável já preparado na forma aceita pelo projeto.",
+      "build": "O launcher oficial baixa ferramentas verificadas e gera gow2hd.exe localmente. Existe build alternativo pelas fontes publicadas.",
+      "general": "Checkpoints foram testados em Rodes. Algumas cenas podem ter carregamento demorado e comportamentos ainda não testados em QTEs ou chefes.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/blob/2da08f3ccda5b7437d32db316171b75adba8a22c/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/blob/2da08f3ccda5b7437d32db316171b75adba8a22c/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/blob/2da08f3ccda5b7437d32db316171b75adba8a22c/README.md#known-issues"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Forneça a versão PSN americana NPUA80491 v01.00, em pasta ou pacote próprio, e sua licença correspondente ou o executável já preparado na forma aceita pelo projeto.",
+        "limitations_pt": [
+          "Checkpoints foram testados em Rodes. Algumas cenas podem ter carregamento demorado e comportamentos ainda não testados em QTEs ou chefes."
+        ],
+        "evidence": [
+          {
+            "kind": "maintainer_gameplay_report",
+            "url": "https://github.com/sethlikepie/Gow2HD-Windows/blob/2da08f3ccda5b7437d32db316171b75adba8a22c/README.md#known-issues",
+            "observed": "O autor descreve checkpoints salvos e carregados jogando em Rodes, e uma sessão com perda de música durante a sequência do Colosso, com áudio de combate preservado.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/sethlikepie/Gow2HD-Windows"
+      }
+    },
+    "gow-psp-recomp-chains-of-olympus": {
+      "game_id": "god-of-war-chains-of-olympus",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64 e GPU com Direct3D 12 ou Vulkan. O upstream estima 1,5 GB para ferramentas e ambos os jogos.",
+      "installation": "Abra o launcher oficial e indique sua imagem de Chains of Olympus (UCUS98653). A imagem europeia UCES00842 tem suporte em prévia.",
+      "build": "O launcher compila localmente o alvo COO a partir da sua mídia. A instalação pode ser feita apenas para este título.",
+      "general": "Preview. O autor documenta passagens automatizadas pelos níveis, mas ainda não homologou a campanha completa. Há relato de falha no segundo chefe em uma versão anterior.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/blob/104b38121f726f435307ef8c5a893fce663fcd47/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/blob/104b38121f726f435307ef8c5a893fce663fcd47/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/issues/54"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Abra o launcher oficial e indique sua imagem de Chains of Olympus (UCUS98653). A imagem europeia UCES00842 tem suporte em prévia.",
+        "limitations_pt": [
+          "Preview. O autor documenta passagens automatizadas pelos níveis, mas ainda não homologou a campanha completa. Há relato de falha no segundo chefe em uma versão anterior."
+        ],
+        "evidence": [
+          {
+            "kind": "gameplay_issue",
+            "url": "https://github.com/DrummingBird1/gow-psp-recomp/issues/54",
+            "observed": "Relato específico da v1.4.0 de Chains of Olympus durante a luta contra o segundo chefe, com arquivo de diagnóstico. A v1.6.0 documenta execução separada por edição.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/DrummingBird1/gow-psp-recomp"
+      }
+    },
+    "gow-psp-recomp-ghost-of-sparta": {
+      "game_id": "god-of-war-ghost-of-sparta",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64 e GPU com Direct3D 12 ou Vulkan. Cenas mais pesadas podem exigir o preset leve em CPUs antigas.",
+      "installation": "Abra o launcher e indique sua imagem de Ghost of Sparta (UCUS98737). As edições europeias UCES01401 e UCES01473 estão em prévia.",
+      "build": "O launcher oficial compila o alvo GOS. É possível instalar apenas este título.",
+      "general": "Preview. O rastreador registra cinemáticas lentas na v1.6.0 e problemas de progressão na batalha do vórtice em versões anteriores.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/blob/104b38121f726f435307ef8c5a893fce663fcd47/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/blob/104b38121f726f435307ef8c5a893fce663fcd47/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/issues/79"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Abra o launcher e indique sua imagem de Ghost of Sparta (UCUS98737). As edições europeias UCES01401 e UCES01473 estão em prévia.",
+        "limitations_pt": [
+          "Preview. O rastreador registra cinemáticas lentas na v1.6.0 e problemas de progressão na batalha do vórtice em versões anteriores."
+        ],
+        "evidence": [
+          {
+            "kind": "gameplay_issue",
+            "url": "https://github.com/DrummingBird1/gow-psp-recomp/issues/79",
+            "observed": "Relato de gameplay na v1.6.0 com FPS normal fora das cinemáticas e travamentos durante cortes, identificado como Ghost of Sparta. Há outros relatos de lutas e progressão.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/DrummingBird1/gow-psp-recomp"
+      }
+    },
+    "gow-native-pc-vnnc1": {
+      "game_id": "god-of-war-2005",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, GPU OpenGL 4.3 com suporte à barreira de textura, 8 GB de RAM (16 GB recomendados na compilação).",
+      "installation": "Use gow-native-pc-setup.exe ou o ZIP Windows e selecione a ISO própria NTSC-U SCUS-97399 ou edição compatível indicada no guia.",
+      "build": "O launcher oficial gera e compila o código a partir do disco. A versão 0.6.1 inclui um perfil PGO para o build.",
+      "general": "60 FPS depende da cena e do hardware. A versão 0.6.1 registra correções para falhas nas cinemáticas e minijogos.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/Vnnc1/gow-native-pc/blob/4152d910a67564436db94f4c1b23f7ec4afce9db/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/Vnnc1/gow-native-pc/blob/4152d910a67564436db94f4c1b23f7ec4afce9db/README.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/Vnnc1/gow-native-pc/issues/30"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Use gow-native-pc-setup.exe ou o ZIP Windows e selecione a ISO própria NTSC-U SCUS-97399 ou edição compatível indicada no guia.",
+        "limitations_pt": [
+          "60 FPS depende da cena e do hardware. A versão 0.6.1 registra correções para falhas nas cinemáticas e minijogos."
+        ],
+        "evidence": [
+          {
+            "kind": "gameplay_issue",
+            "url": "https://github.com/Vnnc1/gow-native-pc/issues/30",
+            "observed": "Relato detalhado de progressão pelo trecho Cliffs of Madness, com ação de alavanca e o problema de vídeo corrigido nas notas da v0.6.1.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/Vnnc1/gow-native-pc"
+      }
+    },
+    "tobiichi-port": {
+      "game_id": "god-of-war-2005",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/README.md",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64, CPU com AVX2, OpenGL 4.3, 8 GB de RAM (16 GB recomendados na compilação).",
+      "installation": "Use a imagem própria NTSC-U SCUS-97399. No Windows, rode o instalador de ferramentas e o script oficial de instalação incluído nas fontes.",
+      "build": "O procedimento documenta dependências, extração, geração C++ e compilação local pelo instalar.cmd. A página de releases estava vazia.",
+      "general": "A primeira compilação pode levar 30 a 90 minutos. A instalação das ferramentas do autor pode pedir privilégio de administrador.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/README.md"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/README.md#installation-on-windows"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/docs/ULTIMATE.md"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "Use a imagem própria NTSC-U SCUS-97399. No Windows, rode o instalador de ferramentas e o script oficial de instalação incluído nas fontes.",
+        "limitations_pt": [
+          "A primeira compilação pode levar 30 a 90 minutos. A instalação das ferramentas do autor pode pedir privilégio de administrador."
+        ],
+        "evidence": [
+          {
+            "kind": "maintainer_gameplay_report",
+            "url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/docs/ULTIMATE.md",
+            "observed": "O projeto documenta uma partida nova na seção do barco com entradas roteirizadas, tempo de amostra e medidas do runtime nativo. Também documenta o teste em partida de controles e ações do port.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/YYOzcan/Tobiichi-Port"
+      }
+    },
+    "god-of-war-pc-otavix": {
+      "game_id": "god-of-war-2005",
+      "verification_status": "documented_in_readme",
+      "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md",
+      "verified_at": "2026-11-28",
+      "system": "Windows 10 ou 11 x64 e GPU com OpenGL 3.3. Requer Visual Studio 2022 Build Tools com C++ e CMake. O gerador oferece SSE4 ou AVX2 conforme a CPU.",
+      "installation": "No Otavix Launcher, selecione a sua ISO NTSC-U SCUS-97399. O repositório também oferece o caminho gerar.cmd e jogar.cmd.",
+      "build": "Usa o motor publicado pelo mantenedor e recompila localmente o código do jogo. A versão de runtime e os requisitos de geração são listados no changelog.",
+      "general": "Beta. O desempenho medido varia com a CPU e a cena. O registro de desempenho upstream cobre o começo da campanha.",
+      "source_text": {
+        "system": null,
+        "installation": null,
+        "build": null,
+        "general": null
+      },
+      "evidence": [
+        {
+          "category": "system",
+          "heading": "Documentação oficial",
+          "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md"
+        },
+        {
+          "category": "installation",
+          "heading": "Procedimento oficial",
+          "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md"
+        },
+        {
+          "category": "build",
+          "heading": "Distribuição ou compilação oficial",
+          "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/NOVIDADES.md"
+        },
+        {
+          "category": "general",
+          "heading": "Evidência de jogabilidade e limitações",
+          "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md#desempenho-medido"
+        }
+      ],
+      "translation_status": "editorial_summary_pt_br",
+      "translation_reviewed_by_human": false,
+      "translation_method": "editorial_summary_from_official_source",
+      "scope_review": {
+        "reviewed_at": "2026-11-28",
+        "classification": "functional_with_limitations",
+        "official_installation_pt": "No Otavix Launcher, selecione a sua ISO NTSC-U SCUS-97399. O repositório também oferece o caminho gerar.cmd e jogar.cmd.",
+        "limitations_pt": [
+          "Beta. O desempenho medido varia com a CPU e a cena. O registro de desempenho upstream cobre o começo da campanha."
+        ],
+        "evidence": [
+          {
+            "kind": "maintainer_gameplay_report",
+            "url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md#desempenho-medido",
+            "observed": "O autor documenta duas sessões de início de jogo no Windows com média de FPS em 1080p, CPU limitada por afinidade e hardware identificados.",
+            "scope": "upstream_external"
+          }
+        ],
+        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "official_repository": "https://github.com/otavix010/god-of-war-pc"
+      }
     }
   },
   "translation_note": "Conte?do em portugu?s obtido por tradu??o autom?tica resumida dos trechos de README. N?o houve revis?o humana integral. Nomes de arquivos e comandos devem ser conferidos na documenta??o oficial antes de executar."
