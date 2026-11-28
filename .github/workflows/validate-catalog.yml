@@ -9,6 +9,7 @@ on:
       - eligibility.json
       - excluded-projects.json
       - releases.json
+      - storage.json
       - release-previews/**
       - release-history/**
       - schemas/**
@@ -49,6 +50,11 @@ jobs:
 
       - name: Validar índice publicado quando corresponder ao catálogo
         run: python scripts/update_releases.py --validate --allow-pending-catalog
+
+      - name: Validar metadados de armazenamento
+        run: |
+          python -m pip install 'jsonschema==4.25.1'
+          python scripts/validate_storage.py
 
       - name: Regressões de elegibilidade e datas
         run: python -m unittest discover -s tests -v

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["schema_version", "checked_at", "sources", "games"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "checked_at": { "type": "string", "format": "date" },
+    "sources": { "type": "object", "additionalProperties": {
+      "type": "object", "required": ["title"], "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" }
+      }
+    } },
+    "games": { "type": "object", "propertyNames": { "$ref": "#/$defs/id" },
+      "additionalProperties": { "$ref": "#/$defs/game" } }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,160}$" },
+    "bytes": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "size": {
+      "type": "object",
+      "oneOf": [
+        { "required": ["bytes"], "not": { "anyOf": [{ "required": ["min_bytes"] }, { "required": ["value"] }] } },
+        { "required": ["min_bytes", "max_bytes"], "not": { "anyOf": [{ "required": ["bytes"] }, { "required": ["value"] }] } },
+        { "required": ["value", "unit", "approximate"], "properties": { "approximate": { "const": true } },
+          "not": { "anyOf": [{ "required": ["bytes"] }, { "required": ["min_bytes"] }] } }
+      ],
+      "dependentRequired": {
+        "min_bytes": ["max_bytes"], "max_bytes": ["min_bytes"], "value": ["unit"], "unit": ["value"]
+      },
+      "additionalProperties": false,
+      "properties": {
+        "bytes": { "$ref": "#/$defs/bytes" },
+        "min_bytes": { "$ref": "#/$defs/bytes" },
+        "max_bytes": { "$ref": "#/$defs/bytes" },
+        "value": { "type": "number", "exclusiveMinimum": 0, "maximum": 9007199254740991 },
+        "unit": { "enum": ["KB", "MB", "GB", "TB", "KiB", "MiB", "GiB", "TiB"] },
+        "approximate": { "type": "boolean" },
+        "minimum": { "type": "boolean" },
+        "retail_reference": { "type": "boolean" }
+      }
+    },
+    "game": {
+      "type": "object",
+      "required": ["format", "confidence", "source_ids", "projects"],
+      "additionalProperties": false,
+      "properties": {
+        "checked_at": { "type": "string", "format": "date" },
+        "confidence": { "enum": ["high", "medium", "low", "unknown"] },
+        "format": { "type": "string" },
+        "edition": { "type": "string" },
+        "reference": { "type": "string" },
+        "notes": { "type": "string" },
+        "updates_note": { "type": "string" },
+        "source_ids": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "projects": { "type": "object", "propertyNames": { "$ref": "#/$defs/id" },
+          "additionalProperties": { "type": "object", "required": ["source_url", "tags"], "additionalProperties": false,
+            "properties": {
+              "source_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+              "tags": { "type": "array", "minItems": 1, "uniqueItems": true,
+                "items": { "type": "string", "minLength": 1, "maxLength": 180 } }
+            }
+          }
+        },
+        "media": { "$ref": "#/$defs/size" },
+        "preparation": { "$ref": "#/$defs/size" },
+        "installed": { "$ref": "#/$defs/size" },
+        "imported": { "$ref": "#/$defs/size" },
+        "variants": {
+          "type": "array", "items": { "type": "object", "required": ["label", "media"], "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "media": { "anyOf": [{ "$ref": "#/$defs/size" }, { "type": "null" }] },
+              "exclude_projects": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } }
+            }
+          }
+        },
+        "options": {
+          "type": "array", "items": { "type": "object", "required": ["label", "preparation"], "additionalProperties": false,
+            "properties": { "label": { "type": "string", "minLength": 1 }, "preparation": { "$ref": "#/$defs/size" } }
+          }
+        },
+        "components": {
+          "type": "array", "items": { "type": "object", "required": ["label", "kind", "size"], "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "kind": { "enum": ["media_part", "required_update", "optional_update", "included_update", "update_alternative", "optional_content"] },
+              "size": { "anyOf": [{ "$ref": "#/$defs/size" }, { "type": "null" }] },
+              "exclude_projects": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/id" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

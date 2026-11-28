@@ -1,0 +1,4804 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-28",
+  "sources": {
+    "F003": {
+      "title": "GetAll — sm64coopdx-super-mario-64-coop-deluxe v1.5.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/sm64coopdx/v1.5.1.json"
+    },
+    "F004": {
+      "title": "GetAll — ghostship 3.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/ghostship/3.0.0.json"
+    },
+    "F005": {
+      "title": "GetAll — sm64plus LauncherMirror (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/sm64plus/LauncherMirror.json"
+    },
+    "F006": {
+      "title": "GetAll — sm64ex build-d7ca2c0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/sm64ex/build-d7ca2c0.json"
+    },
+    "F007": {
+      "title": "GetAll — render96ex build-48da5c4 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/render96ex/build-48da5c4.json"
+    },
+    "F008": {
+      "title": "GetAll — sm64rt build-20e618b (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-64/sm64rt/build-20e618b.json"
+    },
+    "F009": {
+      "title": "No-Intro — metadados de Nintendo - Nintendo 64 no libretro, commit ede7f0e, DAT 2026-11-14",
+      "url": "https://raw.githubusercontent.com/libretro/libretro-database/ede7f0e392cc58af98e9755363bafa3e0bc6bc01/metadat/no-intro/Nintendo%20-%20Nintendo%2064.dat"
+    },
+    "F010": {
+      "title": "GetAll — ship-of-harkinian-soh 9.3.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-ocarina-of-time/ship-of-harkinian-soh/9.3.1.json"
+    },
+    "F011": {
+      "title": "GetAll — hookshot-zelda-oot-port v3.0.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-ocarina-of-time-switch-2/hookshot-zelda-oot-port/v3.0.2.json"
+    },
+    "F012": {
+      "title": "Hookshot — README oficial, consultado em 28/11/2026",
+      "url": "https://github.com/ItsNotRexed/Hookshot/blob/main/readme.md"
+    },
+    "F013": {
+      "title": "GetAll — zelda-64-recompiled v1.2.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-majora-s-mask/zelda-64-recompiled/v1.2.2.json"
+    },
+    "F014": {
+      "title": "GetAll — 2-ship-2-harkinian-2s2h 5.0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-majora-s-mask/2-ship-2-harkinian-2s2h/5.0.1.json"
+    },
+    "F015": {
+      "title": "GetAll — starship v2.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/star-fox-64/starship/v2.0.0.json"
+    },
+    "F016": {
+      "title": "GetAll — spaghettikart 1.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-kart-64/spaghettikart/1.0.0.json"
+    },
+    "F017": {
+      "title": "GetAll — mariokart-64-recompiled v0.9.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-kart-64/mariokart-64-recompiled/v0.9.2.json"
+    },
+    "F018": {
+      "title": "GetAll — battleship v1.6 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-smash-bros/battleship/v1.6.json"
+    },
+    "F019": {
+      "title": "GetAll — paperboat 1.0.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/paper-mario/paperboat/1.0.3.json"
+    },
+    "F020": {
+      "title": "GetAll — donkey-kong-64-recompiled-dk64-rekongpiled v1.0.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/donkey-kong-64/donkey-kong-64-recompiled-dk64-rekongpiled/v1.0.3.json"
+    },
+    "F021": {
+      "title": "GetAll — snap64-recomp v1.1.8 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/pokemon-snap/snap64-recomp/v1.1.8.json"
+    },
+    "F022": {
+      "title": "GetAll — drmario64-recomp-plus 1.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dr-mario-64/drmario64-recomp-plus/1.0.0.json"
+    },
+    "F023": {
+      "title": "GetAll — banjo-recompiled v1.0.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/banjo-kazooie/banjo-recompiled/v1.0.2.json"
+    },
+    "F024": {
+      "title": "GetAll — lighthouse 1.2.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/banjo-kazooie/lighthouse/1.2.2.json"
+    },
+    "F025": {
+      "title": "GetAll — banjo-tooie-recompiled v1.0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/banjo-tooie/banjo-tooie-recompiled/v1.0.1.json"
+    },
+    "F026": {
+      "title": "GetAll — perfect-dark-pc-port-perfect-dark ci-dev-build (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/perfect-dark/perfect-dark-pc-port-perfect-dark/ci-dev-build.json"
+    },
+    "F027": {
+      "title": "GetAll — goldeneye-007-pc-port v0.5.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/goldeneye-007/goldeneye-007-pc-port/v0.5.0.json"
+    },
+    "F028": {
+      "title": "GetAll — project-midas 1.0.2b (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/goldeneye-007/project-midas/1.0.2b.json"
+    },
+    "F029": {
+      "title": "GetAll — dinosaur-planet-recompiled-dino-recomp v0.3.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dinosaur-planet/dinosaur-planet-recompiled-dino-recomp/v0.3.0.json"
+    },
+    "F030": {
+      "title": "GetAll — bm64recomp v1.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/bomberman-64/bm64recomp/v1.0.0.json"
+    },
+    "F031": {
+      "title": "GetAll — bmherorecomp v0.7.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/bomberman-hero/bmherorecomp/v0.7.1.json"
+    },
+    "F032": {
+      "title": "GetAll — goemon64recomp v0.2.0-dev (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mystical-ninja-starring-goemon/goemon64recomp/v0.2.0-dev.json"
+    },
+    "F033": {
+      "title": "GetAll — ggarecomp v0.3.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/goemon-s-great-adventure/ggarecomp/v0.3.0.json"
+    },
+    "F034": {
+      "title": "GetAll — dnzhrecomp 0.0.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/duke-nukem-zero-hour/dnzhrecomp/0.0.3.json"
+    },
+    "F035": {
+      "title": "GetAll — body-harvest-recomp v0.1.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/body-harvest/body-harvest-recomp/v0.1.0.json"
+    },
+    "F036": {
+      "title": "GetAll — adam-s-ant-farm v0.11.14 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/body-harvest/adam-s-ant-farm/v0.11.14.json"
+    },
+    "F037": {
+      "title": "GetAll — sssv-recomp v0.2.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/space-station-silicon-valley/sssv-recomp/v0.2.0.json"
+    },
+    "F038": {
+      "title": "GetAll — quest64-recomp v0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/quest-64/quest64-recomp/v0.1.json"
+    },
+    "F039": {
+      "title": "GetAll — megaman64recompiled v0.9.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mega-man-64/megaman64recompiled/v0.9.1.json"
+    },
+    "F040": {
+      "title": "GetAll — battletanx-global-assault-pc-port v0.2.5 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/battletanx-global-assault/battletanx-global-assault-pc-port/v0.2.5.json"
+    },
+    "F041": {
+      "title": "GetAll — btgarecomp v0.1.13 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/battletanx-global-assault/btgarecomp/v0.1.13.json"
+    },
+    "F042": {
+      "title": "GetAll — snowboardkids2-recomp v2.0.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/snowboard-kids-2/snowboardkids2-recomp/v2.0.2.json"
+    },
+    "F043": {
+      "title": "GetAll — extremegrecomp v1.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/extreme-g/extremegrecomp/v1.0.0.json"
+    },
+    "F044": {
+      "title": "GetAll — rocket-r v.1.0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/rocket-robot-on-wheels/rocket-r/v1.0.1.json"
+    },
+    "F045": {
+      "title": "GetAll — chameleontwist1-jp-recomp v0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/chameleon-twist/chameleontwist1-jp-recomp/v0.1.json"
+    },
+    "F046": {
+      "title": "GetAll — automobililamborghini-recomp v0.11.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/automobili-lamborghini/automobililamborghini-recomp/v0.11.1.json"
+    },
+    "F047": {
+      "title": "GetAll — wcwvsnwoworldtourrecomp v0.3.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wcw-vs-nwo-world-tour/wcwvsnwoworldtourrecomp/v0.3.2.json"
+    },
+    "F048": {
+      "title": "GetAll — wcwnworevengerecomp v0.3.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wcw-nwo-revenge/wcwnworevengerecomp/v0.3.2.json"
+    },
+    "F049": {
+      "title": "GetAll — wwfwrestlemania2000recomp v0.3.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wwf-wrestlemania-2000/wwfwrestlemania2000recomp/v0.3.2.json"
+    },
+    "F050": {
+      "title": "GetAll — vpw64recomp v0.3.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/virtual-pro-wrestling-64/vpw64recomp/v0.3.2.json"
+    },
+    "F051": {
+      "title": "GetAll — wwfnomercyrecomp v0.3.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wwf-no-mercy/wwfnomercyrecomp/v0.3.2.json"
+    },
+    "F052": {
+      "title": "GetAll — bluewake v0.12.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-the-wind-waker/bluewake/v0.12.0.json"
+    },
+    "F053": {
+      "title": "Redump — metadados de GameCube-redump no libretro, commit ede7f0e, DAT 2026-11-14",
+      "url": "https://raw.githubusercontent.com/libretro/libretro-database/ede7f0e392cc58af98e9755363bafa3e0bc6bc01/metadat/redump/Nintendo%20-%20GameCube.dat"
+    },
+    "F054": {
+      "title": "GetAll — zeldawwhdrecomp v0.5.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-the-wind-waker-hd/zeldawwhdrecomp/v0.5.1.json"
+    },
+    "F055": {
+      "title": "ZeldaWWHDRecomp — README oficial, seção Installation",
+      "url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp"
+    },
+    "F056": {
+      "title": "GetAll — dusklight-ex-dusk v2.0.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-twilight-princess/dusklight-ex-dusk/v2.0.3.json"
+    },
+    "F057": {
+      "title": "GetAll — foxhollow v1.0.30 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/star-fox-adventures/foxhollow/v1.0.30.json"
+    },
+    "F058": {
+      "title": "GetAll — nookery-ex-acgc-pc-port v1.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/animal-crossing/nookery-ex-acgc-pc-port/v1.0.0.json"
+    },
+    "F059": {
+      "title": "GetAll — open-nectar 1.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/pikmin-pikmin-2/open-nectar/1.3.json"
+    },
+    "F060": {
+      "title": "AllFix — perfil Open Nectar auditado no PC",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationNectar.cs"
+    },
+    "F061": {
+      "title": "GetAll — strikers v2.0.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-strikers/strikers/v2.0.0.json"
+    },
+    "F062": {
+      "title": "GetAll — strikersrecomp build-cd88f71 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-strikers/strikersrecomp/build-cd88f71.json"
+    },
+    "F063": {
+      "title": "GetAll — recharged v1.1.7 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-strikers-charged/recharged/v1.1.7.json"
+    },
+    "F064": {
+      "title": "GetAll — strikers-wiicompiled build-451e06b (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-strikers-charged/strikers-wiicompiled/build-451e06b.json"
+    },
+    "F065": {
+      "title": "Redump — metadados de Wii-redump no libretro, commit ede7f0e, DAT 2026-11-14",
+      "url": "https://raw.githubusercontent.com/libretro/libretro-database/ede7f0e392cc58af98e9755363bafa3e0bc6bc01/metadat/redump/Nintendo%20-%20Wii.dat"
+    },
+    "F066": {
+      "title": "GetAll — mariokartdd-recomp build-bd36eb9 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-kart-double-dash/mariokartdd-recomp/build-bd36eb9.json"
+    },
+    "F067": {
+      "title": "GetAll — mkdd-recomp build-e 173ce4 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-kart-double-dash/mkdd-recomp/build-e173ce4.json"
+    },
+    "F068": {
+      "title": "GetAll — clashofninja-recomp-naruto2 v1.7.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/naruto-clash-of-ninja-2/clashofninja-recomp-naruto2/v1.7.2.json"
+    },
+    "F069": {
+      "title": "GetAll — zelda3 v0.3 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-a-link-to-the-past/zelda3/v0.3.json"
+    },
+    "F070": {
+      "title": "GetAll — zelda-3-launcher v1.3.7.0 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-a-link-to-the-past/zelda-3-launcher/v1.3.7.0.json"
+    },
+    "F071": {
+      "title": "No-Intro — metadados de Nintendo - Super Nintendo Entertainment System no libretro, commit ede7f0e, DAT 2026-11-14",
+      "url": "https://raw.githubusercontent.com/libretro/libretro-database/ede7f0e392cc58af98e9755363bafa3e0bc6bc01/metadat/no-intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System.dat"
+    },
+    "F072": {
+      "title": "GetAll — super-metroid-launcher v1.0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-metroid/super-metroid-launcher/v1.0.1.json"
+    },
+    "F073": {
+      "title": "GetAll — sm build-578f90b (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-metroid/sm/build-578f90b.json"
+    },
+    "F074": {
+      "title": "GetAll — sm-rewrite build-5237873 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-metroid/sm-rewrite/build-5237873.json"
+    },
+    "F075": {
+      "title": "GetAll — supermarioworldrecomp v0.15.11 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-world/supermarioworldrecomp/v0.15.11.json"
+    },
+    "F076": {
+      "title": "GetAll — smw v0.1 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-world/smw/v0.1.json"
+    },
+    "F077": {
+      "title": "GetAll — phase-distorter 0.5 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/earthbound-mother-2/phase-distorter/0.5.json"
+    },
+    "F078": {
+      "title": "GetAll — autotmc-auto-tmc 1.0.2 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-the-minish-cap/autotmc-auto-tmc/1.0.2.json"
+    },
+    "F079": {
+      "title": "GetAll — project-picori-999sian-tmc v0.9.6 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-the-minish-cap/project-picori-999sian-tmc/v0.9.6.json"
+    },
+    "F080": {
+      "title": "No-Intro — metadados de Nintendo - Game Boy Advance no libretro, commit ede7f0e, DAT 2026-11-14",
+      "url": "https://raw.githubusercontent.com/libretro/libretro-database/ede7f0e392cc58af98e9755363bafa3e0bc6bc01/metadat/no-intro/Nintendo%20-%20Game%20Boy%20Advance.dat"
+    },
+    "F081": {
+      "title": "GetAll — gsrecomp 0.8.4 (receita fixada)",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/golden-sun-golden-sun-the-lost-age/gsrecomp/0.8.4.json"
+    },
+    "F082": {
+      "title": "Redump — DAT oficial ps2, versão 2026-06-15 03-41-38"
+    },
+    "F083": {
+      "title": "GetAll: opengoal / v0.3.9",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/jak-and-daxter-1-2-e-3/opengoal/v0.3.9.json"
+    },
+    "F084": {
+      "title": "gow-pc-port — README",
+      "url": "https://github.com/danielalves96/gow-pc-port"
+    },
+    "F085": {
+      "title": "GetAll: god-of-war-native-pc-port-gow-pc-port / launcher-v0.4.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-2005/god-of-war-native-pc-port-gow-pc-port/launcher-v0.4.0.json"
+    },
+    "F086": {
+      "title": "GetAll: god-of-war-recomp / build-d1d11ec",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-2005/god-of-war-recomp/build-d1d11ec.json"
+    },
+    "F087": {
+      "title": "GetAll: god-of-war-pc-otavix / build-e 8b4637",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-2005/god-of-war-pc-otavix/build-e8b4637.json"
+    },
+    "F088": {
+      "title": "GetAll: gow-native-pc-vnnc1 / v0.6.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-2005/gow-native-pc-vnnc1/v0.6.1.json"
+    },
+    "F089": {
+      "title": "GetAll: tobiichi-port / build-471c831",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-2005/tobiichi-port/build-471c831.json"
+    },
+    "F090": {
+      "title": "GetAll: shadow-of-rome-recompiled / v2.9.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/shadow-of-rome/shadow-of-rome-recompiled/v2.9.5.json"
+    },
+    "F091": {
+      "title": "Redump — DAT oficial psx, versão 2026-06-15 11-55-46"
+    },
+    "F092": {
+      "title": "AllFix — GameInstallationSymphony",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationSymphony.cs"
+    },
+    "F093": {
+      "title": "GetAll: symphonyrecomp / v1.2.0p",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/castlevania-symphony-of-the-night/symphonyrecomp/v1.2.0p.json"
+    },
+    "F094": {
+      "title": "GetAll: ctr-native / beta-7.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/crash-team-racing/ctr-native/beta-7.1.json"
+    },
+    "F095": {
+      "title": "GetAll: crash-team-racing-high-octane / v.1.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/crash-team-racing/crash-team-racing-high-octane/v.1.5.json"
+    },
+    "F096": {
+      "title": "GetAll: crash-team-racing-turbocharged / ci-07d0c49",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/crash-team-racing/crash-team-racing-turbocharged/ci-07d0c49.json"
+    },
+    "F097": {
+      "title": "GetAll: crash-team-racing-turbocharged / build-07d0c49",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/crash-team-racing/crash-team-racing-turbocharged/build-07d0c49.json"
+    },
+    "F098": {
+      "title": "AllFix — GameInstallationWipeoutPhantom",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationWipeoutPhantom.cs"
+    },
+    "F099": {
+      "title": "GetAll: wipeout-phantom-edition / v1.2.256",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wipeout/wipeout-phantom-edition/v1.2.256.json"
+    },
+    "F100": {
+      "title": "GetAll: wipeout-rewrite / build-b425ecb",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wipeout/wipeout-rewrite/build-b425ecb.json"
+    },
+    "F101": {
+      "title": "AllFix — GameInstallationRedriver",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationRedriver.cs"
+    },
+    "F102": {
+      "title": "GetAll: redriver2 / 7.4-rc2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/driver-2/redriver2/7.4-rc2.json"
+    },
+    "F103": {
+      "title": "AllFix — GameInstallationSevered",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationSevered.cs"
+    },
+    "F104": {
+      "title": "GetAll: severed-chains / release-3.0.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-dragoon/severed-chains/release-3.0.0.json"
+    },
+    "F105": {
+      "title": "AllFix — GameInstallationSilentHill",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationSilentHill.cs"
+    },
+    "F106": {
+      "title": "GetAll: silent-hill-native-pc-port / crossplatform-beta",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/silent-hill/silent-hill-native-pc-port/crossplatform-beta.json"
+    },
+    "F107": {
+      "title": "GetAll: vandalhearts-pcport / v2.1.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/vandal-hearts/vandalhearts-pcport/v2.1.0.json"
+    },
+    "F108": {
+      "title": "GetAll: vandalhearts-pcport / build-14552ff",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/vandal-hearts/vandalhearts-pcport/build-14552ff.json"
+    },
+    "F109": {
+      "title": "AllFix — GameInstallationBloodyRoar",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationBloodyRoar.cs"
+    },
+    "F110": {
+      "title": "GetAll: bloodyroar2recomp / v0.7.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/bloody-roar-ii/bloodyroar2recomp/v0.7.1.json"
+    },
+    "F111": {
+      "title": "GetAll: knowyourrolerecomp / v0.2.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/wwf-smackdown-2-know-your-role/knowyourrolerecomp/v0.2.0.json"
+    },
+    "F112": {
+      "title": "AllFix — GameInstallationKingsField",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationKingsField.cs"
+    },
+    "F113": {
+      "title": "GetAll: kf1-enhanced / v0.1.0-pre.3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/king-s-field-jp-1994/kf1-enhanced/v0.1.0-pre.3.json"
+    },
+    "F114": {
+      "title": "AllFix — GameInstallationDirectMedia",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationDirectMedia.cs"
+    },
+    "F115": {
+      "title": "GetAll: yu-gi-oh-forbidden-memories-recompiled / v0.3.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/yu-gi-oh-forbidden-memories/yu-gi-oh-forbidden-memories-recompiled/v0.3.0.json"
+    },
+    "F116": {
+      "title": "TRX — instalação oficial",
+      "url": "https://github.com/LostArtefacts/TRX/blob/bb3b5fef390e6feda250b974d5ec2dd861105745/docs/trx/INSTALLING.md"
+    },
+    "F117": {
+      "title": "GetAll: trx-tomb-raider-i-iii-community-edition / trx-1.12",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/tomb-raider-i-v/trx-tomb-raider-i-iii-community-edition/trx-1.12.json"
+    },
+    "F118": {
+      "title": "GetAll: openlara / latest",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/tomb-raider-i-v/openlara/latest.json"
+    },
+    "F119": {
+      "title": "MML Modernization — instalador oficial",
+      "url": "https://github.com/Drakfix/MML_Modernization-Project/blob/0c8d0e8c85740bc9ff8b8027ec34aacb1e0aaac0/src/mml_installer.py"
+    },
+    "F120": {
+      "title": "MML Modernization — README",
+      "url": "https://github.com/Drakfix/MML_Modernization-Project/blob/0c8d0e8c85740bc9ff8b8027ec34aacb1e0aaac0/README.md"
+    },
+    "F121": {
+      "title": "GetAll: mega-man-legends-modernization-project / v0.9.6-beta",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mega-man-legends-rockman-dash/mega-man-legends-modernization-project/v0.9.6-beta.json"
+    },
+    "F122": {
+      "title": "AllFix Desktop — GameInstallationUnleashed.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationUnleashed.cs"
+    },
+    "F123": {
+      "title": "hedge-dev/UnleashedRecomp — README v1.0.3",
+      "url": "https://github.com/hedge-dev/UnleashedRecomp/blob/v1.0.3/README.md"
+    },
+    "F124": {
+      "title": "GetAll — receita v1.0.3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-unleashed/unleashedrecomp/v1.0.3.json"
+    },
+    "F125": {
+      "title": "Redump — Sonic the Hedgehog (USA, Europe)",
+      "url": "https://redump.info/disc/14270"
+    },
+    "F126": {
+      "title": "sonicnext-dev/MarathonRecomp — README v1.0.0",
+      "url": "https://github.com/sonicnext-dev/MarathonRecomp/blob/v1.0.0/README.md"
+    },
+    "F127": {
+      "title": "GetAll — receita v1.0.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-the-hedgehog-2006/marathon-recompiled/v1.0.0.json"
+    },
+    "F128": {
+      "title": "Redump — Shadow the Hedgehog (USA, Xbox)",
+      "url": "https://redump.info/disc/27166"
+    },
+    "F129": {
+      "title": "FoxWorkshop/ShadowRecomp — README v1.0.1",
+      "url": "https://github.com/FoxWorkshop/ShadowRecomp/blob/v1.0.1/README.md"
+    },
+    "F130": {
+      "title": "GetAll — receita v1.0.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/shadow-the-hedgehog/shadow-recompiled/v1.0.1.json"
+    },
+    "F131": {
+      "title": "SARecomp — Installation (commit fixado)",
+      "url": "https://github.com/sonicfreak1337/SARecomp/blob/73e9e854cde6fe8b158779c0c0a70c6cec4828ff/docs/INSTALLATION.md"
+    },
+    "F132": {
+      "title": "SARecomp — identidade de disco validada pelo instalador",
+      "url": "https://github.com/sonicfreak1337/SARecomp/blob/73e9e854cde6fe8b158779c0c0a70c6cec4828ff/src/setup/supported_disc.hpp"
+    },
+    "F133": {
+      "title": "Redump — DAT Dreamcast oficial, snapshot 2026-06-14 18-25-41"
+    },
+    "F134": {
+      "title": "GetAll — sarecomp-sonic-adventure-recompiled v0.52.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-adventure/sarecomp-sonic-adventure-recompiled/v0.52.0.json"
+    },
+    "F135": {
+      "title": "GetAll — rsdkv4-decompilation 1.3.3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-the-hedgehog-1-2-2013/rsdkv4-decompilation/1.3.3.json"
+    },
+    "F136": {
+      "title": "Projeto oficial — requisitos dos dados originais",
+      "url": "https://github.com/RSDKModding/RSDKv4-Decompilation"
+    },
+    "F137": {
+      "title": "GetAll — sonic-1-forever v1.5.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-the-hedgehog-2013/sonic-1-forever/v1.5.2.json"
+    },
+    "F138": {
+      "title": "Projeto oficial — requisitos dos dados originais",
+      "url": "https://github.com/TeamForeverDev/Sonic1Forever"
+    },
+    "F139": {
+      "title": "GetAll — sonic-2-absolute v1.2.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-the-hedgehog-2-2013/sonic-2-absolute/v1.2.2.json"
+    },
+    "F140": {
+      "title": "Projeto oficial — requisitos dos dados originais",
+      "url": "https://github.com/TeamForeverDev/Sonic2Absolute"
+    },
+    "F141": {
+      "title": "GetAll — sonic-3-a-i-r-oxygen-engine v26.03.28.0-stable",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/sonic-3-knuckles/sonic-3-a-i-r-oxygen-engine/v26.03.28.0-stable.json"
+    },
+    "F142": {
+      "title": "GetAll — cannonball v0.34",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/outrun/cannonball/v0.34.json"
+    },
+    "F143": {
+      "title": "Redump — Forza Horizon (USA)",
+      "url": "https://redump.info/disc/40611"
+    },
+    "F144": {
+      "title": "arcanite24/pinyon-shift — README v0.9.5",
+      "url": "https://github.com/arcanite24/pinyon-shift/blob/v0.9.5/README.md"
+    },
+    "F145": {
+      "title": "FH1-ReImagined/ForzaHorizon1-ReImagined — README v0.3.9",
+      "url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined/blob/v0.3.9/README.md"
+    },
+    "F146": {
+      "title": "GetAll — receita v0.9.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/forza-horizon/pinyon-shift/v0.9.5.json"
+    },
+    "F147": {
+      "title": "GetAll — receita v0.3.9",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/forza-horizon/fh1-reimagined/v0.3.9.json"
+    },
+    "F148": {
+      "title": "AllFix Desktop — GameInstallationReBlue.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationReBlue.cs"
+    },
+    "F149": {
+      "title": "Redump — Blue Dragon USA/Europe Disc 1",
+      "url": "https://redump.info/disc/11826"
+    },
+    "F150": {
+      "title": "Redump — Blue Dragon USA/Europe Disc 2",
+      "url": "https://redump.info/disc/11825"
+    },
+    "F151": {
+      "title": "Redump — Blue Dragon USA/Europe Disc 3",
+      "url": "https://redump.info/disc/11824"
+    },
+    "F152": {
+      "title": "zolaware/reblue — README nightly-v1.4.0-d187173d8-s44b7fdc5",
+      "url": "https://github.com/zolaware/reblue/blob/nightly-v1.4.0-d187173d8-s44b7fdc5/README.md"
+    },
+    "F153": {
+      "title": "GetAll — receita nightly-v1.4.0-d187173d8-s44b7fdc5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/blue-dragon/re-blue/nightly-v1.4.0-d187173d8-s44b7fdc5.json"
+    },
+    "F154": {
+      "title": "Redump — The Darkness (USA, Europe)",
+      "url": "https://redump.info/disc/11406"
+    },
+    "F155": {
+      "title": "portingpete/The-Darkness-Recomp — README v0.1.10",
+      "url": "https://github.com/portingpete/The-Darkness-Recomp/blob/v0.1.10/README.md"
+    },
+    "F156": {
+      "title": "GetAll — receita v0.1.10",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-darkness/the-darkness-recomp/v0.1.10.json"
+    },
+    "F157": {
+      "title": "Redump — Silent Hill: Downpour (USA, Europe)",
+      "url": "https://redump.info/disc/58138"
+    },
+    "F158": {
+      "title": "AllFix Desktop — GameInstallationXboxRetail.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationXboxRetail.cs"
+    },
+    "F159": {
+      "title": "LittleBitUA/DownpourRecomp — README v1.1.8",
+      "url": "https://github.com/LittleBitUA/DownpourRecomp/blob/v1.1.8/README.md"
+    },
+    "F160": {
+      "title": "GetAll — receita v1.1.8",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/silent-hill-downpour/downpourrecomp/v1.1.8.json"
+    },
+    "F161": {
+      "title": "LittleBitUA/DPRecomp — README v2.0.14",
+      "url": "https://github.com/LittleBitUA/DPRecomp/blob/v2.0.14/README.md"
+    },
+    "F162": {
+      "title": "GetAll — receita v2.0.14",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/deadly-premonition/dprecomp/v2.0.14.json"
+    },
+    "F163": {
+      "title": "theokyr/Project8Recomp — README v0.3.0",
+      "url": "https://github.com/theokyr/Project8Recomp/blob/v0.3.0/README.md"
+    },
+    "F164": {
+      "title": "GetAll — receita v0.3.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/tony-hawk-s-project-8/project8recomp/v0.3.0.json"
+    },
+    "F165": {
+      "title": "Redump — Spider-Man: Edge of Time (USA, Europe)",
+      "url": "https://redump.info/disc/66438"
+    },
+    "F166": {
+      "title": "goliathret/EdgeOfTimeRecomp — README v1.1",
+      "url": "https://github.com/goliathret/EdgeOfTimeRecomp/blob/v1.1/README.md"
+    },
+    "F167": {
+      "title": "GetAll — receita v1.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/spider-man-edge-of-time/edge-of-time-recomp/v1.1.json"
+    },
+    "F168": {
+      "title": "AllFix Desktop — GameInstallationXboxPortable.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationXboxPortable.cs"
+    },
+    "F169": {
+      "title": "TekRantGaming/king-kong-recompiled — README v2.1.3",
+      "url": "https://github.com/TekRantGaming/king-kong-recompiled/blob/v2.1.3/README.md"
+    },
+    "F170": {
+      "title": "GetAll — receita v2.1.3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/peter-jackson-s-king-kong/king-kong-recompiled/v2.1.3.json"
+    },
+    "F171": {
+      "title": "AllFix Desktop — GameInstallationRetailArcade.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationRetailArcade.cs"
+    },
+    "F172": {
+      "title": "TekRantGaming/earthworm-jim-hd-recompiled — README v0.9.6",
+      "url": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled/blob/v0.9.6/README.md"
+    },
+    "F173": {
+      "title": "GetAll — receita v0.9.6",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/earthworm-jim-hd/earthworm-jim-hd-recompiled/v0.9.6.json"
+    },
+    "F174": {
+      "title": "YesterMester/TheSimpsonsGameRecomp — README v0.0.7.1",
+      "url": "https://github.com/YesterMester/TheSimpsonsGameRecomp/blob/v0.0.7.1/README.md"
+    },
+    "F175": {
+      "title": "GetAll — receita v0.0.7.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-simpsons-game/thesimpsonsgamerecomp/v0.0.7.1.json"
+    },
+    "F176": {
+      "title": "AllFix Desktop — GameInstallationDeadRisingArcade.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationDeadRisingArcade.cs"
+    },
+    "F177": {
+      "title": "wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp — README v1.1.3",
+      "url": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp/blob/v1.1.3/README.md"
+    },
+    "F178": {
+      "title": "GetAll — receita v1.1.3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dead-rising-2-case-zero/dead-rising-2-case-zero-xenon-recomp/v1.1.3.json"
+    },
+    "F179": {
+      "title": "wivi514/Dead_Rising_2_Case_West_Xenon_Recomp — README v1.1.2",
+      "url": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp/blob/v1.1.2/README.md"
+    },
+    "F180": {
+      "title": "GetAll — receita v1.1.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dead-rising-2-case-west/dead-rising-2-case-west-xenon-recomp/v1.1.2.json"
+    },
+    "F181": {
+      "title": "Redump — Dead or Alive Xtreme Beach Volleyball (USA)",
+      "url": "https://redump.info/disc/27159"
+    },
+    "F182": {
+      "title": "NoRain211/doaxvb-re — README v0.8.0",
+      "url": "https://github.com/NoRain211/doaxvb-re/blob/v0.8.0/README.md"
+    },
+    "F183": {
+      "title": "GetAll — receita v0.8.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dead-or-alive-xtreme-beach-volleyball/doaxvb-re/v0.8.0.json"
+    },
+    "F184": {
+      "title": "Wndwsqrrl/3on3NHL-recomp — README v0.1.1",
+      "url": "https://github.com/Wndwsqrrl/3on3NHL-recomp/blob/v0.1.1/README.md"
+    },
+    "F185": {
+      "title": "GetAll — receita v0.1.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/3-on-3-nhl-arcade/3on3nhl-recomp/v0.1.1.json"
+    },
+    "F186": {
+      "title": "Upstream do port",
+      "url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC"
+    },
+    "F187": {
+      "title": "GetAll: shadow-of-the-colossus-pc / v0.77",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/shadow-of-the-colossus/shadow-of-the-colossus-pc/v0.77.json"
+    },
+    "F188": {
+      "title": "GetAll — savagewindrecomp v0.6.0-alpha.6",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-breath-of-the-wild/savagewindrecomp/v0.6.0-alpha.6.json"
+    },
+    "F189": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"
+    },
+    "F190": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/revivedx/savagewindrecomp"
+    },
+    "F191": {
+      "title": "GetAll — totk-pc-recomp v0.5.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-tears-of-the-kingdom/totk-pc-recomp/v0.5.0.json"
+    },
+    "F192": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/"
+    },
+    "F193": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/valentderah/totk-pc-recomp"
+    },
+    "F194": {
+      "title": "GetAll: gt4recomp / v1.3.0-rc16",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/gran-turismo-4/gt4recomp/v1.3.0-rc16.json"
+    },
+    "F195": {
+      "title": "Redump — DAT oficial ps3, versão 2026-06-14 10-20-40"
+    },
+    "F196": {
+      "title": "GetAll: gt5-recomp / build-64ca169",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/gran-turismo-5/gt5-recomp/build-64ca169.json"
+    },
+    "F197": {
+      "title": "GetAll: gow-ascension-pc-otavix / build-1202db2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-ascension/gow-ascension-pc-otavix/build-1202db2.json"
+    },
+    "F198": {
+      "title": "GetAll: gow-ascension-recomp / v0.2.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-ascension/gow-ascension-recomp/v0.2.0.json"
+    },
+    "F199": {
+      "title": "SerialStation — cabeçalho PKG NPUA80491",
+      "url": "https://serialstation.com/pkgs/a3dde11e-2519-4eb9-a505-fef973b5c9f4/"
+    },
+    "F200": {
+      "title": "Gow2HD-Windows — README fixado",
+      "url": "https://github.com/sethlikepie/Gow2HD-Windows/blob/2da08f3ccda5b7437d32db316171b75adba8a22c/README.md"
+    },
+    "F201": {
+      "title": "GetAll: gow2hd-windows / build-2da08f3",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-ii-hd/gow2hd-windows/build-2da08f3.json"
+    },
+    "F202": {
+      "title": "Upstream do port",
+      "url": "https://github.com/RyGT-Team/RyGT"
+    },
+    "F203": {
+      "title": "GetAll: rygt-gt7 / rygt-2026-11-23",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/gran-turismo-7/rygt-gt7/rygt-2026-11-23.json"
+    },
+    "F204": {
+      "title": "GetAll — lasrecomp v0.6.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-legend-of-zelda-link-s-awakening/lasrecomp/v0.6.1.json"
+    },
+    "F205": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-links-awakening-switch/"
+    },
+    "F206": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/peiikai/LASRecomp"
+    },
+    "F207": {
+      "title": "GetAll — super-odyssey-pc-recomp v1.0.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/super-mario-odyssey/super-odyssey-pc-recomp/v1.0.0.json"
+    },
+    "F208": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/pt-br/store/products/super-mario-odyssey-switch/"
+    },
+    "F209": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp"
+    },
+    "F210": {
+      "title": "GetAll: god-hand-rearmed / v0.6.9.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-hand/god-hand-rearmed/v0.6.9.5.json"
+    },
+    "F211": {
+      "title": "AllFix — GameInstallationGtaStoriesBuild",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationGtaStoriesBuild.cs"
+    },
+    "F212": {
+      "title": "GetAll: gta-stories-recompiled / v0.3.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/grand-theft-auto-liberty-city-stories-vice-city-stories/gta-stories-recompiled/v0.3.2.json"
+    },
+    "F213": {
+      "title": "GetAll: bt3-recomp / build-e 22a34b",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dragon-ball-z-budokai-tenkaichi-3/bt3-recomp/build-e22a34b.json"
+    },
+    "F214": {
+      "title": "GetAll: tenkaichi3decomp / v0.1.39.6",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dragon-ball-z-budokai-tenkaichi-3/tenkaichi3decomp/v0.1.39.6.json"
+    },
+    "F215": {
+      "title": "SpartanPort — suporte à integridade do dump",
+      "url": "https://github.com/FelipePrado0/SpartanPort/issues/208"
+    },
+    "F216": {
+      "title": "GetAll: spartanport / windows-v3.2.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-iii-remastered/spartanport/windows-v3.2.1.json"
+    },
+    "F217": {
+      "title": "tlg_pc — arquivos necessários",
+      "url": "https://github.com/HayatoG/tlg_pc/blob/ee3327d7c1a1c107a16327d7c7a33c6c148b6dce/docs/ARQUIVOS_NECESSARIOS.md"
+    },
+    "F218": {
+      "title": "GetAll: tlg-pc / v2026.11.14-ee3327d",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/the-last-guardian/tlg-pc/v2026.11.14-ee3327d.json"
+    },
+    "F219": {
+      "title": "iss_pc — arquivos necessários",
+      "url": "https://github.com/HayatoG/iss_pc/blob/e9cd00e3412f76658bc4ab4631b9c73a1f1c18b1/docs/ARQUIVOS_NECESSARIOS.md"
+    },
+    "F220": {
+      "title": "GetAll: iss-pc / v1.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/infamous-second-son/iss-pc/v1.0.json"
+    },
+    "F221": {
+      "title": "P.T. — manifesto oficial dos arquivos de mídia",
+      "url": "https://github.com/LoreanXavier/pt-pc/blob/v1.1.1/installer/Native/archive_manifest.h"
+    },
+    "F222": {
+      "title": "P.T. — documentação do instalador",
+      "url": "https://github.com/LoreanXavier/pt-pc/blob/e5908ee821cc42543741b8ab83597e3bc86a6d10/docs/installer.md"
+    },
+    "F223": {
+      "title": "GetAll: pt-pc / v1.1.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/pt/pt-pc/v1.1.1.json"
+    },
+    "F224": {
+      "title": "Redump — Gears of War 2 (USA, Canada)",
+      "url": "https://redump.info/disc/12491"
+    },
+    "F225": {
+      "title": "santiquiroz/gears-of-war-2-pc-port — README v0.4.8",
+      "url": "https://github.com/santiquiroz/gears-of-war-2-pc-port/blob/v0.4.8/README.md"
+    },
+    "F226": {
+      "title": "GetAll — receita v0.4.8",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/gears-of-war-2/gears-of-war-2-pc-port/v0.4.8.json"
+    },
+    "F227": {
+      "title": "Redump — Ninja Gaiden II (World)",
+      "url": "https://redump.info/disc/13299"
+    },
+    "F228": {
+      "title": "gamboozino/ng2recomp — README v0.7.5",
+      "url": "https://github.com/gamboozino/ng2recomp/blob/v0.7.5/README.md"
+    },
+    "F229": {
+      "title": "GetAll — receita v0.7.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/ninja-gaiden-ii/ng2recomp/v0.7.5.json"
+    },
+    "F230": {
+      "title": "Redump — Project Gotham Racing4 (World)",
+      "url": "https://redump.info/disc/11813"
+    },
+    "F231": {
+      "title": "AllFix Desktop — GameInstallationPgr4.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationPgr4.cs"
+    },
+    "F232": {
+      "title": "beatrixzy/PGR4-Recomp — README v2.0.2",
+      "url": "https://github.com/beatrixzy/PGR4-Recomp/blob/v2.0.2/README.md"
+    },
+    "F233": {
+      "title": "GetAll — receita v2.0.2",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/project-gotham-racing-4/pgr4-recomp/v2.0.2.json"
+    },
+    "F234": {
+      "title": "PGR4 — guia Title Update e DLC v2.0.2",
+      "url": "https://github.com/beatrixzy/PGR4-Recomp/blob/v2.0.2/DLC%26TU.md"
+    },
+    "F235": {
+      "title": "Redump — Halo: Combat Evolved (USA, Xbox)",
+      "url": "https://redump.info/disc/6114"
+    },
+    "F236": {
+      "title": "OpenCommunityEdition/OpenCE — README build-387",
+      "url": "https://github.com/OpenCommunityEdition/OpenCE/blob/build-387/README.md"
+    },
+    "F237": {
+      "title": "GetAll — receita build-387",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/halo-combat-evolved/opence/build-387.json"
+    },
+    "F238": {
+      "title": "Redump — Lost Odyssey USA/Europe Disc1",
+      "url": "https://redump.info/disc/11817"
+    },
+    "F239": {
+      "title": "Redump — Lost Odyssey USA/Europe Disc2",
+      "url": "https://redump.info/disc/11818"
+    },
+    "F240": {
+      "title": "Redump — Lost Odyssey USA/Europe Disc3",
+      "url": "https://redump.info/disc/11819"
+    },
+    "F241": {
+      "title": "Redump — Lost Odyssey USA/Europe Disc4",
+      "url": "https://redump.info/disc/11820"
+    },
+    "F242": {
+      "title": "freefrank/LostOdysseyRecomp — README v1.1.0",
+      "url": "https://github.com/freefrank/LostOdysseyRecomp/blob/v1.1.0/README.md"
+    },
+    "F243": {
+      "title": "GetAll — receita v1.1.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/lost-odyssey/lost-odyssey-recomp/v1.1.0.json"
+    },
+    "F244": {
+      "title": "Redump — SSX (World)",
+      "url": "https://redump.info/disc/38999"
+    },
+    "F245": {
+      "title": "AmarilloNL/ssx-recomp — README v2.0.1",
+      "url": "https://github.com/AmarilloNL/ssx-recomp/blob/v2.0.1/README.md"
+    },
+    "F246": {
+      "title": "GetAll — receita v2.0.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/ssx-2012/ssx-recomp/v2.0.1.json"
+    },
+    "F247": {
+      "title": "AllFix Desktop — GameInstallationBudokai3Official.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationBudokai3Official.cs"
+    },
+    "F248": {
+      "title": "novapowers0/DBZ-Budokai-3-HD-Collection — README v1.5.7.1",
+      "url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/blob/v1.5.7.1/README.md"
+    },
+    "F249": {
+      "title": "GetAll — receita v1.5.7.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/dragon-ball-z-budokai-3-hd/dbz-budokai-3-hd-collection/v1.5.7.1.json"
+    },
+    "F250": {
+      "title": "AllFix Desktop — GameInstallationNarutoInventory.cs (commit acb1884; cópia local auditada)",
+      "url": "https://github.com/brad38/Allfix/blob/acb1884346da54875e69a92b4e8a1b8432d7aab2/Services/GameInstallationNarutoInventory.cs"
+    },
+    "F251": {
+      "title": "jorjbarbosa/naruto-rise-recomp — README v0.4.2-beta",
+      "url": "https://github.com/jorjbarbosa/naruto-rise-recomp/blob/v0.4.2-beta/README.md"
+    },
+    "F252": {
+      "title": "GetAll — receita v0.4.2-beta",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/naruto-rise-of-a-ninja/naruto-rise-recomp/v0.4.2-beta.json"
+    },
+    "F253": {
+      "title": "Redump — Naruto: The Broken Bond (USA, Europe)",
+      "url": "https://redump.info/disc/69917"
+    },
+    "F254": {
+      "title": "jorjbarbosa/broken-bond-recomp — README v0.2.0-beta",
+      "url": "https://github.com/jorjbarbosa/broken-bond-recomp/blob/v0.2.0-beta/README.md"
+    },
+    "F255": {
+      "title": "GetAll — receita v0.2.0-beta",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/naruto-the-broken-bond/broken-bond-recomp/v0.2.0-beta.json"
+    },
+    "F256": {
+      "title": "Masterllgod/naruto-storm-generations-port-nativo — README v0.3.5",
+      "url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/blob/v0.3.5/README.md"
+    },
+    "F257": {
+      "title": "GetAll — receita v0.3.5",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/naruto-shippuden-ultimate-ninja-storm-generations/naruto-storm-generations-port-nativo/v0.3.5.json"
+    },
+    "F258": {
+      "title": "GetAll — dkb-pc-recomp v0.5.1",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/donkey-kong-bananza/dkb-pc-recomp/v0.5.1.json"
+    },
+    "F259": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/pt-br/store/products/donkey-kong-bananza-switch-2/"
+    },
+    "F260": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp"
+    },
+    "F261": {
+      "title": "Bananza — requisitos oficiais do port, consultados em 28/11/2026",
+      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/blob/bananza/docs/requirements.md"
+    },
+    "F262": {
+      "title": "GetAll — mkw-recomp v0.1.18",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/mario-kart-world/mkw-recomp/v0.1.18.json"
+    },
+    "F263": {
+      "title": "Nintendo — página oficial do jogo, consultada em 28/11/2026",
+      "url": "https://www.nintendo.com/pt-br/store/products/mario-kart-world-switch-2/"
+    },
+    "F264": {
+      "title": "Projeto oficial — documentação de instalação",
+      "url": "https://github.com/adriadam10/mkw-recomp"
+    },
+    "F265": {
+      "title": "Redump — DAT oficial psp, versão 2026-06-13 08-01-46"
+    },
+    "F266": {
+      "title": "GetAll: gow-psp-recomp-chains-of-olympus / v1.6.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-chains-of-olympus/gow-psp-recomp-chains-of-olympus/v1.6.0.json"
+    },
+    "F267": {
+      "title": "GetAll: gow-psp-recomp-ghost-of-sparta / v1.6.0",
+      "url": "https://github.com/brad38/GetAll-Addon/blob/8e45adcf5ee99837cc92e23821c6db8956645f19/recipes/god-of-war-ghost-of-sparta/gow-psp-recomp-ghost-of-sparta/v1.6.0.json"
+    }
+  },
+  "games": {
+    "super-mario-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "8 MiB de ROM original",
+      "notes": "Edição USA, .z64 big-endian. Os seis projetos do catálogo partem desta ROM de 8 MiB; texturas do Render96 e outros recursos extras não estão incluídos. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F003",
+        "F004",
+        "F005",
+        "F006",
+        "F007",
+        "F008",
+        "F009"
+      ],
+      "projects": {
+        "ghostship": {
+          "source_url": "https://github.com/HarbourMasters/Ghostship",
+          "tags": [
+            "3.0.0"
+          ]
+        },
+        "sm64coopdx-super-mario-64-coop-deluxe": {
+          "source_url": "https://github.com/coop-deluxe/sm64coopdx",
+          "tags": [
+            "v1.5.1"
+          ]
+        },
+        "sm64plus": {
+          "source_url": "https://github.com/MorsGames/sm64plus",
+          "tags": [
+            "LauncherMirror"
+          ]
+        },
+        "render96ex": {
+          "source_url": "https://github.com/Render96/Render96ex",
+          "tags": [
+            "build-48da5c4"
+          ]
+        },
+        "sm64ex": {
+          "source_url": "https://github.com/sm64pc/sm64ex",
+          "tags": [
+            "build-d7ca2c0"
+          ]
+        },
+        "sm64rt": {
+          "source_url": "https://github.com/DarioSamo/sm64rt",
+          "tags": [
+            "build-20e618b"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8388608
+      },
+      "edition": "EUA (.z64)"
+    },
+    "the-legend-of-zelda-ocarina-of-time": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "A receita do Ship of Harkinian declara 32 MiB. A ROM precisa corresponder a uma revisão/hash suportada pelo port. As edições USA e Master Quest USA de GameCube registradas no DAT têm 32 MiB; isto não equivale ao tamanho do arquivo de recursos OTR/O2R gerado. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F010",
+        "F009"
+      ],
+      "projects": {
+        "ship-of-harkinian-soh": {
+          "source_url": "https://github.com/HarbourMasters/Shipwright",
+          "tags": [
+            "9.3.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "the-legend-of-zelda-ocarina-of-time-switch-2": {
+      "format": "Dump Switch 2 completo: .nup/.nx ou ExeFS + RomFS, build e 0f3ccfa",
+      "confidence": "medium",
+      "reference": "Aproximadamente 23,8 GB de dump completo, conforme o autor do Hookshot",
+      "notes": "Entrada distinta do Ocarina of Time de Nintendo 64. Não usar os 32 MiB da ROM N64. A cifra 23,8 GB mantém a unidade publicada pelo autor; não constitui medição da pasta instalada no AllFix.",
+      "updates_note": "Exige update v131072 e build e 0f3ccfa incorporados ao dump. Tamanho separado desse update não confirmado; não somá-lo novamente ao dump já atualizado.",
+      "source_ids": [
+        "F011",
+        "F012"
+      ],
+      "projects": {
+        "hookshot-zelda-oot-port": {
+          "source_url": "https://github.com/ItsNotRexed/Hookshot",
+          "tags": [
+            "v3.0.2"
+          ]
+        }
+      },
+      "media": {
+        "value": 23.8,
+        "unit": "GB",
+        "approximate": true
+      },
+      "preparation": {
+        "value": 60,
+        "unit": "GB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Update v131072",
+          "kind": "included_update",
+          "size": null
+        }
+      ]
+    },
+    "the-legend-of-zelda-majora-s-mask": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "ROM USA de 32 MiB. Os dois ports exigem uma revisão compatível; o pacote mm.o2r gerado pelo 2Ship tem tamanho próprio, não medido nesta auditoria. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F013",
+        "F014",
+        "F009"
+      ],
+      "projects": {
+        "zelda-64-recompiled": {
+          "source_url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
+          "tags": [
+            "v1.2.2"
+          ]
+        },
+        "2-ship-2-harkinian-2s2h": {
+          "source_url": "https://github.com/2ship2harkinian/2ship2harkinian",
+          "tags": [
+            "5.0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "star-fox-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Starship aceita USA 1.0 e 1.1; ambas constam com 12 MiB no DAT. O tamanho do pacote sf64.o2r gerado não foi medido. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F015",
+        "F009"
+      ],
+      "projects": {
+        "starship": {
+          "source_url": "https://github.com/HarbourMasters/Starship",
+          "tags": [
+            "v2.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      },
+      "edition": "EUA 1.0 ou 1.1"
+    },
+    "mario-kart-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Referência: ROM USA .z64, 12 MiB. Pacotes mk64.o2r e cache portátil resultam de processamento e não devem receber automaticamente o tamanho da ROM. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F016",
+        "F017",
+        "F009"
+      ],
+      "projects": {
+        "spaghettikart": {
+          "source_url": "https://github.com/HarbourMasters/SpaghettiKart",
+          "tags": [
+            "1.0.0"
+          ]
+        },
+        "mariokart-64-recompiled": {
+          "source_url": "https://github.com/sonicdcer/MarioKart64Recomp",
+          "tags": [
+            "v0.9.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "super-smash-bros": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "A receita exige USA NTSC-U v1.0 em .z64; o tamanho de 16 MiB e o SHA-1 coincidem com o DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F018",
+        "F009"
+      ],
+      "projects": {
+        "battleship": {
+          "source_url": "https://github.com/JRickey/BattleShip",
+          "tags": [
+            "v1.6"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "paper-mario": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "40 MiB de ROM original",
+      "notes": "A edição USA usada pelo Paperboat tem 40 MiB, não 32 MiB. Tamanho e SHA-1 da receita coincidem com o DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F019",
+        "F009"
+      ],
+      "projects": {
+        "paperboat": {
+          "source_url": "https://github.com/HarbourMasters/PaperBoat",
+          "tags": [
+            "1.0.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 41943040
+      }
+    },
+    "donkey-kong-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Referência de tamanho: edição USA .z64. A receita encaminha a seleção da mídia compatível ao fluxo do port. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F020",
+        "F009"
+      ],
+      "projects": {
+        "donkey-kong-64-recompiled-dk64-rekongpiled": {
+          "source_url": "https://github.com/Rainchus/Donkey-Kong-64-Recompiled",
+          "tags": [
+            "v1.0.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "pokemon-snap": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "A receita exige edição USA .z64; tamanho e SHA-1 coincidem com o DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F021",
+        "F009"
+      ],
+      "projects": {
+        "snap64-recomp": {
+          "source_url": "https://github.com/JackandBeans/Snap64Recomp",
+          "tags": [
+            "v1.1.8"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "dr-mario-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "4 MiB de ROM original",
+      "notes": "Referência: edição USA de 4 MiB. Considerada a receita ativa drmario64-recomp-plus; a receita antiga desativada não foi usada. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F022",
+        "F009"
+      ],
+      "projects": {
+        "drmario64-recomp-plus": {
+          "source_url": "https://github.com/theboy181/drmario64_recomp_plus",
+          "tags": [
+            "1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 4194304
+      }
+    },
+    "banjo-kazooie": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Referência USA de 16 MiB; USA Rev 1 e Japão também têm 16 MiB no DAT. Lighthouse ainda declara suporte PAL. Edição/revisão precisa ser aceita pelo projeto selecionado. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F023",
+        "F024",
+        "F009"
+      ],
+      "projects": {
+        "banjo-recompiled": {
+          "source_url": "https://github.com/BanjoRecomp/BanjoRecomp",
+          "tags": [
+            "v1.0.2"
+          ]
+        },
+        "lighthouse": {
+          "source_url": "https://github.com/HarbourMasters/Lighthouse",
+          "tags": [
+            "1.2.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "banjo-tooie": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "A receita exige edição USA .z64 de 32 MiB; tamanho e SHA-1 coincidem com o DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F025",
+        "F009"
+      ],
+      "projects": {
+        "banjo-tooie-recompiled": {
+          "source_url": "https://github.com/Vidanox/BanjoTooieRecompiled",
+          "tags": [
+            "v1.0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "perfect-dark": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Edição USA NTSC Rev 1 (US v1.1), sem patches. Receita exige 32 MiB e MD5 específico; o DAT confirma o tamanho. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F026",
+        "F009"
+      ],
+      "projects": {
+        "perfect-dark-pc-port-perfect-dark": {
+          "source_url": "https://github.com/perfect-dark-pc-port/perfect_dark",
+          "tags": [
+            "ci-dev-build"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "goldeneye-007": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Os dois projetos exigem edição USA NTSC-U .z64 de 12 MiB; tamanho e SHA-1 coincidem com o DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F027",
+        "F028",
+        "F009"
+      ],
+      "projects": {
+        "project-midas": {
+          "source_url": "https://github.com/murkantor/Project-Midas",
+          "tags": [
+            "1.0.2b"
+          ]
+        },
+        "goldeneye-007-pc-port": {
+          "source_url": "https://github.com/jkdansereau/goldeneye-pc-port",
+          "tags": [
+            "v0.5.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "dinosaur-planet": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "64 MiB de ROM original",
+      "notes": "Referência: protótipo USA registrado pelo No-Intro, 64 MiB. Compatibilidade com a revisão/patch exigido pelo DinoRecomp deve continuar sendo verificada pelo port; este número não inclui patches ou recursos extras. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F029",
+        "F009"
+      ],
+      "projects": {
+        "dinosaur-planet-recompiled-dino-recomp": {
+          "source_url": "https://github.com/DinosaurPlanetRecomp/dino-recomp",
+          "tags": [
+            "v0.3.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 67108864
+      }
+    },
+    "bomberman-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "8 MiB de ROM original",
+      "notes": "Usada a edição USA original, de 8 MiB. O jogo japonês chamado Bomberman 64, de 2001, é outro título e tem 16 MiB; não usar esse tamanho para BM64Recomp. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F030",
+        "F009"
+      ],
+      "projects": {
+        "bm64recomp": {
+          "source_url": "https://github.com/RevoSucks/BM64Recomp",
+          "tags": [
+            "v1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8388608
+      }
+    },
+    "bomberman-hero": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Referência: edição USA .z64 de 12 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F031",
+        "F009"
+      ],
+      "projects": {
+        "bmherorecomp": {
+          "source_url": "https://github.com/RevoSucks/BMHeroRecomp",
+          "tags": [
+            "v0.7.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "mystical-ninja-starring-goemon": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "A receita pede a edição americana; a ROM USA tem 16 MiB no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F032",
+        "F009"
+      ],
+      "projects": {
+        "goemon64recomp": {
+          "source_url": "https://github.com/klorfmorf/Goemon64Recomp",
+          "tags": [
+            "v0.2.0-dev"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "goemon-s-great-adventure": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "O SHA-1 da receita ativa GGARecomp foi localizado no DAT: ROM USA .z64 de 16 MiB. A receita antiga desativada não foi usada. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F033",
+        "F009"
+      ],
+      "projects": {
+        "ggarecomp": {
+          "source_url": "https://github.com/DreaXer/GGARecomp",
+          "tags": [
+            "v0.3.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "duke-nukem-zero-hour": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Referência: edição USA .z64 de 32 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F034",
+        "F009"
+      ],
+      "projects": {
+        "dnzhrecomp": {
+          "source_url": "https://github.com/sonicdcer/DNZHRecomp",
+          "tags": [
+            "0.0.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "body-harvest": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "USA NBHE Rev 0, .z64. As duas receitas declaram 12 MiB e o mesmo SHA-1 confirmado no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F035",
+        "F036",
+        "F009"
+      ],
+      "projects": {
+        "adam-s-ant-farm": {
+          "source_url": "https://github.com/LunarLaurus/adams-ant-farm-recomp",
+          "tags": [
+            "v0.11.14"
+          ]
+        },
+        "body-harvest-recomp": {
+          "source_url": "https://github.com/danielgomesvieira2000/body-harvest-recomp",
+          "tags": [
+            "v0.1.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "space-station-silicon-valley": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "8 MiB de ROM original",
+      "notes": "Receita exige USA 1.0; o DAT registra 8 MiB. Não confundir com atualização do addon: uma revisão de ROM é outra identidade de entrada. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F037",
+        "F009"
+      ],
+      "projects": {
+        "sssv-recomp": {
+          "source_url": "https://github.com/Cellenseres/SSSV_Recomp",
+          "tags": [
+            "v0.2.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8388608
+      }
+    },
+    "quest-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Receita exige USA revisão 0 .z64; o DAT registra 16 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F038",
+        "F009"
+      ],
+      "projects": {
+        "quest64-recomp": {
+          "source_url": "https://github.com/Rainchus/Quest64-Recomp",
+          "tags": [
+            "v0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "mega-man-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Referência: edição USA .z64 de 32 MiB, distinta da mídia PlayStation de Mega Man Legends. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F039",
+        "F009"
+      ],
+      "projects": {
+        "megaman64recompiled": {
+          "source_url": "https://github.com/MegaMan64Recomp/MegaMan64Recompiled",
+          "tags": [
+            "v0.9.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "battletanx-global-assault": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "8 MiB de ROM original",
+      "notes": "As duas receitas declaram 8 MiB. Divergência de identidade encontrada: btgarecomp v0.1.13 combina .z64/magic 80371240 com SHA-1 08a9037488c47d1e26ce6f709955639e9f0f0bb8, que o DAT associa ao .v64 byte-swapped. O .z64 tem SHA-1 805248fb0a0ee694cad8d7dc927b631d860dd8cf, usado pela outra receita. Não altera o tamanho, mas merece correção separada da estimativa. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F040",
+        "F041",
+        "F009"
+      ],
+      "projects": {
+        "battletanx-global-assault-pc-port": {
+          "source_url": "https://github.com/TheGh0stShip/BattleTanx-Global-Assault-PC-Port",
+          "tags": [
+            "v0.2.5"
+          ]
+        },
+        "btgarecomp": {
+          "source_url": "https://github.com/wootbeer/btgarecomp",
+          "tags": [
+            "v0.1.13"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8388608
+      }
+    },
+    "snowboard-kids-2": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Receita exige edição USA, 16 MiB no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F042",
+        "F009"
+      ],
+      "projects": {
+        "snowboardkids2-recomp": {
+          "source_url": "https://github.com/cdlewis/snowboardkids2-recomp",
+          "tags": [
+            "v2.0.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "extreme-g": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "8 MiB de ROM original",
+      "notes": "Receita exige edição norte-americana NTSC-U 1.0, .z64; tamanho 8 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F043",
+        "F009"
+      ],
+      "projects": {
+        "extremegrecomp": {
+          "source_url": "https://gitlab.com/sonicdcer/ExtremeGRecomp/-/releases/v1.0.0",
+          "tags": [
+            "v1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8388608
+      }
+    },
+    "rocket-robot-on-wheels": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Edição USA, game code NSUE, .z64. A receita e o DAT confirmam 12 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F044",
+        "F009"
+      ],
+      "projects": {
+        "rocket-r": {
+          "source_url": "https://github.com/thatguymcd/rocket-r",
+          "tags": [
+            "v.1.0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "chameleon-twist": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "O projeto é chameleontwist1-jp-recomp: usada a edição japonesa de Chameleon Twist 1, com 12 MiB. Não confundir com Chameleon Twist 2. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F045",
+        "F009"
+      ],
+      "projects": {
+        "chameleontwist1-jp-recomp": {
+          "source_url": "https://github.com/Rainchus/ChameleonTwist1-JP-Recomp",
+          "tags": [
+            "v0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "automobili-lamborghini": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "4 MiB de ROM original",
+      "notes": "A receita exige USA .z64, 4 MiB, com SHA-256 específico; DAT confirma o tamanho. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F046",
+        "F009"
+      ],
+      "projects": {
+        "automobililamborghini-recomp": {
+          "source_url": "https://github.com/alondero/automobililamborghini-recomp",
+          "tags": [
+            "v0.11.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 4194304
+      }
+    },
+    "wcw-vs-nwo-world-tour": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "12 MiB de ROM original",
+      "notes": "Receita USA .z64 de 12 MiB. DAT confirma a revisão associada ao SHA-1 da receita. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F047",
+        "F009"
+      ],
+      "projects": {
+        "wcwvsnwoworldtourrecomp": {
+          "source_url": "https://github.com/jessetbh/WCWvsNWOWorldTourRecomp",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 12582912
+      }
+    },
+    "wcw-nwo-revenge": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Receita USA .z64 de 16 MiB, confirmada no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F048",
+        "F009"
+      ],
+      "projects": {
+        "wcwnworevengerecomp": {
+          "source_url": "https://github.com/jessetbh/WCWnWoRevengeRecomp",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "wwf-wrestlemania-2000": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Receita USA .z64 de 32 MiB, confirmada no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F049",
+        "F009"
+      ],
+      "projects": {
+        "wwfwrestlemania2000recomp": {
+          "source_url": "https://github.com/jessetbh/WWFWrestleMania2000Recomp",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "virtual-pro-wrestling-64": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Receita exige edição japonesa .z64 de 16 MiB. Não confundir com Virtual Pro Wrestling 2, de 32 MiB. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F050",
+        "F009"
+      ],
+      "projects": {
+        "vpw64recomp": {
+          "source_url": "https://github.com/jessetbh/VPW64Recomp",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "wwf-no-mercy": {
+      "format": "ROM .z64 big-endian sem compactação",
+      "confidence": "high",
+      "reference": "32 MiB de ROM original",
+      "notes": "Receita exige USA Rev 1 .z64, 32 MiB, SHA-1 específico confirmado no DAT. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F051",
+        "F009"
+      ],
+      "projects": {
+        "wwfnomercyrecomp": {
+          "source_url": "https://github.com/jessetbh/WWFNoMercyRecomp",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 33554432
+      }
+    },
+    "the-legend-of-zelda-the-wind-waker": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Bluewake pede GameCube USA GZLE01 Rev 0 em ISO/GCM. A imagem integral tem 1.459.978.240 bytes. RVZ precisa ser convertido conforme a rota do projeto; o tamanho do RVZ pode variar. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F052",
+        "F053"
+      ],
+      "projects": {
+        "bluewake": {
+          "source_url": "https://github.com/chrissotraidis/bluewake",
+          "tags": [
+            "v0.12.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "the-legend-of-zelda-the-wind-waker-hd": {
+      "format": "Pasta extraída Wii U com code/content/meta, jogo base versão 0",
+      "confidence": "medium",
+      "reference": "≈ 1,7 GB de conteúdo extraído do jogo base",
+      "notes": "A receita GetAll v0.5.1 exige pasta Wii U USA ou Europa, versão 0, com code/content/meta. O README upstream atual também apresenta opções de disco/WUA, mas o fluxo da receita auditada é a pasta extraída. 1,7 GB é estimativa do conteúdo extraído, não tamanho da imagem WUD, do pacote do addon ou da instalação completa. A origem preservada e uma cópia adicional podem consumir espaço simultaneamente.",
+      "updates_note": "Exige jogo base versão 0. O upstream informa que uma WUA pode conter jogo/update/DLC, mas somente a base versão 0 é usada; pasta sobrescrita por update não é suportada. Não somar update nem apresentar base + update como requisito desse port.",
+      "source_ids": [
+        "F054",
+        "F055"
+      ],
+      "projects": {
+        "zeldawwhdrecomp": {
+          "source_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+          "tags": [
+            "v0.5.1"
+          ]
+        }
+      },
+      "media": {
+        "value": 1.7,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "the-legend-of-zelda-twilight-princess": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Referência da entrada GameCube: ISO USA integral. A receita Dusklight também trata edições GC Europa/Japão, com revisão validada pelo projeto. Esta estimativa não representa a versão Wii. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F056",
+        "F053"
+      ],
+      "projects": {
+        "dusklight-ex-dusk": {
+          "source_url": "https://github.com/TwilitRealm/dusklight",
+          "tags": [
+            "v2.0.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "star-fox-adventures": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Referência USA Rev 0 integral. USA/Europa Rev 1 também mantêm 1.459.978.240 bytes no DAT. O fluxo Foxhollow valida região/revisão. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F057",
+        "F053"
+      ],
+      "projects": {
+        "foxhollow": {
+          "source_url": "https://github.com/JackPriceBurns/foxhollow",
+          "tags": [
+            "v1.0.30"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "animal-crossing": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Nookery exige GameCube USA GAFE01 Rev 0. Usado o DAT Animal Crossing (USA, Canada), imagem integral de 1.459.978.240 bytes. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F058",
+        "F053"
+      ],
+      "projects": {
+        "nookery-ex-acgc-pc-port": {
+          "source_url": "https://github.com/flyngmt/Nookery",
+          "tags": [
+            "v1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "pikmin-pikmin-2": {
+      "format": "Um ou dois discos GameCube em ISO/GCM integral",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB por jogo; ≈ 2,92 GB (2,72 GiB) para Pikmin + Pikmin 2",
+      "notes": "Open Nectar permite um jogo ou ambos; para ambos a receita pede uma pasta com uma edição de cada jogo. Min/max representam escolhas de conteúdo, não margem de erro. Tamanhos de ISO integral incluem preenchimento; tamanhos de pasta extraída e instalação não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F059",
+        "F053",
+        "F060"
+      ],
+      "projects": {
+        "open-nectar": {
+          "source_url": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port",
+          "tags": [
+            "1.3"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 1459978240,
+        "max_bytes": 2919956480
+      },
+      "variants": [
+        {
+          "label": "Pikmin",
+          "media": {
+            "bytes": 1459978240
+          }
+        },
+        {
+          "label": "Pikmin 2",
+          "media": {
+            "bytes": 1459978240
+          }
+        },
+        {
+          "label": "Pikmin + Pikmin 2 (ambos)",
+          "media": {
+            "bytes": 2919956480
+          }
+        }
+      ]
+    },
+    "super-mario-strikers": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Referência USA G4QE01 Rev 0 em ISO integral, exigida por StrikersRecomp; o outro projeto aceita edições adicionais. Não confundir com Mario Strikers Charged do Wii. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F061",
+        "F062",
+        "F053"
+      ],
+      "projects": {
+        "strikers": {
+          "source_url": "https://github.com/new-coke/strikers",
+          "tags": [
+            "v2.0.0"
+          ]
+        },
+        "strikersrecomp": {
+          "source_url": "https://github.com/aharonahdoot/StrikersRecomp",
+          "tags": [
+            "build-cd88f71"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "mario-strikers-charged": {
+      "format": "ISO integral de Wii sem compactação",
+      "confidence": "high",
+      "reference": "≈ 4,70 GB (4,38 GiB) de ISO integral",
+      "notes": "Recharged usa ISO integral no fluxo atual auditado; Strikers WiiCompiled USA Rev 1 também aceita WBFS, RVZ ou pasta extraída. 4,70 GB é o tamanho da ISO integral. WBFS/RVZ, pasta e instalação final não têm tamanho confirmado nesta auditoria; não atribuir o tamanho do disco a eles.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F063",
+        "F064",
+        "F065"
+      ],
+      "projects": {
+        "recharged": {
+          "source_url": "https://github.com/previouslevelgames/recharged",
+          "tags": [
+            "v1.1.7"
+          ]
+        },
+        "strikers-wiicompiled": {
+          "source_url": "https://github.com/BlackAndBlue95/Strikers-WiiCompiled",
+          "tags": [
+            "build-451e06b"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 4699979776
+      }
+    },
+    "mario-kart-double-dash": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Referência USA GM4E01. Os projetos validam executável/edição e podem aceitar ISO ou CISO conforme a rota; CISO compactado não tem tamanho fixo. O disco bônus não é necessário e não está somado. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F066",
+        "F067",
+        "F053"
+      ],
+      "projects": {
+        "mariokartdd-recomp": {
+          "source_url": "https://github.com/ethannicholas/mariokartdd-recomp",
+          "tags": [
+            "build-bd36eb9"
+          ]
+        },
+        "mkdd-recomp": {
+          "source_url": "https://github.com/LeftInWalmart/MKDD-Recomp",
+          "tags": [
+            "build-e 173ce4"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      }
+    },
+    "naruto-clash-of-ninja-2": {
+      "format": "ISO/GCM integral de GameCube, sem compactação",
+      "confidence": "high",
+      "reference": "≈ 1,46 GB (1,36 GiB) de ISO/GCM integral",
+      "notes": "Receita exige GameCube USA GNUEDA em ISO/GCM. O DAT confirma 1.459.978.240 bytes para a imagem integral. A imagem inclui preenchimento do disco. Pasta extraída, ISO reduzida e mídia compactada têm tamanho próprio; não usar 1,46 GB como medição da pasta ou da instalação.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F068",
+        "F053"
+      ],
+      "projects": {
+        "clashofninja-recomp-naruto2": {
+          "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp",
+          "tags": [
+            "v1.7.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1459978240
+      },
+      "edition": "EUA (GNUEDA)"
+    },
+    "the-legend-of-zelda-a-link-to-the-past": {
+      "format": "ROM SNES sem cabeçalho e sem compactação",
+      "confidence": "high",
+      "reference": "1 MiB de ROM original",
+      "notes": "ROM USA .sfc sem cabeçalho de copiador: 1 MiB. A receita zelda3 usa SHA-256 específico. Uma extensão .smc não significa automaticamente que o conteúdo seja compatível; cabeçalho e hash devem ser verificados. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F069",
+        "F070",
+        "F071"
+      ],
+      "projects": {
+        "zelda3": {
+          "source_url": "https://github.com/snesrev/zelda3",
+          "tags": [
+            "v0.3"
+          ]
+        },
+        "zelda-3-launcher": {
+          "source_url": "https://github.com/RadzPrower/Zelda-3-Launcher",
+          "tags": [
+            "v1.3.7.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1048576
+      }
+    },
+    "super-metroid": {
+      "format": "ROM SNES sem cabeçalho e sem compactação",
+      "confidence": "high",
+      "reference": "3 MiB de ROM original",
+      "notes": "ROM USA sem cabeçalho, 3 MiB. Tamanho e SHA-1 são explícitos nas receitas sm e sm-rewrite; coincidem com o registro No-Intro Japan, USA. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F072",
+        "F073",
+        "F074",
+        "F071"
+      ],
+      "projects": {
+        "super-metroid-launcher": {
+          "source_url": "https://github.com/RadzPrower/Super-Metroid-Launcher",
+          "tags": [
+            "v1.0.1"
+          ]
+        },
+        "sm": {
+          "source_url": "https://github.com/snesrev/sm",
+          "tags": [
+            "build-578f90b"
+          ]
+        },
+        "sm-rewrite": {
+          "source_url": "https://github.com/testyourmine/sm_rewrite",
+          "tags": [
+            "build-5237873"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 3145728
+      }
+    },
+    "super-mario-world": {
+      "format": "ROM SNES sem cabeçalho e sem compactação",
+      "confidence": "high",
+      "reference": "512 KiB (0,5 MiB) de ROM original",
+      "notes": "ROM USA sem cabeçalho, 512 KiB (0,5 MiB). O SHA-1 da receita smw coincide com o DAT. Não usar o tamanho de Super Mario All-Stars + Super Mario World. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F075",
+        "F076",
+        "F071"
+      ],
+      "projects": {
+        "supermarioworldrecomp": {
+          "source_url": "https://github.com/mstan/SuperMarioWorldRecomp",
+          "tags": [
+            "v0.15.11"
+          ]
+        },
+        "smw": {
+          "source_url": "https://github.com/snesrev/smw",
+          "tags": [
+            "v0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 524288
+      }
+    },
+    "earthbound-mother-2": {
+      "format": "ROM SNES sem cabeçalho e sem compactação",
+      "confidence": "high",
+      "reference": "3 MiB de ROM original",
+      "notes": "Phase Distorter aceita EarthBound USA ou Mother 2 Japão. Cada edição tem 3 MiB; são alternativas, não duas ROMs obrigatórias. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F077",
+        "F071"
+      ],
+      "projects": {
+        "phase-distorter": {
+          "source_url": "https://github.com/TheRunaway5/Phase-Distorter",
+          "tags": [
+            "0.5"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 3145728
+      },
+      "variants": [
+        {
+          "label": "EarthBound USA",
+          "media": {
+            "bytes": 3145728
+          }
+        },
+        {
+          "label": "Mother 2 Japão",
+          "media": {
+            "bytes": 3145728
+          }
+        }
+      ]
+    },
+    "the-legend-of-zelda-the-minish-cap": {
+      "format": "ROM GBA .gba sem compactação",
+      "confidence": "high",
+      "reference": "16 MiB de ROM original",
+      "notes": "Referência USA .gba de 16 MiB. O SHA-1 da receita Project Picori coincide com o DAT. Aceitação de outra região depende do projeto/fluxo usado. Tamanho da mídia de entrada; pasta instalada, recursos extraídos e arquivos temporários não foram medidos.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F078",
+        "F079",
+        "F080"
+      ],
+      "projects": {
+        "autotmc-auto-tmc": {
+          "source_url": "https://github.com/StonedModder/auto-tmc",
+          "tags": [
+            "1.0.2"
+          ]
+        },
+        "project-picori-999sian-tmc": {
+          "source_url": "https://github.com/999sian/tmc",
+          "tags": [
+            "v0.9.6"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 16777216
+      }
+    },
+    "golden-sun-golden-sun-the-lost-age": {
+      "format": "Uma ou duas ROMs GBA .gba sem compactação",
+      "confidence": "high",
+      "reference": "Golden Sun: 8 MiB; The Lost Age: 16 MiB; ambos: 24 MiB",
+      "notes": "A receita GSRecomp permite The Broken Seal, The Lost Age ou ambos. Para ambos, seleciona-se uma pasta com uma edição de cada jogo. O intervalo de 8–24 MiB corresponde às escolhas de conteúdo. Compilação, runtime e arquivos gerados não estão somados. O Desktop também reconhece variantes modificadas Reloaded 1.83a/1.83, cujos tamanhos não foram aferidos. Os 24 MiB referem-se às duas ROMs originais, sem mods.",
+      "updates_note": "Nenhum pacote de atualização separado da mídia é exigido nas receitas auditadas. Atualizações do addon/port são outro componente e não estão somadas.",
+      "source_ids": [
+        "F081",
+        "F080"
+      ],
+      "projects": {
+        "gsrecomp": {
+          "source_url": "https://github.com/Shmargus/GSRecomp",
+          "tags": [
+            "0.8.4"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 8388608,
+        "max_bytes": 25165824
+      },
+      "variants": [
+        {
+          "label": "Golden Sun / The Broken Seal",
+          "media": {
+            "bytes": 8388608
+          }
+        },
+        {
+          "label": "Golden Sun: The Lost Age",
+          "media": {
+            "bytes": 16777216
+          }
+        },
+        {
+          "label": "Golden Sun + The Lost Age (ambos)",
+          "media": {
+            "bytes": 25165824
+          }
+        }
+      ]
+    },
+    "jak-and-daxter-1-2-e-3": {
+      "format": "Uma ISO PS2 por jogo escolhido no OpenGOAL",
+      "confidence": "high",
+      "reference": "Jak 1 ~1,46 GB; Jak II ~4,41 GB; Jak 3 ~4,50–4,52 GB. Trilogia USA ~10,39 GB.",
+      "notes": "A entrada de catálogo reúne três jogos. Para estimar a instalação, selecionar a variante do jogo/edição. Somar os três apenas se o usuário realmente importar a trilogia. OpenGOAL extrai/compila dados; o espaço final não foi medido nesta auditoria.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F083"
+      ],
+      "projects": {
+        "opengoal": {
+          "source_url": "https://github.com/open-goal/jak-project",
+          "tags": [
+            "v0.3.9"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 1460305920,
+        "max_bytes": 10387980288
+      },
+      "variants": [
+        {
+          "label": "Jak 1 USA original SCUS-97124",
+          "media": {
+            "bytes": 1460535296
+          }
+        },
+        {
+          "label": "Jak 1 USA revisão 1 / PAL",
+          "media": {
+            "bytes": 1460305920
+          }
+        },
+        {
+          "label": "Jak II USA v1.00/v2.01 SCUS-97265",
+          "media": {
+            "bytes": 4410671104
+          }
+        },
+        {
+          "label": "Jak II PAL SCES-51608",
+          "media": {
+            "bytes": 4410376192
+          }
+        },
+        {
+          "label": "Jak 3 USA SCUS-97330",
+          "media": {
+            "bytes": 4516773888
+          }
+        },
+        {
+          "label": "Jak 3 PAL SCES-52460",
+          "media": {
+            "bytes": 4495736832
+          }
+        },
+        {
+          "label": "Trilogia USA: Jak 1 original + Jak II + Jak 3",
+          "media": {
+            "bytes": 10387980288
+          }
+        }
+      ]
+    },
+    "god-of-war-2005": {
+      "format": "ISO PS2 integral USA SCUS-97399",
+      "confidence": "high",
+      "reference": "~8,52 GB (7,94 GiB)",
+      "notes": "CHD aceito em alguns perfis: o arquivo comprimido varia e pode ser descomprimido para este tamanho. O README de gow-pc-port distingue ~8 GB de ISO, ~20 GB durante preparo e ~11 GB de resultado sem ISO; esses valores de instalação pertencem a esse port, não aos cinco indiscriminadamente.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F084",
+        "F085",
+        "F086",
+        "F087",
+        "F088",
+        "F089"
+      ],
+      "projects": {
+        "god-of-war-native-pc-port-gow-pc-port": {
+          "source_url": "https://github.com/danielalves96/gow-pc-port",
+          "tags": [
+            "launcher-v0.4.0"
+          ]
+        },
+        "god-of-war-recomp": {
+          "source_url": "https://github.com/KIexster/god-of-war-recomp",
+          "tags": [
+            "build-d1d11ec"
+          ]
+        },
+        "gow-native-pc-vnnc1": {
+          "source_url": "https://github.com/Vnnc1/gow-native-pc",
+          "tags": [
+            "v0.6.1"
+          ]
+        },
+        "tobiichi-port": {
+          "source_url": "https://github.com/YYOzcan/Tobiichi-Port",
+          "tags": [
+            "build-471c831"
+          ]
+        },
+        "god-of-war-pc-otavix": {
+          "source_url": "https://github.com/otavix010/god-of-war-pc",
+          "tags": [
+            "build-e 8b4637"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8522792960
+      }
+    },
+    "shadow-of-rome": {
+      "format": "ISO PS2 PAL SLES-52950 ou USA SLUS-20902",
+      "confidence": "high",
+      "reference": "~4,69 GB (4,37 GiB)",
+      "notes": "O perfil deixa a ISO na origem. O mesmo arquivo pode ser referenciado sem uma segunda cópia, portanto mídia existente não significa espaço adicional igual ao seu tamanho.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F090"
+      ],
+      "projects": {
+        "shadow-of-rome-recompiled": {
+          "source_url": "https://github.com/Korvonordico/shadow-of-rome-recompiled",
+          "tags": [
+            "v2.9.5"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 4693753856,
+        "max_bytes": 4694016000
+      },
+      "variants": [
+        {
+          "label": "PAL",
+          "media": {
+            "bytes": 4693753856
+          }
+        },
+        {
+          "label": "USA",
+          "media": {
+            "bytes": 4694016000
+          }
+        }
+      ]
+    },
+    "castlevania-symphony-of-the-night": {
+      "format": "BIN MODE2/2352 + faixa de áudio, EUA SLUS-00067",
+      "confidence": "high",
+      "reference": "~583,33 MB (556,31 MiB)",
+      "notes": "Apenas o Track 1 subestima em 44,68 MB. O SDK importa dois BINs e cria o CUE; CHD é uma alternativa do upstream, com tamanho comprimido variável.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F091",
+        "F092",
+        "F093"
+      ],
+      "projects": {
+        "symphonyrecomp": {
+          "source_url": "https://github.com/BlackLabelHQ/SymphonyRecomp",
+          "tags": [
+            "v1.2.0p"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 583331280
+      },
+      "components": [
+        {
+          "label": "Track 1",
+          "kind": "media_part",
+          "size": {
+            "bytes": 538655040
+          }
+        },
+        {
+          "label": "Track 2 (áudio)",
+          "kind": "media_part",
+          "size": {
+            "bytes": 44676240
+          }
+        }
+      ]
+    },
+    "crash-team-racing": {
+      "format": "BIN MODE2/2352, NTSC-U 926 / SCUS-94426",
+      "confidence": "high",
+      "reference": "~605,70 MB (577,64 MiB)",
+      "notes": "A estimativa é do disco original; não dos instaladores de cada projeto.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F091",
+        "F094",
+        "F095",
+        "F096",
+        "F097"
+      ],
+      "projects": {
+        "crash-team-racing-high-octane": {
+          "source_url": "https://github.com/Rinnegatamante/Crash-Team-Racing-High-Octane",
+          "tags": [
+            "v.1.5"
+          ]
+        },
+        "crash-team-racing-turbocharged": {
+          "source_url": "https://github.com/CameronRedmore/Crash-Team-Racing-Turbocharged",
+          "tags": [
+            "ci-07d0c49"
+          ]
+        },
+        "ctr-native": {
+          "source_url": "https://github.com/CTR-tools/ctr-native",
+          "tags": [
+            "beta-7.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 605698800
+      }
+    },
+    "wipeout": {
+      "format": "Conjunto de nove BINs do CD EUA SCUS-94301",
+      "confidence": "high",
+      "reference": "~504,15 MB (480,80 MiB)",
+      "notes": "Phantom Edition exige as nove faixas. Wipeout Rewrite também aceita Track 1/pasta PSX, podendo requerer arquivos PC adicionais; música/vídeos variam. Os 58,03 MB do Track 1 não representam o CD completo nem a instalação de Phantom.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F091",
+        "F098",
+        "F099",
+        "F100"
+      ],
+      "projects": {
+        "wipeout-phantom-edition": {
+          "source_url": "https://github.com/wipeout-phantom-edition/wipeout-phantom-edition",
+          "tags": [
+            "v1.2.256"
+          ]
+        },
+        "wipeout-rewrite": {
+          "source_url": "https://github.com/phoboslab/wipeout-rewrite",
+          "tags": [
+            "build-b425ecb"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 58026192,
+        "max_bytes": 504151200
+      },
+      "variants": [
+        {
+          "label": "Phantom: CD completo, nove faixas",
+          "media": {
+            "bytes": 504151200
+          }
+        },
+        {
+          "label": "Rewrite: somente faixa de dados PSX, sem extras PC/música",
+          "media": {
+            "bytes": 58026192
+          }
+        }
+      ]
+    },
+    "driver-2": {
+      "format": "Dois BINs MODE2/2352 da mesma região/revisão",
+      "confidence": "high",
+      "reference": "~1,25–1,27 GB pelos dois discos (1,16–1,18 GiB)",
+      "notes": "Não estimar com um único CD. O preparador converte áudio/vídeo com jPSXdec; a pasta resultante pode crescer e é separada desta mídia de entrada.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F101",
+        "F091",
+        "F102"
+      ],
+      "projects": {
+        "redriver2": {
+          "source_url": "https://github.com/OpenDriver2/REDRIVER2",
+          "tags": [
+            "7.4-rc2"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 1250125632,
+        "max_bytes": 1267878528
+      },
+      "variants": [
+        {
+          "label": "NTSC-U original",
+          "media": {
+            "bytes": 1250125632
+          }
+        },
+        {
+          "label": "NTSC-U revisão 1",
+          "media": {
+            "bytes": 1250130336
+          }
+        },
+        {
+          "label": "PAL original",
+          "media": {
+            "bytes": 1267525728
+          }
+        },
+        {
+          "label": "PAL revisão 1",
+          "media": {
+            "bytes": 1267878528
+          }
+        }
+      ]
+    },
+    "the-legend-of-dragoon": {
+      "format": "Quatro BINs MODE2/2352, NTSC-U",
+      "confidence": "high",
+      "reference": "~2,37 GB (2,21 GiB)",
+      "notes": "Os quatro discos são necessários para a campanha completa; a extração produz uma pasta própria cujo tamanho não é igual à soma bruta dos BINs.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F103",
+        "F091",
+        "F104"
+      ],
+      "projects": {
+        "severed-chains": {
+          "source_url": "https://github.com/Legend-of-Dragoon-Modding/Severed-Chains",
+          "tags": [
+            "release-3.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 2368339344
+      },
+      "components": [
+        {
+          "label": "Disco 1",
+          "kind": "media_part",
+          "size": {
+            "bytes": 484951824
+          }
+        },
+        {
+          "label": "Disco 2",
+          "kind": "media_part",
+          "size": {
+            "bytes": 576009504
+          }
+        },
+        {
+          "label": "Disco 3",
+          "kind": "media_part",
+          "size": {
+            "bytes": 559173888
+          }
+        },
+        {
+          "label": "Disco 4",
+          "kind": "media_part",
+          "size": {
+            "bytes": 748204128
+          }
+        }
+      ]
+    },
+    "silent-hill": {
+      "format": "Um BIN MODE2/2352 compatível com a região",
+      "confidence": "high",
+      "reference": "~616,49–634,88 MB (587,94–605,47 MiB)",
+      "notes": "O BIN original é importado. Usar a variante regional, e não um tamanho único de qualquer dump de Silent Hill.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F105",
+        "F091",
+        "F106"
+      ],
+      "projects": {
+        "silent-hill-native-pc-port": {
+          "source_url": "https://github.com/SlickAmogus/silent-hill-decomp",
+          "tags": [
+            "crossplatform-beta"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 616494480,
+        "max_bytes": 634877712
+      },
+      "variants": [
+        {
+          "label": "USA SLUS-00707",
+          "media": {
+            "bytes": 616494480
+          }
+        },
+        {
+          "label": "PAL SLES-01514",
+          "media": {
+            "bytes": 634877712
+          }
+        },
+        {
+          "label": "JP reedição SLPM-86192",
+          "media": {
+            "bytes": 616506240
+          }
+        },
+        {
+          "label": "JP reedição SLPM-86498",
+          "media": {
+            "bytes": 616506240
+          }
+        }
+      ]
+    },
+    "vandal-hearts": {
+      "format": "Dois BINs: USA SLUS-00447 + Japão SLPM-86007 (build unificado atual)",
+      "confidence": "high",
+      "reference": "~1,33 GB (1,24 GiB)",
+      "notes": "O perfil antigo v2.1.0 usa um disco (USA/JP/Ásia). O perfil novo unificado exige US e JP ao mesmo tempo: não copiar a estimativa antiga de um único CD. BIOS japonês de 512 KiB ou KROMDAT compatível é item separado e pequeno.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F091",
+        "F107",
+        "F108"
+      ],
+      "projects": {
+        "vandalhearts-pcport": {
+          "source_url": "https://github.com/HalmyLyseas/VandalHearts-PcPort",
+          "tags": [
+            "build-14552ff"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 664849248,
+        "max_bytes": 1332487968
+      },
+      "variants": [
+        {
+          "label": "US",
+          "media": {
+            "bytes": 664849248
+          }
+        },
+        {
+          "label": "JP",
+          "media": {
+            "bytes": 667638720
+          }
+        },
+        {
+          "label": "Total do build unificado, sem BIOS",
+          "media": {
+            "bytes": 1332487968
+          }
+        }
+      ]
+    },
+    "bloody-roar-ii": {
+      "format": "BIN MODE2/2352 EUA ou Europa",
+      "confidence": "high",
+      "reference": "~552,73–553,65 MB (527,12–528,00 MiB)",
+      "notes": "BIOS e arquivos do port são separados; o número corresponde à imagem original.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F109",
+        "F091",
+        "F110"
+      ],
+      "projects": {
+        "bloodyroar2recomp": {
+          "source_url": "https://github.com/novapowers0/BloodyRoar2Recomp",
+          "tags": [
+            "v0.7.1"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 552729408,
+        "max_bytes": 553651392
+      },
+      "variants": [
+        {
+          "label": "USA",
+          "media": {
+            "bytes": 552729408
+          }
+        },
+        {
+          "label": "PAL",
+          "media": {
+            "bytes": 553651392
+          }
+        }
+      ]
+    },
+    "wwf-smackdown-2-know-your-role": {
+      "format": "BIN MODE2/2352 + CUE, EUA SLUS-01234",
+      "confidence": "high",
+      "reference": "~746,27 MB (711,69 MiB)",
+      "notes": "BIN bruto pode exceder a capacidade nominal em MB de dados do CD por incluir setores de 2.352 bytes; isso não implica que sejam dois discos.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F091",
+        "F111"
+      ],
+      "projects": {
+        "knowyourrolerecomp": {
+          "source_url": "https://github.com/Comfubar/KnowYourRoleRecomp",
+          "tags": [
+            "v0.2.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 746266080
+      }
+    },
+    "king-s-field-jp-1994": {
+      "format": "BIN MODE2/2352, Japão SLPS-00017",
+      "confidence": "high",
+      "reference": "~30,38 MB (28,97 MiB)",
+      "notes": "É o primeiro King’s Field japonês de 1994, não o jogo vendido como King’s Field no Ocidente. O importador também registra 25.371.001 bytes de recursos extraídos; não confundir os dois valores.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F112",
+        "F091",
+        "F113"
+      ],
+      "projects": {
+        "kf1-enhanced": {
+          "source_url": "https://github.com/Acranon/kf1-enhanced",
+          "tags": [
+            "v0.1.0-pre.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 30378432
+      }
+    },
+    "yu-gi-oh-forbidden-memories": {
+      "format": "BIN MODE2/2352, EUA SLUS-01411",
+      "confidence": "high",
+      "reference": "~517,87 MB (493,88 MiB)",
+      "notes": "",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F114",
+        "F091",
+        "F115"
+      ],
+      "projects": {
+        "yu-gi-oh-forbidden-memories-recompiled": {
+          "source_url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+          "tags": [
+            "v0.3.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 517872768
+      }
+    },
+    "tomb-raider-i-v": {
+      "format": "Pastas/ISO9660 de edições PC; perfil atual cobre I, II e III",
+      "confidence": "unknown",
+      "reference": "I, II e III: tamanho da pasta original não confirmado. IV e V: sem perfil de mídia correspondente nesta integração.",
+      "notes": "TRX importa Tomb Raider I, II e III; OpenLara nesta receita importa o primeiro jogo. Não usar tamanhos de BIN PS1 para esses perfis PC. Áudio, FMV, idioma, expansões e instalação Steam/GOG/disco alteram a pasta. Selecionar sub-jogo e edição antes de definir estimativa.",
+      "updates_note": "Expansões Unfinished Business, Golden Mask e Lost Artifact são conteúdos distintos, não um update de tamanho universal. Nenhum número foi somado sem medição.",
+      "source_ids": [
+        "F116",
+        "F117",
+        "F118"
+      ],
+      "projects": {
+        "trx-tomb-raider-i-iii-community-edition": {
+          "source_url": "https://github.com/LostArtefacts/TRX",
+          "tags": [
+            "trx-1.12"
+          ]
+        },
+        "openlara": {
+          "source_url": "https://github.com/XProger/OpenLara",
+          "tags": [
+            "latest"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "label": "Tomb Raider I",
+          "media": null
+        },
+        {
+          "label": "Tomb Raider II",
+          "media": null
+        },
+        {
+          "label": "Tomb Raider III",
+          "media": null
+        },
+        {
+          "label": "Tomb Raider IV",
+          "media": null
+        },
+        {
+          "label": "Tomb Raider V",
+          "media": null
+        }
+      ]
+    },
+    "mega-man-legends-rockman-dash": {
+      "format": "Pasta da edição PC USA ou Japão, não BIN PS1",
+      "confidence": "medium",
+      "reference": "~2,5 GB por versão importada, estimativa do instalador upstream; tamanho exato da origem não confirmado.",
+      "notes": "A etiqueta PlayStation 1 no catálogo não descreve a mídia usada: o perfil pede MEGAMAN.EXE (PC USA) ou ROCKMAN.EXE (PC JP). A estimativa de 2,5 GB é de importação; não deve ser aplicada ao disco PS1. Duas versões ocupam aproximadamente o dobro, se ambas importadas; packs HD/vozes adicionais podem alterar.",
+      "updates_note": "Não exige update de ROM/ISO. Modernization Project e pacote opcional de vozes japonesas são componentes separados; o autor menciona ~260 MB gerados para vozes, não incluídos nesta estimativa.",
+      "source_ids": [
+        "F119",
+        "F120",
+        "F121"
+      ],
+      "projects": {
+        "mega-man-legends-modernization-project": {
+          "source_url": "https://github.com/Drakfix/MML_Modernization-Project",
+          "tags": [
+            "v0.9.6-beta"
+          ]
+        }
+      },
+      "imported": {
+        "value": 2.5,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "sonic-unleashed": {
+      "format": "ISO integral Xbox 360 + Title Update separado",
+      "confidence": "high",
+      "reference": "ISO europeia: 7.835.492.352 B (7,30 GiB). TU2: mais 3.158.016 B (3,01 MiB).",
+      "notes": "O README exige 6 GiB de armazenamento sem DLC e 10 GiB com DLC: esses requisitos são da instalação, e não medição da ISO ou inventário completo da pasta. O perfil automático é a edição europeia Media ID 77A0CF1B. Os JSON em Tools/XboxMedia contêm hashes uint64, não tamanhos de arquivo.",
+      "updates_note": "TU2 europeu obrigatório no perfil automático, 3.158.016 B; deve corresponder à região da ISO. DLC opcional separado. Não somar o pacote STFS e o conteúdo extraído do mesmo TU duas vezes.",
+      "source_ids": [
+        "F122",
+        "F123",
+        "F124"
+      ],
+      "projects": {
+        "unleashedrecomp": {
+          "source_url": "https://github.com/hedge-dev/UnleashedRecomp",
+          "tags": [
+            "v1.0.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      },
+      "edition": "Europa, Media ID 77A0CF1B",
+      "components": [
+        {
+          "label": "TU2 como arquivos de entrada",
+          "kind": "required_update",
+          "size": {
+            "bytes": 3158016
+          }
+        }
+      ],
+      "preparation": {
+        "value": 6,
+        "unit": "GiB",
+        "approximate": true
+      },
+      "options": [
+        {
+          "label": "Com DLC",
+          "preparation": {
+            "value": 10,
+            "unit": "GiB",
+            "approximate": true
+          }
+        }
+      ]
+    },
+    "sonic-the-hedgehog-2006": {
+      "format": "ISO integral Xbox 360 (Sonic 2006)",
+      "confidence": "high",
+      "reference": "ISO EUA/Europa: 7.834.892.288 B (7,30 GiB). Pasta extraída: sem soma confirmada.",
+      "notes": "Tamanho da imagem integral; não deve ser apresentado como espaço ocupado pelos arquivos extraídos do Marathon. O manifesto de mídia do Desktop lista hashes, sem bytes, e não permite somar a árvore. A revisão de executável aceita também precisa ser validada pelo importador.",
+      "updates_note": "O README v1.0.0 exige correspondência de região quando há Title Update; não foi estabelecido nesta auditoria um pacote de TU obrigatório e seu tamanho para este perfil.",
+      "source_ids": [
+        "F125",
+        "F126",
+        "F127"
+      ],
+      "projects": {
+        "marathon-recompiled": {
+          "source_url": "https://github.com/sonicnext-dev/MarathonRecomp",
+          "tags": [
+            "v1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7834892288
+      }
+    },
+    "shadow-the-hedgehog": {
+      "format": "ISO integral Xbox Original EUA; pasta e requisito do port separados",
+      "confidence": "high",
+      "reference": "ISO integral EUA: 7.825.162.240 B (7,29 GiB). O port exige cerca de 2,4 GiB de armazenamento para a instalação.",
+      "notes": "Não confundir com as edições GameCube/PS2. O tamanho integral inclui áreas que não representam a pasta extraída. Os 2,4 GiB são o requisito Storage do port, sem soma auditada da árvore. O manifesto shadow-1.0.1.json contém hashes, não tamanhos de arquivos.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F128",
+        "F129",
+        "F130"
+      ],
+      "projects": {
+        "shadow-recompiled": {
+          "source_url": "https://github.com/FoxWorkshop/ShadowRecomp",
+          "tags": [
+            "v1.0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7825162240
+      },
+      "preparation": {
+        "value": 2.58,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "sonic-adventure": {
+      "format": "Conjunto GDI Dreamcast PAL v1.003: descritor + três faixas originais",
+      "confidence": "high",
+      "reference": "≈ 1,23 GB (1,14 GiB) para GDI completo; 1.226.476.272 bytes nas três faixas, mais descritor",
+      "notes": "Referência exclusivamente Sonic Adventure PAL v1.003 (1999), MK-5100050. A seleção precisa conter o descritor GDI e as três faixas sem alteração. Não usar o tamanho de CHD, CDI, arquivo compactado ou do instalador. O DAT Redump oficial disponível usa CUE/BIN: Track2 tem 352.800 bytes a mais que a identidade GDI aceita pelo port. Por isso o número principal vem do SARecomp, e a soma Redump aparece como outra representação. Tamanho final instalado não foi medido.",
+      "updates_note": "Não há pacote de update da mídia incluído nesta estimativa. Revisão PAL v1.003 é identidade obrigatória da mídia; atualização do port é outro componente.",
+      "source_ids": [
+        "F131",
+        "F132",
+        "F133",
+        "F134"
+      ],
+      "projects": {
+        "sarecomp-sonic-adventure-recompiled": {
+          "source_url": "https://github.com/sonicfreak1337/SARecomp",
+          "tags": [
+            "v0.52.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1226476272,
+        "minimum": true
+      },
+      "edition": "PAL v1.003 (MK-5100050)"
+    },
+    "sonic-the-hedgehog-1-2-2013": {
+      "format": "Data.rsdk original de Sonic 1 OU Sonic 2 (2013); APK apenas como contêiner quando aceito",
+      "confidence": "unknown",
+      "reference": "Tamanho do Data.rsdk não confirmado por fonte primária; medir o arquivo da revisão fornecida",
+      "notes": "As edições Android mudam ao longo do tempo. Na entrada conjunta Sonic 1 & 2, escolher um jogo não implica importar os dois. Um APK inclui código e outros recursos além do Data.rsdk; só o tamanho desse arquivo importado deve alimentar a estimativa de dados.",
+      "updates_note": "Atualizações do addon e mods Forever/Absolute são separadas dos dados originais. A revisão do Data.rsdk deve ser compatível com o port; total de update de jogo não confirmado.",
+      "source_ids": [
+        "F135",
+        "F136"
+      ],
+      "projects": {
+        "rsdkv4-decompilation": {
+          "source_url": "https://github.com/RSDKModding/RSDKv4-Decompilation",
+          "tags": [
+            "1.3.3"
+          ]
+        }
+      }
+    },
+    "sonic-the-hedgehog-2013": {
+      "format": "Data.rsdk original de Sonic 1 (2013); APK apenas como contêiner quando aceito",
+      "confidence": "unknown",
+      "reference": "Tamanho do Data.rsdk não confirmado por fonte primária; medir o arquivo da revisão fornecida",
+      "notes": "As edições Android mudam ao longo do tempo. Na entrada conjunta Sonic 1 & 2, escolher um jogo não implica importar os dois. Um APK inclui código e outros recursos além do Data.rsdk; só o tamanho desse arquivo importado deve alimentar a estimativa de dados.",
+      "updates_note": "Atualizações do addon e mods Forever/Absolute são separadas dos dados originais. A revisão do Data.rsdk deve ser compatível com o port; total de update de jogo não confirmado.",
+      "source_ids": [
+        "F137",
+        "F138",
+        "F136"
+      ],
+      "projects": {
+        "sonic-1-forever": {
+          "source_url": "https://github.com/TeamForeverDev/Sonic1Forever",
+          "tags": [
+            "v1.5.2"
+          ]
+        }
+      }
+    },
+    "sonic-the-hedgehog-2-2013": {
+      "format": "Data.rsdk original de Sonic 2 (2013); APK apenas como contêiner quando aceito",
+      "confidence": "unknown",
+      "reference": "Tamanho do Data.rsdk não confirmado por fonte primária; medir o arquivo da revisão fornecida",
+      "notes": "As edições Android mudam ao longo do tempo. Na entrada conjunta Sonic 1 & 2, escolher um jogo não implica importar os dois. Um APK inclui código e outros recursos além do Data.rsdk; só o tamanho desse arquivo importado deve alimentar a estimativa de dados.",
+      "updates_note": "Atualizações do addon e mods Forever/Absolute são separadas dos dados originais. A revisão do Data.rsdk deve ser compatível com o port; total de update de jogo não confirmado.",
+      "source_ids": [
+        "F139",
+        "F140",
+        "F136"
+      ],
+      "projects": {
+        "sonic-2-absolute": {
+          "source_url": "https://github.com/TeamForeverDev/Sonic2Absolute",
+          "tags": [
+            "v1.2.2"
+          ]
+        }
+      }
+    },
+    "sonic-3-knuckles": {
+      "format": "ROM combinada Sonic 3 & Knuckles .bin sem compactação",
+      "confidence": "high",
+      "reference": "4 MiB de ROM original (4.194.304 bytes)",
+      "notes": "Trata-se do jogo combinado usado pelo Sonic 3 A.I.R.; não somar duas ROMs diferentes nem usar o tamanho do pacote do port. Recursos e mods adicionais ficam fora dessa medida.",
+      "updates_note": "Nenhum update separado da ROM é exigido na receita auditada; atualizações do Sonic 3 A.I.R. são independentes.",
+      "source_ids": [
+        "F141"
+      ],
+      "projects": {
+        "sonic-3-a-i-r-oxygen-engine": {
+          "source_url": "https://github.com/Eukaryot/sonic3air",
+          "tags": [
+            "v26.03.28.0-stable"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 4194304
+      }
+    },
+    "outrun": {
+      "format": "Pasta com 31 ROMs originais de OutRun Revision B",
+      "confidence": "high",
+      "reference": "2,06 MB no total, aproximadamente 1,97 MiB (31 arquivos)",
+      "notes": "Conjunto obrigatório descompactado. Arquivos japoneses opcionais não são importados. A receita segue o loader e inclui epr-10381b.132; o roms.txt upstream antigo diverge nesse nome.",
+      "updates_note": "Nenhum update de jogo separado exigido; arquivos adicionais opcionais e atualização do Cannonball não entram nessa soma.",
+      "source_ids": [
+        "F142"
+      ],
+      "projects": {
+        "cannonball": {
+          "source_url": "https://github.com/djyt/cannonball",
+          "tags": [
+            "v0.34"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 2064384
+      }
+    },
+    "forza-horizon": {
+      "format": "ISO integral Xbox 360; pastas/GoD dependem do projeto",
+      "confidence": "high",
+      "reference": "ISO EUA MS-2505: 8.738.846.720 B (8,14 GiB). Pasta/GoD: sem soma confirmada.",
+      "notes": "Há dois projetos no catálogo. A imagem integral inclui conteúdo que pode não entrar na pasta preparada. Os cerca de 15 GB citados pelo FH1 ReImagined e 30 GB pelo Pinyon para compilação são espaço de trabalho/build e não tamanho da ROM.",
+      "updates_note": "Title Update 4 e DLC são opcionais nos projetos; Rally/1000 Club dependem do fluxo atualizado. Separar todos do jogo base; esta auditoria não atribui tamanho sem manifesto a esses pacotes.",
+      "source_ids": [
+        "F143",
+        "F144",
+        "F145",
+        "F146",
+        "F147"
+      ],
+      "projects": {
+        "pinyon-shift": {
+          "source_url": "https://github.com/arcanite24/pinyon-shift",
+          "tags": [
+            "v0.9.5"
+          ]
+        },
+        "fh1-reimagined": {
+          "source_url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined",
+          "tags": [
+            "v0.3.9"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 8738846720
+      },
+      "components": [
+        {
+          "label": "Title Update 4",
+          "kind": "optional_update",
+          "size": null
+        }
+      ]
+    },
+    "blue-dragon": {
+      "format": "Três ISOs integrais Xbox 360 da mesma edição",
+      "confidence": "high",
+      "reference": "3 ISOs: 23.506.477.056 B no total (21,89 GiB). Cada disco: 7.835.492.352 B.",
+      "notes": "O perfil GetAll exige os três discos, na ordem, da mesma edição compatível. O README cita 15 GB disponíveis para a instalação: esse número não é o total das três ISOs nem uma soma auditada de arquivos extraídos.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F148",
+        "F149",
+        "F150",
+        "F151",
+        "F152",
+        "F153"
+      ],
+      "projects": {
+        "re-blue": {
+          "source_url": "https://github.com/zolaware/reblue",
+          "tags": [
+            "nightly-v1.4.0-d187173d8-s44b7fdc5"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 23506477056
+      },
+      "edition": "EUA/Europa (inglês e francês)",
+      "preparation": {
+        "value": 15.0,
+        "unit": "GB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Disco 1",
+          "kind": "media_part",
+          "size": {
+            "bytes": 7835492352
+          }
+        },
+        {
+          "label": "Disco 2",
+          "kind": "media_part",
+          "size": {
+            "bytes": 7835492352
+          }
+        },
+        {
+          "label": "Disco 3",
+          "kind": "media_part",
+          "size": {
+            "bytes": 7835492352
+          }
+        }
+      ]
+    },
+    "the-darkness": {
+      "format": "ISO integral Xbox 360 ou pasta extraída",
+      "confidence": "high",
+      "reference": "ISO EUA/Europa: 7.835.492.352 B (7,30 GiB). Pasta: sem soma confirmada.",
+      "notes": "Usar The Darkness de 2007, não The Darkness II. O README pede cerca de 15 GB livres para o processo de build/importação, que conserva cópias e produtos da compilação; esse número não representa a pasta original.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F154",
+        "F155",
+        "F156"
+      ],
+      "projects": {
+        "the-darkness-recomp": {
+          "source_url": "https://github.com/portingpete/The-Darkness-Recomp",
+          "tags": [
+            "v0.1.10"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      }
+    },
+    "silent-hill-downpour": {
+      "format": "ISO integral Xbox 360 + TU1 separado",
+      "confidence": "high",
+      "reference": "ISO: 7.838.695.424 B (7,30 GiB). TU1 completo: mais 1.720.320 B (1,64 MiB).",
+      "notes": "Pasta extraída sem soma confirmada. Embora o leitor do port aceite formatos XGD3, este disco auditado é XGD2; capacidade de outro formato não deve ser transferida para este jogo. Perfil usa revisão 3, Media ID 7D387D17.",
+      "updates_note": "TU1 é necessário no perfil do GetAll: pacote LIVE/STFS de 1.720.320 B ou default.xexp de 1.652.736 B. São duas representações do mesmo patch; somar apenas a entrada escolhida, além da mídia base.",
+      "source_ids": [
+        "F157",
+        "F158",
+        "F159",
+        "F160"
+      ],
+      "projects": {
+        "downpourrecomp": {
+          "source_url": "https://github.com/LittleBitUA/DownpourRecomp",
+          "tags": [
+            "v1.1.8"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7838695424
+      },
+      "components": [
+        {
+          "label": "TU1 completo",
+          "kind": "required_update",
+          "size": {
+            "bytes": 1720320
+          }
+        },
+        {
+          "label": "default.xexp extraído do TU1",
+          "kind": "update_alternative",
+          "size": {
+            "bytes": 1652736
+          }
+        }
+      ]
+    },
+    "deadly-premonition": {
+      "format": "Arquivos de jogo Xbox 360 extraídos",
+      "confidence": "medium",
+      "reference": "Cerca de 6 GB para os dados do jogo (referência do projeto).",
+      "notes": "O pacote Windows de aproximadamente 47 MB é o port, e foi descartado como estimativa do jogo. A ISO integral é uma medição diferente e não foi somada aqui. Quando o README escreve GB/MB sem definir a unidade, a conversão numérica deste relatório usa decimal; trata-se de arredondamento, não de medição byte a byte.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F161",
+        "F162"
+      ],
+      "projects": {
+        "dprecomp": {
+          "source_url": "https://github.com/LittleBitUA/DPRecomp",
+          "tags": [
+            "v2.0.14"
+          ]
+        }
+      },
+      "preparation": {
+        "value": 6,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "tony-hawk-s-project-8": {
+      "format": "Conteúdo extraído da edição Xbox 360 suportada",
+      "confidence": "medium",
+      "reference": "Cerca de 4,7 GB de arquivos do jogo; o port recomenda cerca de 5 GB livres.",
+      "notes": "É o conteúdo importado, não o tamanho da ISO integral nem da edição PS3/PS2. O valor de 5 GB é requisito de espaço livre arredondado. Verificar a edição suportada antes da extração. Quando o README escreve GB/MB sem definir a unidade, a conversão numérica deste relatório usa decimal; trata-se de arredondamento, não de medição byte a byte.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F163",
+        "F164"
+      ],
+      "projects": {
+        "project8recomp": {
+          "source_url": "https://github.com/theokyr/Project8Recomp",
+          "tags": [
+            "v0.3.0"
+          ]
+        }
+      },
+      "media": {
+        "value": 4.7,
+        "unit": "GB",
+        "approximate": true
+      },
+      "preparation": {
+        "value": 5.0,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "spider-man-edge-of-time": {
+      "format": "ISO integral Xbox 360 + Title Update separado",
+      "confidence": "high",
+      "reference": "ISO EUA/Europa: 7.838.695.424 B (7,30 GiB). TU obrigatório: tamanho ainda não confirmado.",
+      "notes": "O README exige 10 GB de armazenamento; isso não é uma medição da ISO nem da pasta de jogo. Usar versão Xbox 360 e a região aceita no perfil.",
+      "updates_note": "O perfil GetAll pede ISO americana e Title Update STFS correspondente. Manter estimativa de update separada e sem número inventado até obter o tamanho do pacote validado.",
+      "source_ids": [
+        "F165",
+        "F166",
+        "F167"
+      ],
+      "projects": {
+        "edge-of-time-recomp": {
+          "source_url": "https://github.com/goliathret/EdgeOfTimeRecomp",
+          "tags": [
+            "v1.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7838695424
+      },
+      "components": [
+        {
+          "label": "Title Update STFS",
+          "kind": "required_update",
+          "size": null
+        }
+      ],
+      "preparation": {
+        "value": 10.0,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "peter-jackson-s-king-kong": {
+      "format": "ISO Xbox 360 verificada ou conteúdo extraído",
+      "confidence": "medium",
+      "reference": "Dados importados: cerca de 6,3 GB. ISO integral aceita: 7.834.892.288 B (7,30 GiB).",
+      "notes": "O port recomenda cerca de 7 GB livres. O pacote do port e os extras de texturas/vídeos são separados da mídia base. Não utilizar a ISO da edição PS2 ou os arquivos da versão PC de 2005. Quando o README escreve GB/MB sem definir a unidade, a conversão numérica deste relatório usa decimal; trata-se de arredondamento, não de medição byte a byte.",
+      "updates_note": "Não foi confirmado TU separado obrigatório. Extras opcionais documentados: texturas HD ~2,6 GB e cutscenes PS2 ~1,9 GB, contabilizados apenas se escolhidos.",
+      "source_ids": [
+        "F168",
+        "F169",
+        "F170"
+      ],
+      "projects": {
+        "king-kong-recompiled": {
+          "source_url": "https://github.com/TekRantGaming/king-kong-recompiled",
+          "tags": [
+            "v2.1.3"
+          ]
+        }
+      },
+      "preparation": {
+        "value": 7,
+        "unit": "GB",
+        "approximate": true
+      },
+      "imported": {
+        "value": 6.3,
+        "unit": "GB",
+        "approximate": true
+      },
+      "media": {
+        "min_bytes": 6300000000,
+        "max_bytes": 7834892288,
+        "approximate": true
+      },
+      "variants": [
+        {
+          "label": "ISO integral validada",
+          "media": {
+            "bytes": 7834892288
+          }
+        },
+        {
+          "label": "Pasta de dados",
+          "media": {
+            "value": 6.3,
+            "unit": "GB",
+            "approximate": true
+          }
+        }
+      ],
+      "components": [
+        {
+          "label": "Texturas HD opcionais",
+          "kind": "optional_content",
+          "size": {
+            "value": 2.6,
+            "unit": "GB",
+            "approximate": true
+          }
+        },
+        {
+          "label": "Cutscenes PS2 opcionais",
+          "kind": "optional_content",
+          "size": {
+            "value": 1.9,
+            "unit": "GB",
+            "approximate": true
+          }
+        }
+      ]
+    },
+    "earthworm-jim-hd": {
+      "format": "Pacote digital XBLA/STFS original; não DVD ISO",
+      "confidence": "high",
+      "reference": "Pacote original: 455.823.360 B (434,71 MiB). Pasta copiada pelo port: cerca de 430 MB segundo o autor.",
+      "notes": "É um título Xbox Live Arcade. Não atribuir capacidade de DVD XGD2/XGD3 a ele. O tamanho do pacote de compatibilidade de Xbox One/Series não substitui o pacote original de Xbox 360. A aproximação de 430 MB da pasta usa a unidade informal do README.",
+      "updates_note": "O port requer default.xex versão 1.0.0.11, sem Title Update; revisões diferentes são rejeitadas.",
+      "source_ids": [
+        "F171",
+        "F172",
+        "F173"
+      ],
+      "projects": {
+        "earthworm-jim-hd-recompiled": {
+          "source_url": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled",
+          "tags": [
+            "v0.9.6"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 455823360
+      }
+    },
+    "the-simpsons-game": {
+      "format": "Pasta de dados Xbox 360 importada",
+      "confidence": "medium",
+      "reference": "Cerca de 5 GB de dados instalados, segundo o port.",
+      "notes": "Estimativa da pasta instalada; não é o tamanho da ISO integral. EUA é o alvo principal e a Europa tem menos validação no projeto. Quando o README escreve GB/MB sem definir a unidade, a conversão numérica deste relatório usa decimal; trata-se de arredondamento, não de medição byte a byte.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F174",
+        "F175"
+      ],
+      "projects": {
+        "thesimpsonsgamerecomp": {
+          "source_url": "https://github.com/YesterMester/TheSimpsonsGameRecomp",
+          "tags": [
+            "v0.0.7.1"
+          ]
+        }
+      },
+      "installed": {
+        "value": 5,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "dead-rising-2-case-zero": {
+      "format": "Pacote digital XBLA/STFS original; não DVD ISO",
+      "confidence": "high",
+      "reference": "Pacote original: 864.768.000 B (824,71 MiB). Instalação após descompactar: referência de cerca de 2 GB livres.",
+      "notes": "A indicação de 825 MB do README é uma aproximação do contêiner original. O jogo cria dados descompactados e overlay; 2 GB é requisito para essa etapa, não o tamanho do pacote de entrada.",
+      "updates_note": "O overlay produzido pelo port faz parte da preparação local. Não tratá-lo como outro jogo ou somar uma ISO fictícia. Nenhum TU separado obrigatório foi confirmado.",
+      "source_ids": [
+        "F176",
+        "F177",
+        "F178"
+      ],
+      "projects": {
+        "dead-rising-2-case-zero-xenon-recomp": {
+          "source_url": "https://github.com/wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp",
+          "tags": [
+            "v1.1.3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 864768000
+      },
+      "preparation": {
+        "value": 2.0,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "dead-rising-2-case-west": {
+      "format": "Pacote digital XBLA/STFS original; não DVD ISO",
+      "confidence": "high",
+      "reference": "Pacote original: 1.224.163.328 B (1,14 GiB). Instalação após descompactar: referência de cerca de 3 GB livres.",
+      "notes": "O README arredonda o contêiner original para cerca de 1,2 GB. O espaço pós-extração é maior e não deve substituir o tamanho da entrada.",
+      "updates_note": "O overlay/arquivos de controle gerados pelo port pertencem à preparação local. Nenhum TU separado obrigatório foi confirmado.",
+      "source_ids": [
+        "F176",
+        "F179",
+        "F180"
+      ],
+      "projects": {
+        "dead-rising-2-case-west-xenon-recomp": {
+          "source_url": "https://github.com/wivi514/Dead_Rising_2_Case_West_Xenon_Recomp",
+          "tags": [
+            "v1.1.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1224163328
+      },
+      "preparation": {
+        "value": 3.0,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "dead-or-alive-xtreme-beach-volleyball": {
+      "format": "ISO integral Xbox Original EUA",
+      "confidence": "high",
+      "reference": "ISO integral EUA: 7.825.162.240 B (7,29 GiB). XISO compactada/recortada e pasta: sem tamanho confirmado.",
+      "notes": "Uma XISO reconstruída e uma pasta extraída podem ser muito menores que o dump integral. O download de compilador ~190 MB/715 MB extraído e DXC ~32 MB citados pelo port são ferramentas, não o jogo.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F181",
+        "F182",
+        "F183"
+      ],
+      "projects": {
+        "doaxvb-re": {
+          "source_url": "https://github.com/NoRain211/doaxvb-re",
+          "tags": [
+            "v0.8.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7825162240
+      }
+    },
+    "3-on-3-nhl-arcade": {
+      "format": "Pacote digital XBLA/STFS original; não DVD ISO",
+      "confidence": "high",
+      "reference": "Pacote original: 189.460.480 B (180,68 MiB). Port mais jogo descompactado: referência de cerca de 350 MB.",
+      "notes": "O requisito de 350 MB do README já inclui o release do port e o jogo descompactado; não é o tamanho do pacote XBLA isolado. Não usar 7–8 GB de uma ISO genérica.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F171",
+        "F184",
+        "F185"
+      ],
+      "projects": {
+        "3on3nhl-recomp": {
+          "source_url": "https://github.com/Wndwsqrrl/3on3NHL-recomp",
+          "tags": [
+            "v0.1.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 189460480
+      },
+      "preparation": {
+        "value": 350.0,
+        "unit": "MB",
+        "approximate": true
+      }
+    },
+    "shadow-of-the-colossus": {
+      "format": "Pasta extraída da versão PS4",
+      "confidence": "unknown",
+      "reference": "Não confirmado para a pasta/versão exigida; medir um dump válido antes de publicar número.",
+      "notes": "Edição auditada: CUSA08809 EU 1.01 ou CUSA08034 US 1.00. Requisitos de RAM/VRAM e contagem de bytes transferidos durante uma sessão não representam tamanho em disco. Valores de PS2/PS3/PS5 ou tamanhos de ZIP de release não se aplicam.",
+      "updates_note": "A variante europeia usa update 1.01; USA usa 1.00. Tamanho do patch não confirmado.",
+      "source_ids": [
+        "F186",
+        "F187"
+      ],
+      "projects": {
+        "shadow-of-the-colossus-pc": {
+          "source_url": "https://github.com/AjncSystem/ShadowOfTheColossus-PC",
+          "tags": [
+            "v0.77"
+          ]
+        }
+      }
+    },
+    "the-legend-of-zelda-breath-of-the-wild": {
+      "format": "Pasta ExeFS + RomFS da edição Nintendo Switch, versão 1.9.0",
+      "confidence": "medium",
+      "reference": "Aproximadamente 14,4 GB — referência da Nintendo; pasta/dump exato não medido",
+      "notes": "Usada a linha Nintendo Switch da página (14,4 GB). Não aplicar o tamanho da edição Switch 2 nem da edição Wii U a esta receita.",
+      "updates_note": "Versão 1.9.0 exigida. A pasta já deve representar essa revisão. Tamanho separado do update e DLC não confirmado; o valor de loja não comprova o total da pasta exigida.",
+      "source_ids": [
+        "F188",
+        "F189",
+        "F190"
+      ],
+      "projects": {
+        "savagewindrecomp": {
+          "source_url": "https://github.com/revivedx/savagewindrecomp",
+          "tags": [
+            "v0.6.0-alpha.6"
+          ]
+        }
+      },
+      "media": {
+        "value": 14.4,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "preparation": {
+        "value": 20,
+        "unit": "GB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Update 1.9.0",
+          "kind": "included_update",
+          "size": null
+        }
+      ]
+    },
+    "the-legend-of-zelda-tears-of-the-kingdom": {
+      "format": "Mídia-base Switch NSP/XCI/NSZ/XCZ + arquivo separado do update suportado",
+      "confidence": "medium",
+      "reference": "Referência de ~16,5 GB; update separado obrigatório com tamanho não confirmado",
+      "notes": "Usada a linha Nintendo Switch da página (16,5 GB). Não se trata de um total confirmado para os dois arquivos fornecidos ao GetAll. NSZ/XCZ podem comprimir a mídia; XCI com preenchimento pode ser maior.",
+      "updates_note": "Update separado 1.1.0, 1.2.1 ou 1.4.3 é obrigatório na receita, além da base e das chaves do usuário. Tamanho exato de cada pacote e total dos arquivos de entrada não confirmados. Os 16,5 GB publicados pela Nintendo não identificam apenas a base: não somar automaticamente um update a essa referência, para evitar dupla contagem.",
+      "source_ids": [
+        "F191",
+        "F192",
+        "F193"
+      ],
+      "projects": {
+        "totk-pc-recomp": {
+          "source_url": "https://github.com/valentderah/totk-pc-recomp",
+          "tags": [
+            "v0.5.0"
+          ]
+        }
+      },
+      "media": {
+        "value": 16.5,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "preparation": {
+        "value": 36,
+        "unit": "GiB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Update 1.1.0, 1.2.1 ou 1.4.3",
+          "kind": "required_update",
+          "size": null
+        }
+      ]
+    },
+    "gran-turismo-4": {
+      "format": "ISO PS2 USA SCUS-97328 v2.00",
+      "confidence": "high",
+      "reference": "~5,31 GB (4,95 GiB)",
+      "notes": "O perfil também admite GT4 Spec II 1.10. A ISO modificada não teve tamanho total confirmado; este valor se aplica à ISO original retail, não automaticamente à versão Spec II.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F194"
+      ],
+      "projects": {
+        "gt4recomp": {
+          "source_url": "https://github.com/moesuito/gt4-staticrecomp",
+          "tags": [
+            "v1.3.0-rc16"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 5314478080
+      },
+      "variants": [
+        {
+          "label": "USA retail",
+          "media": {
+            "bytes": 5314478080
+          }
+        },
+        {
+          "label": "Spec II 1.10 (mod)",
+          "media": null
+        }
+      ]
+    },
+    "gran-turismo-5": {
+      "format": "ISO PS3 USA/Brasil v01.00, BCUS-98114; pasta PS3_GAME alternativa",
+      "confidence": "high",
+      "reference": "~20,88 GB (19,45 GiB)",
+      "notes": "O perfil exige ISO descriptografada ou pasta PS3_GAME, USA BCUS-98114 ou Europa BCES-00569 v01.00. O número acima é da ISO USA v01.00; não é medição da pasta. O DAT encontrado para Europa enumera outras revisões (v01.02/v02.01/etc.); não substituir silenciosamente a revisão exigida.",
+      "updates_note": "Não somar todos os updates de GT5: o perfil auditado identifica v01.00. Firmware PS3 PUP/dev_flash é componente separado da mídia e seu tamanho depende da versão.",
+      "source_ids": [
+        "F195",
+        "F196"
+      ],
+      "projects": {
+        "gt5-recomp": {
+          "source_url": "https://github.com/MormonFTP-hub/gt5-recomp",
+          "tags": [
+            "build-64ca169"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 20883832832
+      },
+      "variants": [
+        {
+          "label": "ISO USA/Brasil v01.00",
+          "media": {
+            "bytes": 20883832832
+          }
+        },
+        {
+          "label": "Pasta PS3_GAME USA ou Europa v01.00",
+          "media": null
+        }
+      ]
+    },
+    "god-of-war-ascension": {
+      "format": "ISO PS3 descriptografada ou pasta completa do disco",
+      "confidence": "high",
+      "reference": "ISOs: UK ~38,83 GB; Europa ~39,28 GB; USA ~49,59 GB. Pasta extraída: não confirmada.",
+      "notes": "Não usar o total de uma ISO USA como tamanho de pasta europeia. A diferença regional é grande e os perfis não aceitam todas as mesmas versões.",
+      "updates_note": "Otavix build-1202db2 usa base BCUS98232/BCES01741/BCES01742 e obtém update 1.04 correspondente à região, além de firmware. GoW-Ascension-Recomp v0.2.0 fixa BCUS98232/BCES01741 v1.00. Tamanho do update 1.04 não confirmado; não está somado às ISOs.",
+      "source_ids": [
+        "F195",
+        "F197",
+        "F198"
+      ],
+      "projects": {
+        "gow-ascension-pc-otavix": {
+          "source_url": "https://github.com/otavix010/gow-ascension-pc",
+          "tags": [
+            "build-1202db2"
+          ]
+        },
+        "gow-ascension-recomp": {
+          "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp",
+          "tags": [
+            "v0.2.0"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 38825492480,
+        "max_bytes": 49588142080
+      },
+      "variants": [
+        {
+          "label": "USA BCUS-98232, ISO",
+          "media": {
+            "bytes": 49588142080
+          }
+        },
+        {
+          "label": "Europa BCES-01741, ISO",
+          "media": {
+            "bytes": 39275134976
+          }
+        },
+        {
+          "label": "UK BCES-01742, ISO",
+          "media": {
+            "bytes": 38825492480
+          },
+          "exclude_projects": [
+            "gow-ascension-recomp"
+          ]
+        },
+        {
+          "label": "Pasta extraída",
+          "media": null
+        }
+      ],
+      "components": [
+        {
+          "label": "Update 1.04",
+          "kind": "required_update",
+          "size": null,
+          "exclude_projects": [
+            "gow-ascension-recomp"
+          ]
+        }
+      ]
+    },
+    "god-of-war-ii-hd": {
+      "format": "PKG PSN USA NPUA80491 v01.00 ou pasta instalada",
+      "confidence": "high",
+      "reference": "~7,00 GB (6,52 GiB)",
+      "notes": "O número exato é do PKG completo. A pasta de dados é descrita como ~6,5 GB pelo autor, sem unidade binária esclarecida. O build requer ~7,5 GB adicionais ao usar pasta existente e ~14 GB ao extrair o PKG; não usar esses picos como tamanho da ROM.",
+      "updates_note": "O perfil usa jogo completo v01.00. Um PKG de update não substitui o jogo; RAP de licença ou EBOOT.ELF é entrada separada.",
+      "source_ids": [
+        "F199",
+        "F200",
+        "F201"
+      ],
+      "projects": {
+        "gow2hd-windows": {
+          "source_url": "https://github.com/sethlikepie/Gow2HD-Windows",
+          "tags": [
+            "build-2da08f3"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 6996309584
+      },
+      "imported": {
+        "value": 6.5,
+        "unit": "GB",
+        "approximate": true
+      },
+      "edition": "Jogo completo v01.00"
+    },
+    "gran-turismo-7": {
+      "format": "Pasta original PS4",
+      "confidence": "unknown",
+      "reference": "Não confirmado para a pasta/versão exigida; medir um dump válido antes de publicar número.",
+      "notes": "Edição auditada: CUSA24769 v01.00. Requisitos de RAM/VRAM e contagem de bytes transferidos durante uma sessão não representam tamanho em disco. Valores de PS2/PS3/PS5 ou tamanhos de ZIP de release não se aplicam.",
+      "updates_note": "O perfil auditado fixa v01.00; não adicionar automaticamente patches posteriores/PS5. Módulos e fontes do firmware são separados.",
+      "source_ids": [
+        "F202",
+        "F203"
+      ],
+      "projects": {
+        "rygt-gt7": {
+          "source_url": "https://github.com/RyGT-Team/RyGT",
+          "tags": [
+            "rygt-2026-11-23"
+          ]
+        }
+      }
+    },
+    "the-legend-of-zelda-link-s-awakening": {
+      "format": "Pasta ExeFS + RomFS Switch 1.0.0, 1.0.1 ou 1.1.0",
+      "confidence": "medium",
+      "reference": "Aproximadamente 5,9 GB — referência da Nintendo; pasta/dump exato não medido",
+      "notes": "A edição exigida é Nintendo Switch (5,9 GB no site); os 6,1 GB exibidos para execução no Switch 2 não substituem essa referência.",
+      "updates_note": "A versão-base 1.0.0 é aceita; update não é universalmente obrigatório. Para 1.0.1/1.1.0, a pasta deve conter os dados coerentes da revisão escolhida. Pacotes de atualização não tiveram tamanho confirmado.",
+      "source_ids": [
+        "F204",
+        "F205",
+        "F206"
+      ],
+      "projects": {
+        "lasrecomp": {
+          "source_url": "https://github.com/peiikai/LASRecomp",
+          "tags": [
+            "v0.6.1"
+          ]
+        }
+      },
+      "media": {
+        "value": 5.9,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "preparation": {
+        "value": 12,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "super-mario-odyssey": {
+      "format": "Pasta ExeFS + RomFS Switch 1.0.0 ou 1.4.1",
+      "confidence": "medium",
+      "reference": "Aproximadamente 5,6 GB — referência da Nintendo; pasta/dump exato não medido",
+      "notes": "Usados 5,6 GB da linha Nintendo Switch, não os 5,7 GB de compatibilidade Switch 2. O port empacota o RomFS e gera recursos próprios.",
+      "updates_note": "Versão-base 1.0.0 ou atualizada 1.4.1, mantendo ExeFS e RomFS da mesma revisão. Update não é obrigatório quando escolhida a base; tamanho do pacote 1.4.1 não confirmado.",
+      "source_ids": [
+        "F207",
+        "F208",
+        "F209"
+      ],
+      "projects": {
+        "super-odyssey-pc-recomp": {
+          "source_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
+          "tags": [
+            "v1.0.0"
+          ]
+        }
+      },
+      "media": {
+        "value": 5.6,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "preparation": {
+        "value": 12,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "god-hand": {
+      "format": "ISO PS2 USA SLUS-21503",
+      "confidence": "high",
+      "reference": "~1,57 GB (1,46 GiB)",
+      "notes": "",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F114",
+        "F082",
+        "F210"
+      ],
+      "projects": {
+        "god-hand-rearmed": {
+          "source_url": "https://github.com/God-Hand-Rearmed/God-Hand-Rearmed",
+          "tags": [
+            "v0.6.9.5"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1567686656
+      }
+    },
+    "grand-theft-auto-liberty-city-stories-vice-city-stories": {
+      "format": "ISOs PS2 USA; uma por jogo ou as duas no modo combinado",
+      "confidence": "high",
+      "reference": "Liberty City Stories ~4,01 GB; Vice City Stories ~4,15 GB; ambas ~8,16 GB.",
+      "notes": "São as versões PS2; não aplicar os tamanhos menores das versões PSP. No modo combinado a mídia de entrada é a soma das duas ISOs.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F211",
+        "F212"
+      ],
+      "projects": {
+        "gta-stories-recompiled": {
+          "source_url": "https://github.com/batinium/gta-stories-recompiled",
+          "tags": [
+            "v0.3.2"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 4010016768,
+        "max_bytes": 8159199232
+      },
+      "variants": [
+        {
+          "label": "Liberty City Stories USA",
+          "media": {
+            "bytes": 4010016768
+          }
+        },
+        {
+          "label": "Vice City Stories USA",
+          "media": {
+            "bytes": 4149182464
+          }
+        },
+        {
+          "label": "Modo combinado",
+          "media": {
+            "bytes": 8159199232
+          }
+        }
+      ]
+    },
+    "dragon-ball-z-budokai-tenkaichi-3": {
+      "format": "ISO PS2 USA SLUS-21678",
+      "confidence": "high",
+      "reference": "~3,02 GB (2,81 GiB)",
+      "notes": "O valor serve à edição americana dos perfis BT3-Recomp e Tenkaichi3Decomp; tradução/mod altera a mídia e não integra esta estimativa.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F082",
+        "F213",
+        "F214"
+      ],
+      "projects": {
+        "tenkaichi3decomp": {
+          "source_url": "https://github.com/z3xox/Tenkaichi3Decomp",
+          "tags": [
+            "v0.1.39.6"
+          ]
+        },
+        "bt3-recomp": {
+          "source_url": "https://github.com/z3xox/BT3-Recomp",
+          "tags": [
+            "build-e 22a34b"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 3020816384
+      }
+    },
+    "god-of-war-iii-remastered": {
+      "format": "Pasta PS4 CUSA01623/CUSA01715, v01.00 ou v01.02",
+      "confidence": "low",
+      "reference": "~40 GB: indicação preliminar da discussão de suporte do upstream; confirmar por dump.",
+      "notes": "Não há total validado de arquivos na receita. Este número é candidato de baixa confiança e não deve virar requisito rígido. Tamanho de download em lojas/PKG, dump extraído e versão podem divergir.",
+      "updates_note": "O perfil admite base 01.00 ou 01.02 conforme região/layout. Se usar 01.02, mesclar o update correto à base; não estimar patch a partir do tamanho do ZIP SpartanPort. Tamanho separado do update não confirmado.",
+      "source_ids": [
+        "F215",
+        "F216"
+      ],
+      "projects": {
+        "spartanport": {
+          "source_url": "https://github.com/FelipePrado0/SpartanPort",
+          "tags": [
+            "windows-v3.2.1"
+          ]
+        }
+      },
+      "media": {
+        "value": 40,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "the-last-guardian": {
+      "format": "Pasta PS4 com base + update 01.03 mesclados",
+      "confidence": "medium",
+      "reference": "~25 GB segundo o autor do port (base e update 01.03).",
+      "notes": "A documentação usa GB sem explicitar 10^9/2^30; approx_bytes é conversão nominal decimal, não uma medição exata. Idiomas variam: CUSA03627 US e CUSA03745 EU não precisam ter tamanhos idênticos. Firmware/módulos, saves e caches não foram somados.",
+      "updates_note": "Update 01.03 obrigatório e já incluído no ~25 GB. O autor estima ~1,6 GB para os quatro PSARCs de patch, além de executável/módulos/idiomas; não somar 1,6 GB novamente ao total.",
+      "source_ids": [
+        "F217",
+        "F218"
+      ],
+      "projects": {
+        "tlg-pc": {
+          "source_url": "https://github.com/HayatoG/tlg_pc",
+          "tags": [
+            "v2026.11.14-ee3327d"
+          ]
+        }
+      },
+      "media": {
+        "value": 25,
+        "unit": "GB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Update 01.03",
+          "kind": "included_update",
+          "size": null
+        }
+      ]
+    },
+    "infamous-second-son": {
+      "format": "Pasta PS4 USA CUSA00223 com base 1.00 + update 1.07 mesclados",
+      "confidence": "medium",
+      "reference": "~33 GB segundo o autor (base ~27 GB + update ~6,4 GB).",
+      "notes": "O texto do autor arredonda 27 + 6,4 para ~33 e não define GB versus GiB. approx_bytes é nominal decimal; não é total medido nem hash de pacote. A pasta mesclada é necessária e permanece no local.",
+      "updates_note": "Update 1.07 obrigatório e já contemplado no total aproximado. O PARAM.SFO correto e arquivos do patch devem corresponder ao mesmo CUSA00223; release do addon não substitui esse update.",
+      "source_ids": [
+        "F219",
+        "F220"
+      ],
+      "projects": {
+        "iss-pc": {
+          "source_url": "https://github.com/hayatog/iss_pc",
+          "tags": [
+            "v1.0"
+          ]
+        }
+      },
+      "media": {
+        "value": 33,
+        "unit": "GB",
+        "approximate": true
+      },
+      "components": [
+        {
+          "label": "Update 1.07",
+          "kind": "included_update",
+          "size": {
+            "value": 6.4,
+            "unit": "GB",
+            "approximate": true
+          }
+        }
+      ]
+    },
+    "pt": {
+      "format": "Três arquivos de dados PS4 USA importados pelo port, não PKG completo",
+      "confidence": "high",
+      "reference": "~1,31 GB (1,22 GiB)",
+      "notes": "Este é o tamanho verificável dos dados do jogo realmente importados (~1,31 GB / 1,22 GiB). Uma pasta completa de dump ou fPKG inclui outros dados e não foi medida. O instalador oficial pede ao menos 3 GB livres, incluindo seu runtime/staging; os 3 GB não são tamanho da mídia.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F221",
+        "F222",
+        "F223"
+      ],
+      "projects": {
+        "pt-pc": {
+          "source_url": "https://github.com/LoreanXavier/pt-pc",
+          "tags": [
+            "v1.1.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1314362404
+      },
+      "components": [
+        {
+          "label": "chunk1.psarc",
+          "kind": "media_part",
+          "size": {
+            "bytes": 421978112
+          }
+        },
+        {
+          "label": "texture.qar",
+          "kind": "media_part",
+          "size": {
+            "bytes": 892291044
+          }
+        },
+        {
+          "label": "pathid_list_ps4.bin",
+          "kind": "media_part",
+          "size": {
+            "bytes": 93248
+          }
+        }
+      ]
+    },
+    "gears-of-war-2": {
+      "format": "ISO integral Xbox 360 EUA/Canadá ou pasta extraída",
+      "confidence": "high",
+      "reference": "ISO EUA/Canadá: 7.835.492.352 B (7,30 GiB). Para extrair, o port pede cerca de 8 GB livres.",
+      "notes": "O primeiro uso extrai a ISO para game/. Manter a ISO na mesma unidade exige espaço adicional. Os cerca de 8 GB livres do README são requisito do importador, não soma exata da pasta; a pasta original deve conter default.xex e GearGame.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F224",
+        "F225",
+        "F226"
+      ],
+      "projects": {
+        "gears-of-war-2-pc-port": {
+          "source_url": "https://github.com/santiquiroz/gears-of-war-2-pc-port",
+          "tags": [
+            "v0.4.8"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      },
+      "preparation": {
+        "value": 8.0,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "ninja-gaiden-ii": {
+      "format": "ISO integral Xbox 360 World + TU3 separado; GoD como alternativa",
+      "confidence": "high",
+      "reference": "ISO World: 7.835.492.352 B (7,30 GiB). TU3: mais 2.486.272 B (2,37 MiB).",
+      "notes": "A pasta extraída e o contêiner Games on Demand não tiveram soma confirmada. Para GoD segmentado, considerar cabeçalho e pasta .data juntos. Os ~560 MB de C++ do build citados no README não são tamanho do jogo.",
+      "updates_note": "TU3 World obrigatório: pacote 2.486.272 B ou default.xexp de 2.416.640 B. A edição japonesa do TU3 é incompatível. Mission Mode e costumes são DLC opcionais separados.",
+      "source_ids": [
+        "F227",
+        "F168",
+        "F228",
+        "F229"
+      ],
+      "projects": {
+        "ng2recomp": {
+          "source_url": "https://github.com/gamboozino/ng2recomp",
+          "tags": [
+            "v0.7.5"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      },
+      "components": [
+        {
+          "label": "pacote TU3",
+          "kind": "required_update",
+          "size": {
+            "bytes": 2486272
+          }
+        },
+        {
+          "label": "default.xexp extraído do TU3",
+          "kind": "update_alternative",
+          "size": {
+            "bytes": 2416640
+          }
+        }
+      ]
+    },
+    "project-gotham-racing-4": {
+      "format": "ISO integral Xbox 360 World + TU2 separado",
+      "confidence": "high",
+      "reference": "ISO World: 7.835.492.352 B (7,30 GiB). TU2: mais 1.830.912 B (1,75 MiB).",
+      "notes": "O perfil utiliza Media ID5A381A4E. Tamanho integral da ISO; não soma da pasta extraída.",
+      "updates_note": "O perfil automático GetAll exige o Title Update2 World original STFS de 1.830.912 B. DLC é opcional, processado pelo port e fora do tamanho do jogo base.",
+      "source_ids": [
+        "F230",
+        "F231",
+        "F232",
+        "F233",
+        "F234"
+      ],
+      "projects": {
+        "pgr4-recomp": {
+          "source_url": "https://github.com/beatrixzy/PGR4-Recomp",
+          "tags": [
+            "v2.0.2"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      },
+      "components": [
+        {
+          "label": "TU2 completo",
+          "kind": "required_update",
+          "size": {
+            "bytes": 1830912
+          }
+        }
+      ]
+    },
+    "halo-combat-evolved": {
+      "format": "ISO/XISO Xbox Original; OpenCE extrai apenas maps/",
+      "confidence": "high",
+      "reference": "ISO integral EUA: 7.825.162.240 B (7,29 GiB). Pasta maps/ usada pelo OpenCE: sem soma confirmada.",
+      "notes": "O OpenCE extrai maps/ da imagem original Xbox e aceita várias edições. O dump integral contém mais dados que essa pasta. Uma XISO reconstruída também pode ter outro tamanho. A pasta da versão Halo PC/Custom Edition não substitui os mapas base Xbox.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F235",
+        "F236",
+        "F237"
+      ],
+      "projects": {
+        "opence": {
+          "source_url": "https://github.com/OpenCommunityEdition/OpenCE",
+          "tags": [
+            "build-387"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7825162240
+      }
+    },
+    "lost-odyssey": {
+      "format": "Um ou quatro discos Xbox 360; campanha completa em quatro ISOs",
+      "confidence": "high",
+      "reference": "4 ISOs EUA/Europa: 31.341.969.408 B (29,19 GiB). Só disco 1 para começar: 7.835.492.352 B (7,30 GiB).",
+      "notes": "O projeto inicia com o disco 1 e importa os demais depois; para a campanha completa, contar os quatro. Não multiplicar por 4 quando o usuário seleciona apenas o primeiro disco. Pasta extraída/GoD sem soma confirmada. Não misturar as edições USA/Europe v3 e Asia v4.",
+      "updates_note": "DLC separado e opcional; as pastas disc1 a disc4 não são Title Updates. Nenhum TU separado obrigatório foi confirmado.",
+      "source_ids": [
+        "F238",
+        "F239",
+        "F240",
+        "F241",
+        "F242",
+        "F243"
+      ],
+      "projects": {
+        "lost-odyssey-recomp": {
+          "source_url": "https://github.com/freefrank/LostOdysseyRecomp",
+          "tags": [
+            "v1.1.0"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 7835492352,
+        "max_bytes": 31341969408
+      },
+      "edition": "EUA/Europa v3",
+      "variants": [
+        {
+          "label": "Somente disco 1",
+          "media": {
+            "bytes": 7835492352
+          }
+        },
+        {
+          "label": "Campanha completa (4 discos)",
+          "media": {
+            "bytes": 31341969408
+          }
+        }
+      ]
+    },
+    "ssx-2012": {
+      "format": "ISO integral Xbox 360 EA-2413; atualização opcional",
+      "confidence": "high",
+      "reference": "ISO World: 7.838.695.424 B (7,30 GiB). TU opcional 0.0.3.2: cerca de 9 MB adicionais.",
+      "notes": "O projeto recomenda cerca de 10 GB livres no mínimo e 15 GB no recomendado. Isso inclui instalação/compilação e não é tamanho exato da mídia ou da pasta. O release ativo auditado é v2.0.1; a receita v2.0.0 está desativada.",
+      "updates_note": "TU 0.0.3.2 opcional, ~9 MB, pacote STFS completo com default.xexp e patch0.big. DLC: Mount Eddie ~250 MB; Presell Pack ~9 MB; Japan Range ~9 MB; Eddie Pack/Mac Board Pack <1 MB cada. Só adicionar os pacotes escolhidos; não presumir independência entre pacotes sobrepostos.",
+      "source_ids": [
+        "F244",
+        "F245",
+        "F246"
+      ],
+      "projects": {
+        "ssx-recomp": {
+          "source_url": "https://github.com/AmarilloNL/ssx-recomp",
+          "tags": [
+            "v2.0.1"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7838695424
+      },
+      "components": [
+        {
+          "label": "TU 0.0.3.2 opcional",
+          "kind": "optional_update",
+          "size": {
+            "value": 9.0,
+            "unit": "MB",
+            "approximate": true
+          }
+        },
+        {
+          "label": "Mount Eddie",
+          "kind": "optional_content",
+          "size": {
+            "value": 250,
+            "unit": "MB",
+            "approximate": true
+          }
+        },
+        {
+          "label": "Presell Pack",
+          "kind": "optional_content",
+          "size": {
+            "value": 9,
+            "unit": "MB",
+            "approximate": true
+          }
+        },
+        {
+          "label": "Japan Range",
+          "kind": "optional_content",
+          "size": {
+            "value": 9,
+            "unit": "MB",
+            "approximate": true
+          }
+        }
+      ]
+    },
+    "dragon-ball-z-budokai-3-hd": {
+      "format": "Pasta DBZ3 Xbox 360: mínimo do inventário verificado por região",
+      "confidence": "high",
+      "reference": "Mínimo verificado DBZ3: EUA 2.465.787.904 B (2,30 GiB); Europa 2.069.483.520 B (1,93 GiB). Total completo ainda aberto.",
+      "notes": "EUA: 15 arquivos do inventário+XEX. Europa: 11+XEX. O importador copia todos os arquivos da pasta regional, inclusive os que não integram essa lista mínima. Portanto não há teto numérico confirmado. A entrada também pode ser a ISO completa de Budokai HD Collection; não usar o tamanho da ISO PS2 de Budokai 3 e não contar DBZ1 como conteúdo necessário do port DBZ3.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F247",
+        "F248",
+        "F249"
+      ],
+      "projects": {
+        "dbz-budokai-3-hd-collection": {
+          "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection",
+          "tags": [
+            "v1.5.7.1"
+          ]
+        }
+      },
+      "media": {
+        "min_bytes": 2069483520,
+        "max_bytes": 2465787904,
+        "minimum": true
+      },
+      "variants": [
+        {
+          "label": "Mínimo validado EUA: 15 arquivos +XEX",
+          "media": {
+            "bytes": 2465787904,
+            "minimum": true
+          }
+        },
+        {
+          "label": "Mínimo validado Europa: 11 arquivos +XEX",
+          "media": {
+            "bytes": 2069483520,
+            "minimum": true
+          }
+        }
+      ]
+    },
+    "naruto-rise-of-a-ninja": {
+      "format": "Pasta Xbox 360: inventário mínimo de 102 arquivos originais",
+      "confidence": "high",
+      "reference": "Mínimo verificado: 4.645.685.331 bytes (4,33 GiB), em 102 arquivos originais. Pasta completa pode conter dados adicionais.",
+      "notes": "Soma reproduzível dos arquivos exigidos, inclusive default.xex e recursos de áudio/vídeo. Arquivos adicionais, DLC ou mods não estão incluídos; usar como mínimo verificado, sem declarar teto para qualquer pasta arbitrária. Mídia original US-2021 da revisão suportada.",
+      "updates_note": "Pacotes de DLC/idioma adicionais ficam fora da soma do manifesto. Não foi confirmada exigência de TU separado neste perfil.",
+      "source_ids": [
+        "F250",
+        "F251",
+        "F252"
+      ],
+      "projects": {
+        "naruto-rise-recomp": {
+          "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp",
+          "tags": [
+            "v0.4.2-beta"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 4645685331,
+        "minimum": true
+      }
+    },
+    "naruto-the-broken-bond": {
+      "format": "ISO integral Xbox 360 EUA/Europa ou pasta extraída",
+      "confidence": "high",
+      "reference": "ISO EUA/Europa: 7.835.492.352 B (7,30 GiB). Pasta extraída: sem soma confirmada.",
+      "notes": "O projeto pode ler a ISO diretamente, sem extrair; nesse modo a necessidade de uma segunda cópia depende do fluxo do AllFix. Exige Title ID 55530825, Media ID 09FFE047, executável 0.0.0.3. Não usar tamanho de Naruto Rise of a Ninja para este jogo.",
+      "updates_note": "DLC marketplace é opcional e processado à parte. Não foi confirmada exigência de TU separado para o executável 0.0.0.3.",
+      "source_ids": [
+        "F253",
+        "F254",
+        "F255"
+      ],
+      "projects": {
+        "broken-bond-recomp": {
+          "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp",
+          "tags": [
+            "v0.2.0-beta"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 7835492352
+      }
+    },
+    "naruto-shippuden-ultimate-ninja-storm-generations": {
+      "format": "Arquivos de jogo Xbox 360 NTSC-U",
+      "confidence": "medium",
+      "reference": "Cerca de 6 GB de arquivos do jogo, segundo o projeto.",
+      "notes": "Usar Xbox 360 NTSC-U, Title ID 4E4D0842/Media ID 05438F06. Não é tamanho do instalador, da edição PS3 nem uma medição de ISO integral. Quando o README escreve GB/MB sem definir a unidade, a conversão numérica deste relatório usa decimal; trata-se de arredondamento, não de medição byte a byte.",
+      "updates_note": "Não foi confirmado pacote de atualização separado obrigatório nas fontes auditadas; DLC e mods, quando usados, devem ser contabilizados à parte.",
+      "source_ids": [
+        "F256",
+        "F257"
+      ],
+      "projects": {
+        "naruto-storm-generations-port-nativo": {
+          "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo",
+          "tags": [
+            "v0.3.5"
+          ]
+        }
+      },
+      "media": {
+        "value": 6,
+        "unit": "GB",
+        "approximate": true
+      }
+    },
+    "donkey-kong-bananza": {
+      "format": "NUP ou pasta ExeFS + RomFS Nintendo Switch 2, 1.0.0 ou 3.2.0",
+      "confidence": "medium",
+      "reference": "Aproximadamente 9 GB — referência da Nintendo; pasta/dump exato não medido",
+      "notes": "9 GB é a referência publicada na loja brasileira. O número não mede a pasta selecionada no PC. DLC Ilha DK + Caça às esmeraldas é um produto separado e não foi somado.",
+      "updates_note": "Versão-base 1.0.0 ou atualizada 3.2.0 aceita pela receita. Para a revisão atualizada, fornecer os dados correspondentes completos. Tamanho separado do update 3.2.0 e do DLC não confirmado.",
+      "source_ids": [
+        "F258",
+        "F259",
+        "F260",
+        "F261"
+      ],
+      "projects": {
+        "dkb-pc-recomp": {
+          "source_url": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+          "tags": [
+            "v0.5.1"
+          ]
+        }
+      },
+      "media": {
+        "value": 9,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "installed": {
+        "value": 14,
+        "unit": "GB",
+        "approximate": true
+      },
+      "edition": "1.0.0 ou 3.2.0",
+      "variants": [
+        {
+          "label": "NUP • revisão 1.0.0",
+          "media": null
+        },
+        {
+          "label": "ExeFS + RomFS • revisão 1.0.0",
+          "media": null
+        },
+        {
+          "label": "NUP • revisão 3.2.0",
+          "media": null
+        },
+        {
+          "label": "ExeFS + RomFS • revisão 3.2.0",
+          "media": null
+        }
+      ]
+    },
+    "mario-kart-world": {
+      "format": "Pasta ExeFS + RomFS Nintendo Switch 2, 1.0.0 ou 1.8.0",
+      "confidence": "medium",
+      "reference": "Aproximadamente 22,3 GB — referência da Nintendo; pasta/dump exato não medido",
+      "notes": "A página brasileira aberta nesta auditoria informa 22,3 GB; o resumo indexado ainda mostrou 22,2 GB. Foi priorizado o conteúdo da página aberta em 28/11/2026. Não é medida da pasta extraída.",
+      "updates_note": "A revisão 1.0.0 é aceita. Para 1.8.0, upstream pede update incorporado ao RomFS da base. Não adicionar outra vez todo o pacote do update ao tamanho de uma pasta já mesclada; pacote separado não medido.",
+      "source_ids": [
+        "F262",
+        "F263",
+        "F264"
+      ],
+      "projects": {
+        "mkw-recomp": {
+          "source_url": "https://github.com/adriadam10/mkw-recomp",
+          "tags": [
+            "v0.1.18"
+          ]
+        }
+      },
+      "media": {
+        "value": 22.3,
+        "unit": "GB",
+        "approximate": true,
+        "retail_reference": true
+      },
+      "edition": "1.0.0 ou 1.8.0",
+      "components": [
+        {
+          "label": "Update 1.8.0",
+          "kind": "included_update",
+          "size": null
+        }
+      ]
+    },
+    "god-of-war-chains-of-olympus": {
+      "format": "ISO UMD PSP USA UCUS-98653; CHD opcional",
+      "confidence": "high",
+      "reference": "~1,61 GB (1,50 GiB)",
+      "notes": "O perfil GetAll 1.6.0 é exclusivamente USA. CHD tem tamanho variável e a preparação pode gerar uma cópia descomprimida; não usar este valor como tamanho do CHD nem do build final.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F265",
+        "F266"
+      ],
+      "projects": {
+        "gow-psp-recomp-chains-of-olympus": {
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp",
+          "tags": [
+            "v1.6.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1605664768
+      }
+    },
+    "god-of-war-ghost-of-sparta": {
+      "format": "ISO UMD PSP USA UCUS-98737; CHD opcional",
+      "confidence": "high",
+      "reference": "~1,75 GB (1,63 GiB)",
+      "notes": "O perfil GetAll 1.6.0 é exclusivamente USA. CHD tem tamanho variável e a preparação pode gerar uma cópia descomprimida; não usar este valor como tamanho do CHD nem do build final.",
+      "updates_note": "O perfil não pede update oficial separado da mídia. Atualizações do port/addon são independentes e não estão somadas a esta estimativa.",
+      "source_ids": [
+        "F265",
+        "F267"
+      ],
+      "projects": {
+        "gow-psp-recomp-ghost-of-sparta": {
+          "source_url": "https://github.com/DrummingBird1/gow-psp-recomp",
+          "tags": [
+            "v1.6.0"
+          ]
+        }
+      },
+      "media": {
+        "bytes": 1747714048
+      }
+    }
+  }
+}

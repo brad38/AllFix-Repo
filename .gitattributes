@@ -1,3 +1,4 @@
 /releases.json text eol=lf
+/storage.json text eol=lf
 /release-previews/** text eol=lf
 /release-history/** text eol=lf
