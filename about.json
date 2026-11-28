@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "language": "pt-BR",
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-28",
   "notice": "Textos em português brasileiro prontos para exibição. Verificar documentação oficial antes de confiar em requisitos, status de desenvolvimento ou recursos de projetos.",
   "games": {
     "super-mario-64": {
@@ -496,8 +496,8 @@
     },
     "sonic-the-hedgehog-1-2-2013": {
       "title": "Sonic the Hedgehog 1 & 2 (2013)",
-      "description": "Versões de Sonic 1 e Sonic 2 para dispositivos modernos, baseadas nos jogos clássicos de plataforma em 2D.",
-      "description_source_url": null,
+      "description": "O projeto associado usa a Retro Engine v4 para executar Sonic the Hedgehog ou Sonic the Hedgehog 2 a partir dos dados da respectiva remasterização para dispositivos móveis, lançada em 2013.",
+      "description_source_url": "https://github.com/RSDKModding/RSDKv4-Decompilation",
       "review_status": "reviewed_pt_br",
       "description_type": "resumo_editorial_do_jogo"
     },
@@ -581,13 +581,6 @@
     "the-simpsons-game": {
       "title": "The Simpsons Game",
       "description": "Jogo de ação e plataforma com membros da família Simpson, cada um com habilidades próprias.",
-      "description_source_url": null,
-      "review_status": "reviewed_pt_br",
-      "description_type": "resumo_editorial_do_jogo"
-    },
-    "dead-rising-2-case-zero-case-west": {
-      "title": "Dead Rising 2: Case Zero & Case West",
-      "description": "Dois episódios derivados de Dead Rising 2, com combate contra zumbis, missões e personagens da série.",
       "description_source_url": null,
       "review_status": "reviewed_pt_br",
       "description_type": "resumo_editorial_do_jogo"
@@ -757,6 +750,41 @@
       "title": "Mario Kart World",
       "description": "Jogo de corrida da Nintendo para Switch 2 que conecta circuitos em um mundo amplo, com deslocamento livre entre áreas e provas com numerosos pilotos. Traz corridas, desafios e exploração.",
       "description_source_url": "https://www.nintendo.com/pt-br/store/products/mario-kart-world-switch-2/",
+      "review_status": "reviewed_pt_br",
+      "description_type": "resumo_editorial_do_jogo"
+    },
+    "the-legend-of-zelda-ocarina-of-time-switch-2": {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "description": "Remake de Ocarina of Time para Nintendo Switch 2. Link viaja entre duas épocas para impedir os planos de Ganondorf, com cenários refeitos, cenas dubladas, trilha orquestrada e controles de câmera atualizados.",
+      "description_source_url": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-125697/",
+      "review_status": "reviewed_pt_br",
+      "description_type": "resumo_editorial_do_jogo"
+    },
+    "dead-rising-2-case-zero": {
+      "title": "Dead Rising 2: Case Zero",
+      "description": "Prólogo de Dead Rising 2. Chuck Greene tenta resgatar sobreviventes e escapar com a filha, Katey, da cidade de Still Creek, tomada por zumbis.",
+      "description_source_url": "https://www.xbox.com/en-US/games/store/dr2-case-zero/bq7nxm75njdg",
+      "review_status": "reviewed_pt_br",
+      "description_type": "resumo_editorial_do_jogo"
+    },
+    "dead-rising-2-case-west": {
+      "title": "Dead Rising 2: Case West",
+      "description": "Episódio de Dead Rising 2 em que Chuck Greene se une a Frank West para investigar uma instalação da Phenotrans e encontrar provas sobre o surto.",
+      "description_source_url": "https://www.xbox.com/en-us/games/store/dead-rising-2-case-west/bnx5m7m25w16",
+      "review_status": "reviewed_pt_br",
+      "description_type": "resumo_editorial_do_jogo"
+    },
+    "sonic-the-hedgehog-2013": {
+      "title": "Sonic the Hedgehog (2013)",
+      "description": "Remasterização para dispositivos móveis do primeiro jogo da série. Sonic atravessa fases de plataforma para impedir que Dr. Eggman capture os animais de South Island.",
+      "description_source_url": "https://teamforeverdev.github.io/projects.html",
+      "review_status": "reviewed_pt_br",
+      "description_type": "resumo_editorial_do_jogo"
+    },
+    "sonic-the-hedgehog-2-2013": {
+      "title": "Sonic the Hedgehog 2 (2013)",
+      "description": "Remasterização para dispositivos móveis de Sonic the Hedgehog 2. Sonic e Tails enfrentam Dr. Eggman em West Side Island, com a inclusão da fase Hidden Palace Zone.",
+      "description_source_url": "https://teamforeverdev.github.io/projects.html",
       "review_status": "reviewed_pt_br",
       "description_type": "resumo_editorial_do_jogo"
     }
@@ -6292,7 +6320,7 @@
       }
     },
     "dead-rising-2-case-zero-xenon-recomp": {
-      "game_id": "dead-rising-2-case-zero-case-west",
+      "game_id": "dead-rising-2-case-zero",
       "fallback_name": "Dead_Rising_2_Case_Zero_Xenon_Recomp",
       "description_pt": "Recompilação estática XenonRecomp + Vulkan 1.3, até 5K, 21:9, 60+ FPS, MSAA, teclado/mouse de DR2 PC, co-op online 2P e conquistas via XenonLive_Launcher, limite de nível 50 e suporte a mods DR2-Studio.",
       "description_status": "reviewed_pt_br",
@@ -6348,7 +6376,7 @@
       }
     },
     "dead-rising-2-case-west-xenon-recomp": {
-      "game_id": "dead-rising-2-case-zero-case-west",
+      "game_id": "dead-rising-2-case-west",
       "fallback_name": "Dead_Rising_2_Case_West_Xenon_Recomp",
       "description_pt": "Recompilação estática irmã de Case Zero com mesma base XenonRecomp + Vulkan 1.3, 5K, ultrawide, 60+ FPS, teclado/mouse nativos, co-op online 2P via XenonLive_Launcher e suporte a mods.",
       "description_status": "reviewed_pt_br",
@@ -6508,13 +6536,13 @@
       }
     },
     "hookshot-zelda-oot-port": {
-      "game_id": "the-legend-of-zelda-ocarina-of-time",
+      "game_id": "the-legend-of-zelda-ocarina-of-time-switch-2",
       "fallback_name": "Hookshot",
-      "description_pt": "Recompilação estática experimental da edição de Ocarina of Time para Nintendo Switch 2 em executáveis nativos para Windows e Linux. O Hookshot Builder prepara o jogo a partir dos arquivos do próprio usuário; não acompanha o jogo e ainda apresenta problemas conhecidos.",
+      "description_pt": "Recompilação nativa experimental do remake de Ocarina of Time para Nintendo Switch 2, com suporte a Windows e Linux. O Hookshot Builder verifica os arquivos da cópia do usuário e compila o jogo localmente.",
       "description_status": "reviewed_pt_br",
-      "description_source_url": "https://raw.githubusercontent.com/ZuanCrisp/Zelda-OOT-Port/HEAD/readme.md",
+      "description_source_url": "https://github.com/ItsNotRexed/Hookshot",
       "development_status_reported": "Experimental; o desenvolvedor relata acesso à jogabilidade, mas ainda há travamentos, erros gráficos e variação de desempenho.",
-      "description_review_note": "Resumo editorial elaborado a partir do README, da documentação e das releases em 23/11/2026. Instalação e funcionamento não foram testados pelo All-Fix; instalação GetAll desabilitada.",
+      "description_review_note": "Resumo baseado no repositório oficial e na release v3.0.2. A integração do GetAll está disponível no canal de testes e o primeiro boot com a mídia original aguarda homologação.",
       "legacy_audit": {
         "developer": null,
         "version": {
@@ -7871,7 +7899,7 @@
       }
     },
     "sonic-1-forever": {
-      "game_id": "sonic-the-hedgehog-1-2-2013",
+      "game_id": "sonic-the-hedgehog-2013",
       "fallback_name": "Sonic 1 Forever",
       "description_pt": "Projeto independente do overhaul Sonic 1 Forever (fork RSDKv4) com widescreen, modos extras e suporte a mods; requer Data.rsdk ou APK legitimo do Sonic the Hedgehog (2013).",
       "description_status": "reviewed_pt_br",
@@ -7926,7 +7954,7 @@
       }
     },
     "sonic-2-absolute": {
-      "game_id": "sonic-the-hedgehog-1-2-2013",
+      "game_id": "sonic-the-hedgehog-2-2013",
       "fallback_name": "Sonic 2 Absolute",
       "description_pt": "Projeto independente do overhaul Sonic 2 Absolute (fork RSDKv4) com restauracoes, melhorias visuais e suporte a mods; requer Data.rsdk ou APK legitimo do Sonic the Hedgehog 2 (2013).",
       "description_status": "reviewed_pt_br",

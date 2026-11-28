@@ -29,6 +29,18 @@ ALLOWED_PLATFORM_GROUPS = frozenset({
 })
 
 
+# Edition corrections with an unchanged project identity. Keep the historical
+# guards for all other moves. See RELEASE-DATES.md for the upstream sources.
+EDITION_CORRECTIONS = {
+    ("hookshot-zelda-oot-port", "the-legend-of-zelda-ocarina-of-time",
+     "the-legend-of-zelda-ocarina-of-time-switch-2"),
+    ("dead-rising-2-case-zero-xenon-recomp", "dead-rising-2-case-zero-case-west", "dead-rising-2-case-zero"),
+    ("dead-rising-2-case-west-xenon-recomp", "dead-rising-2-case-zero-case-west", "dead-rising-2-case-west"),
+    ("sonic-1-forever", "sonic-the-hedgehog-1-2-2013", "sonic-the-hedgehog-2013"),
+    ("sonic-2-absolute", "sonic-the-hedgehog-1-2-2013", "sonic-the-hedgehog-2-2013"),
+}
+
+
 def require(condition: bool, detail: str) -> None:
     if not condition:
         raise ValueError(detail)
@@ -100,7 +112,7 @@ def validate_archival_history(catalog: dict, excluded: dict, base: dict,
         for project in game["projects"]:
             pid = project["id"]
             if pid in current:
-                require(current[pid] == game["id"],
+                require(current[pid] == game["id"] or (pid, game["id"], current[pid]) in EDITION_CORRECTIONS,
                         f"{pid}: preserve the existing game/project association")
                 continue
             require(pid in archived, f"{pid}: removed project missing from exclusion register")

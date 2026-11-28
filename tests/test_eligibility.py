@@ -108,6 +108,17 @@ class AdmissionTests(unittest.TestCase):
                                        {"projects": {}}, original)
 
 
+    def test_hookshot_edition_correction_preserves_project_history(self):
+        project = {"id": "hookshot-zelda-oot-port", "added_at": "2026-11-23"}
+        before = {"games": [{"id": "the-legend-of-zelda-ocarina-of-time", "projects": [project]}]}
+        after = {"games": [{"id": "the-legend-of-zelda-ocarina-of-time-switch-2",
+                            "added_at": project["added_at"], "projects": [copy.deepcopy(project)]}]}
+        validate_archival_history(after, {"projects": {}}, before)
+        validate_addition_history(after, before)
+        after["games"][0]["projects"][0]["added_at"] = "2026-11-28"
+        with self.assertRaisesRegex(ValueError, "data de inclusão"):
+            validate_addition_history(after, before)
+
     def test_existing_exclusion_cannot_be_dropped_or_reactivated_with_new_dates(self):
         previous = {"projects": {"port": {
             "game_id": "game", "project": {"id": "port", "added_at": "2026-11-22"},

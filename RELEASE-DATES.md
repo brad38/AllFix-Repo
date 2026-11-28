@@ -10,6 +10,7 @@ As datas de inclusão vieram da primeira inclusão efetiva dos IDs no histórico
 | --- | --- | --- | --- |
 | super-mario-64 | 1996-06-23 | [Referência](https://gamesdb.launchbox-app.com/games/details/216) | Data da edição japonesa de Nintendo 64. |
 | the-legend-of-zelda-ocarina-of-time | 1998-11-21 | [Referência](https://gamesdb.launchbox-app.com/games/details/161) |  |
+| the-legend-of-zelda-ocarina-of-time-switch-2 | 2026-11-05 | [Nintendo](https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-125697/) | Remake de Nintendo Switch 2 utilizado pelo [Hookshot](https://github.com/ItsNotRexed/Hookshot/releases/tag/v3.0.2). Capa recortada do packshot oficial. |
 | the-legend-of-zelda-majora-s-mask | 2000-04-27 | [Referência](https://gamesdb.launchbox-app.com/games/details/175) |  |
 | star-fox-64 | 1997-04-27 | [Referência](https://gamesdb.launchbox-app.com/games/details/4) |  |
 | mario-kart-64 | 1996-12-14 | [Referência](https://gamesdb.launchbox-app.com/games/details/266) |  |
@@ -80,6 +81,8 @@ As datas de inclusão vieram da primeira inclusão efetiva dos IDs no histórico
 | shadow-the-hedgehog | 2005-11-15 | [Referência](https://gamesdb.launchbox-app.com/games/details/6189) |  |
 | sonic-adventure | 1998-12-23 | [Referência](https://gamesdb.launchbox-app.com/games/details/2416) |  |
 | sonic-the-hedgehog-1-2-2013 | 2013-12-12 | [Referência](https://gamesdb.launchbox-app.com/games/details/162876) | Mais recente do grupo. Sonic 1 (maio de 2013), Sonic 2 (2013-12-12), remasterizações Android. |
+| sonic-the-hedgehog-2013 | 2013-05-17 | [MobyGames](https://www.mobygames.com/game/6579/sonic-the-hedgehog/releases/android/) | Remaster Android usado pelo [Sonic 1 Forever](https://teamforeverdev.github.io/projects.html). |
+| sonic-the-hedgehog-2-2013 | 2013-12-12 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/162876) | Remaster móvel de 2013 usado pelo [Sonic 2 Absolute](https://teamforeverdev.github.io/projects.html). |
 | sonic-3-knuckles | 1994-10-18 | [Referência](https://gamesdb.launchbox-app.com/games/details/14066) | Combinação Sonic 3 & Knuckles no Mega Drive/Genesis. |
 | outrun | 1986-09-20 | [Referência](https://gamesdb.launchbox-app.com/games/details/7874) |  |
 | forza-horizon | 2012-10-23 | [Referência](https://mb.cision.com/Public/110/9269203/a90856b427c61cdb.pdf) | Ficha Xbox 360, Américas e Ásia. |
@@ -92,7 +95,8 @@ As datas de inclusão vieram da primeira inclusão efetiva dos IDs no histórico
 | peter-jackson-s-king-kong | 2005-11-22 | [Referência](https://gamesdb.launchbox-app.com/games/details/13804) | Edição Xbox 360. |
 | earthworm-jim-hd | 2010-06-09 | [Referência](https://gamesdb.launchbox-app.com/games/details/94365) |  |
 | the-simpsons-game | 2007-10-30 | [Referência](https://gamesdb.launchbox-app.com/games/details/10925) |  |
-| dead-rising-2-case-zero-case-west | 2010-12-27 | [Referência](https://gamesdb.launchbox-app.com/games/details/17573) | Mais recente do grupo. Case Zero (2010-08-31), Case West (2010-12-27). |
+| dead-rising-2-case-zero | 2010-08-31 | [LaunchBox](https://gamesdb.launchbox-app.com/games/details/17573), [Xbox](https://www.xbox.com/en-US/games/store/dr2-case-zero/bq7nxm75njdg) | Prólogo independente do Xbox 360. A capa vem da Xbox Store e a data segue o lançamento original de XBLA. |
+| dead-rising-2-case-west | 2010-12-27 | [Xbox](https://www.xbox.com/en-us/games/store/dead-rising-2-case-west/bnx5m7m25w16) | Episódio independente do Xbox 360. A data segue o lançamento original de XBLA, conforme o registro histórico da entrada conjunta. |
 | dead-or-alive-xtreme-beach-volleyball | 2003-01-22 | [Referência](https://gamesdb.launchbox-app.com/games/details/15547) |  |
 | 3-on-3-nhl-arcade | 2009-02-11 | [Referência](https://gamesdb.launchbox-app.com/games/details/30595) |  |
 | shadow-of-the-colossus | 2018-02-06 | [Referência](https://www.playstation.com/en-us/games/shadow-of-the-colossus/) | Remake de PS4. |
@@ -118,3 +122,10 @@ As datas de inclusão vieram da primeira inclusão efetiva dos IDs no histórico
 | ssx-2012 | 2012-02-28 | [Referência](https://gamesdb.launchbox-app.com/games/details/12523) | Edição de Xbox 360. |
 | donkey-kong-bananza | 2025-07-17 | [Referência](https://www.nintendo.com/us/store/games/games-with-donkey-kong/) | Edição de Switch 2. |
 | mario-kart-world | 2025-06-05 | [Referência](https://www.nintendo.com/us/store/games/games-with-donkey-kong/) | Edição de Switch 2. |
+
+
+### Revisão de agrupamentos
+
+Os vínculos foram conferidos pela mídia aceita pelos projetos. Ship of Harkinian utiliza a edição de Nintendo 64. Hookshot usa o remake de Switch 2. Case Zero e Case West têm pacotes XBLA e projetos distintos. Sonic 1 Forever e Sonic 2 Absolute usam, cada um, os arquivos de um jogo móvel diferente. A Retro Engine v4 continua na entrada compartilhada porque executa os dois jogos.
+
+The Wind Waker (GameCube) e The Wind Waker HD (Wii U) já têm entradas próprias. Os ports alternativos de Super Mario 64, Majora's Mask e Mario Kart 64 continuam associados às respectivas edições de Nintendo 64. Projetos que abrangem vários títulos no mesmo pacote, como OpenGOAL e GTA Stories Recompiled, preservam suas entradas compartilhadas.

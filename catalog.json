@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "catalog_version": "2026-11-27-functional-eligibility-review",
+  "catalog_version": "2026-11-28-game-editions",
   "language": "pt-BR",
   "requirements_file": "requirements.json",
   "about_file": "about.json",
@@ -168,7 +168,21 @@
             "automation_availability": "available_contract",
             "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente."
           }
-        },
+        }
+      ],
+      "release_date": "1998-11-21",
+      "added_at": "2026-11-22"
+    },
+    {
+      "id": "the-legend-of-zelda-ocarina-of-time-switch-2",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "platform_group": "Nintendo Switch 2",
+      "category": null,
+      "cover": "https://assets.nintendo.com/image/upload/c_crop,g_north_west,x_165,y_61,w_588,h_957/f_auto,q_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/The%20Legend%20of%20Zelda%20Ocarina%20of%20Time/1920x1080_Packshot_EN_1",
+      "banner": "https://assets.nintendo.com/image/upload/f_auto,q_auto/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Software/The%20Legend%20of%20Zelda%20Ocarina%20of%20Time/125697-125698-nintendo-the-legend-of-zelda-ocarina-of-time-ss-1-1280x720",
+      "screenshots": [],
+      "featured": false,
+      "projects": [
         {
           "id": "hookshot-zelda-oot-port",
           "source": {
@@ -190,8 +204,8 @@
           }
         }
       ],
-      "release_date": "1998-11-21",
-      "added_at": "2026-11-22"
+      "release_date": "2026-11-05",
+      "added_at": "2026-11-23"
     },
     {
       "id": "the-legend-of-zelda-majora-s-mask",
@@ -2914,7 +2928,21 @@
             "automation_availability": "available_contract",
             "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente."
           }
-        },
+        }
+      ],
+      "release_date": "2013-12-12",
+      "added_at": "2026-11-22"
+    },
+    {
+      "id": "sonic-the-hedgehog-2013",
+      "title": "Sonic the Hedgehog (2013)",
+      "platform_group": "Android",
+      "category": null,
+      "cover": null,
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
         {
           "id": "sonic-1-forever",
           "source": {
@@ -2934,7 +2962,21 @@
             "automation_availability": "available_contract",
             "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente."
           }
-        },
+        }
+      ],
+      "release_date": "2013-05-17",
+      "added_at": "2026-11-24"
+    },
+    {
+      "id": "sonic-the-hedgehog-2-2013",
+      "title": "Sonic the Hedgehog 2 (2013)",
+      "platform_group": "Android",
+      "category": null,
+      "cover": null,
+      "banner": null,
+      "screenshots": [],
+      "featured": false,
+      "projects": [
         {
           "id": "sonic-2-absolute",
           "source": {
@@ -2957,7 +2999,7 @@
         }
       ],
       "release_date": "2013-12-12",
-      "added_at": "2026-11-22"
+      "added_at": "2026-11-24"
     },
     {
       "id": "sonic-3-knuckles",
@@ -3389,12 +3431,12 @@
       "added_at": "2026-11-22"
     },
     {
-      "id": "dead-rising-2-case-zero-case-west",
-      "title": "Dead Rising 2: Case Zero & Case West",
+      "id": "dead-rising-2-case-zero",
+      "title": "Dead Rising 2: Case Zero",
       "platform_group": "Xbox 360",
       "category": null,
-      "cover": "https://cdn2.steamgriddb.com/grid/9ba0ccf0a69ae15c85d1b289baa4d494.png",
-      "banner": "https://cdn2.steamgriddb.com/hero/2871ee1691ab11acaf09b65164f23f59.jpg",
+      "cover": "https://store-images.s-microsoft.com/image/apps.63443.68986442111799329.4a16759a-deb9-4161-949d-716f33cb8595.6470ed65-e989-4dff-8f1d-e59247e17afa",
+      "banner": "https://store-images.s-microsoft.com/image/apps.41395.68986442111799329.4a16759a-deb9-4161-949d-716f33cb8595.cdab093e-6274-4898-b996-6f8b1628e834",
       "screenshots": [],
       "featured": false,
       "projects": [
@@ -3417,7 +3459,21 @@
             "automation_availability": "available_contract",
             "notice_pt": "Há evidência de jogabilidade no projeto oficial. A validação da instalação pelo GetAll é registrada separadamente."
           }
-        },
+        }
+      ],
+      "release_date": "2010-08-31",
+      "added_at": "2026-11-22"
+    },
+    {
+      "id": "dead-rising-2-case-west",
+      "title": "Dead Rising 2: Case West",
+      "platform_group": "Xbox 360",
+      "category": null,
+      "cover": "https://store-images.s-microsoft.com/image/apps.19751.67652959556940303.83807853-e681-4772-9435-a841602b9594.810cd934-0daa-4114-9e92-4b9790b8bd4e",
+      "banner": "https://store-images.s-microsoft.com/image/apps.296.67652959556940303.83807853-e681-4772-9435-a841602b9594.b53050ff-6d8e-4ab6-be06-8f6350f05b9b",
+      "screenshots": [],
+      "featured": false,
+      "projects": [
         {
           "id": "dead-rising-2-case-west-xenon-recomp",
           "source": {
