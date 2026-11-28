@@ -1,0 +1,58 @@
+name: Atualizar releases da Loja
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, 'work/catalog-release-index']
+    paths:
+      - catalog.json
+      - release-preview-refs.json
+      - scripts/update_releases.py
+      - .github/workflows/update-releases.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: store-releases-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/work/catalog-release-index'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/store-release-http.json
+          key: store-releases-v1-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            store-releases-v1-${{ github.ref_name }}-
+      - name: Coletar e validar metadados oficiais
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/update_releases.py --http-cache "$RUNNER_TEMP/store-release-http.json"
+          python scripts/update_releases.py --validate
+      - name: Publicar índice e históricos em um único commit
+        run: |
+          git add -A -- releases.json release-previews
+          if [ -d release-history ] || [ -n "$(git ls-files release-history)" ]; then git add -A -- release-history; fi
+          if git diff --cached --quiet; then exit 0; fi
+          upstream="$(git ls-remote origin "$GITHUB_REF" | cut -f1)"
+          if [ "$upstream" != "$(git rev-parse HEAD)" ]; then
+            echo "O catálogo mudou durante a coleta. O próximo job atualizará o índice."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(store): atualizar índice de releases"
+          git push origin "HEAD:$GITHUB_REF"

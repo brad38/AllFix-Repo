@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": ["schema_version", "catalog_ref", "catalog_sha256", "updated_at", "projects", "repositories"],
+      "properties": {
+        "schema_version": { "const": 1 },
+        "catalog_ref": { "type": ["string", "null"], "pattern": "^[0-9a-f]{40}$" },
+        "catalog_sha256": { "$ref": "#/$defs/sha256" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "projects": { "type": "object", "additionalProperties": { "type": ["string", "null"] } },
+        "repositories": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["state", "updated_at", "history_sha256", "releases"],
+            "properties": {
+              "state": { "enum": ["ok", "pending", "unavailable", "temporary_failure", "rate_limited", "forbidden"] },
+              "updated_at": { "type": ["string", "null"], "format": "date-time" },
+              "history_sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+              "releases": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/release" } }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": ["schema_version", "repository", "releases"],
+      "properties": {
+        "schema_version": { "const": 1 },
+        "repository": { "type": "string" },
+        "releases": { "type": "array", "maxItems": 4000, "items": { "$ref": "#/$defs/release" } }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "release": {
+      "type": "object",
+      "required": ["tag_name", "name", "published_at", "draft", "prerelease", "html_url", "assets"],
+      "properties": {
+        "tag_name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "name": { "type": "string" },
+        "published_at": { "type": "string", "format": "date-time" },
+        "draft": { "const": false },
+        "prerelease": { "type": "boolean" },
+        "html_url": { "type": "string", "format": "uri" },
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "size", "browser_download_url"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+              "size": { "type": "integer", "minimum": 1 },
+              "browser_download_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+              "digest": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
