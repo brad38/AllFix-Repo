@@ -7902,7 +7902,7 @@
       "source_url": "https://github.com/z3xox/Tenkaichi3Decomp/releases/tag/v0.1.39.6",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, GPU com Vulkan, cerca de 4 GB livres. O autor recomenda CPU x86-64 intermediária recente. O projeto oferece OpenGL como alternativa quando Vulkan falha.",
-      "installation": "Extraia o ZIP oficial, abra Tenkaichi3Decomp-setup.exe e selecione sua ISO original norte-americana de PS2 sem modificações (SLUS-21678).",
+      "installation": "Selecione sua ISO original americana de Dragon Ball Z: Budokai Tenkaichi 3 para PS2 (SLUS-21678). O instalador oficial verifica o disco, extrai os dados e executa seu teste interno. Ao concluir, use Jogar. Nenhum jogo está incluído.",
       "build": "Distribuição oficial com binário Windows. O repositório documenta a compilação do port a partir das fontes.",
       "general": "O online está em desenvolvimento. Há relatos de falhas ao entrar em arenas em algumas configurações.",
       "source_text": {
@@ -7951,7 +7951,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/z3xox/Tenkaichi3Decomp"
       }
     },
@@ -7961,7 +7961,7 @@
       "source_url": "https://github.com/z3xox/BT3-Recomp/blob/e22a34beb564e2d0f32bd60b02f0a95d9645ddcc/README.md",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, CPU SSE4.1, OpenGL 3.3 como mínimo informado, 8 GB de RAM e cerca de 6 GB de espaço.",
-      "installation": "Forneça sua ISO de PS2 dos EUA (SLUS-21678) ao build oficial do projeto. A saída Windows inicia pelo executável gerado.",
+      "installation": "Selecione a ISO original americana de Budokai Tenkaichi 3 para PS2 (SLUS-21678). O All-Fix verifica o disco, prepara as ferramentas e executa a compilação oficial com ClangCL. Depois importa os dados com o conversor do próprio projeto. A primeira instalação pode demorar. Nenhum jogo está incluído.",
       "build": "Build por scripts do autor com Visual Studio 2022 Build Tools e Clang, CMake, Ninja, Python e Git. A documentação oficial descreve a geração do pacote portátil.",
       "general": "Os testes documentam cerca de 22 a 27 FPS em combate no Windows, falhas visuais e FMVs puladas. A disponibilidade de binário público foi verificada como ausente nesta revisão.",
       "source_text": {
@@ -8010,7 +8010,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/z3xox/BT3-Recomp"
       }
     },
@@ -8020,7 +8020,7 @@
       "source_url": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection/releases/tag/v1.5.7.1",
       "verified_at": "2026-11-28",
       "system": "Windows x64 com GPU e driver compatíveis com Direct3D 12. DLSS depende de placa compatível.",
-      "installation": "Abra dbz3.exe do ZIP oficial e forneça sua ISO completa de Xbox 360 ou a pasta DBZ3 com o executável e os dados US ou EU correspondentes.",
+      "installation": "Selecione a ISO original de Dragon Ball Z: Budokai HD Collection para Xbox 360 ou sua pasta DBZ3 completa. O All-Fix identifica o executável de Budokai 3, verifica os dados da mesma região e prepara o launcher oficial. Aceita as edições americana e europeia. Nenhum jogo está incluído.",
       "build": "O ZIP Windows é distribuído pelo mantenedor. O kit de criação de mods é separado.",
       "general": "O port executa Budokai 3 HD. Importar assets de outros jogos para mods é um recurso distinto. Modos Tag Team e online são beta.",
       "source_text": {
@@ -8069,7 +8069,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection"
       }
     },
@@ -8079,7 +8079,7 @@
       "source_url": "https://github.com/jorjbarbosa/naruto-rise-recomp/releases/tag/v0.4.2-beta",
       "verified_at": "2026-11-28",
       "system": "Windows x64, GPU e driver com Direct3D 12 ou Vulkan. Controle SDL recomendado.",
-      "installation": "Use o ZIP Windows da beta oficial v0.4.2 e selecione a cópia própria de Xbox 360, como ISO ou pasta completa contendo default.xex e os dados do disco.",
+      "installation": "Selecione sua ISO ou pasta original completa de Naruto: Rise of a Ninja para Xbox 360. O All-Fix confere todos os arquivos pelo manifesto oficial e prepara o runtime portátil; configurações, saves e DLC permanecem no menu oficial.",
       "build": "A release v0.4.2-beta pertence à implementação ReXGlue. A branch atual foi reescrita com XenonRecomp e documenta compilação própria.",
       "general": "Beta com relatos de falhas e elementos de cenário ausentes em algumas arenas.",
       "source_text": {
@@ -8128,7 +8128,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/jorjbarbosa/naruto-rise-recomp"
       }
     },
@@ -8138,7 +8138,7 @@
       "source_url": "https://github.com/jorjbarbosa/broken-bond-recomp/releases/tag/v0.2.0-beta",
       "verified_at": "2026-11-28",
       "system": "Windows x64, runtime Microsoft Visual C++ x64 e GPU Direct3D 12 ou Vulkan 1.2.",
-      "installation": "Extraia o ZIP oficial, execute broken_bond.exe e indique sua ISO ou a pasta completa do disco de Xbox 360 (Title ID 55530825, Media ID 09FFE047).",
+      "installation": "Selecione sua ISO ou pasta original completa de Naruto: The Broken Bond para Xbox 360. O All-Fix verifica a revisão oficial do default.xex, importa os dados e usa a entrada de mídia documentada pelo runtime portátil.",
       "build": "O ZIP portátil contém o runtime. O build de fonte usa as ferramentas C++ do Visual Studio e o guia oficial.",
       "general": "Beta. Há relatos de falhas em sessões, incluindo durante o treino de Rasengan. Preserve seus saves.",
       "source_text": {
@@ -8187,7 +8187,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/jorjbarbosa/broken-bond-recomp"
       }
     },
@@ -8197,7 +8197,7 @@
       "source_url": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo/releases/tag/v0.3.5",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, CPU com AVX, Vulkan 1.1, 4 GB de RAM.",
-      "installation": "Use o ZIP Windows x64 da tag v0.3.5, abra NarutoStormGenerations.exe e selecione a pasta extraída da sua cópia norte-americana de Xbox 360 (Title ID 4E4D0842).",
+      "installation": "Selecione sua mídia original NTSC-U de Naruto Storm Generations. O All-Fix verifica o SHA-1 oficial do default.xex e importa a pasta completa. Na primeira abertura, use ESCOLHER PASTA no launcher oficial e selecione game nesta instalação.",
       "build": "O port é de código fechado. O ZIP oficial v0.3.5 foi conferido pelo SHA-256 publicado e contém o executável Windows. A documentação atribui a recompilação a XenonRecomp.",
       "general": "Há relatos de estalos no áudio, problemas com controle e travamento ao minimizar no Windows. As mudanças recentes do Android podem não estar no ZIP para PC. O código-fonte do port não é público.",
       "source_text": {
@@ -8246,7 +8246,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Na primeira abertura, selecione a pasta game no launcher oficial.",
         "official_repository": "https://github.com/Masterllgod/naruto-storm-generations-port-nativo"
       }
     },
@@ -8256,7 +8256,7 @@
       "source_url": "https://github.com/mapleleafjack/ClashOfNinja-recomp/releases/tag/v1.7.2",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, conexão para baixar as ferramentas oficiais na primeira compilação e uma pasta sem espaços no caminho.",
-      "installation": "Abra NarutoLauncher, selecione Naruto: Clash of Ninja 2 e indique sua imagem GNUEDA. O launcher extrai o disco e compila o executável individual naruto2.",
+      "installation": "Selecione sua ISO ou GCM original de Clash of Ninja 2 (GNUEDA). O All-Fix usa o launcher, extrator, mapa de símbolos e compilador oficiais v1.7.2. Escolha uma pasta de instalação sem espaços, conforme o requisito oficial do compilador Windows.",
       "build": "O pacote Windows provisiona MinGW-w64 e ferramentas auxiliares. A documentação descreve também o build da versão naruto2 a partir da linha de comando.",
       "general": "O upstream demonstrou uma partida reproduzível com entrada roteirizada. A cobertura dos outros modos e de sessões longas ainda é limitada.",
       "source_text": {
@@ -8305,7 +8305,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/mapleleafjack/ClashOfNinja-recomp"
       }
     },
@@ -8315,7 +8315,7 @@
       "source_url": "https://github.com/otavix010/gow-ascension-pc/blob/1202db2426704810adcb1226122583b4e3c4ce6b/README.md",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, GPU Direct3D 12 e 16 GB de RAM. AVX2 recomendado. O modo compatível exige SSE4.2 e tem desempenho menor.",
-      "installation": "Forneça ao Otavix Launcher sua cópia em pasta de PS3 em uma edição listada na documentação, além do firmware oficial e da atualização 1.04 quando solicitados.",
+      "installation": "Selecione seu disco decriptado BCUS98232, BCES01741 ou BCES01742. O gerador oficial obtém o update 1.04 da região correta e o firmware da Sony, verifica os hashes e compila o port. Escolha uma pasta sem espaços. Uma pasta original selecionada permanece no local e precisa continuar disponível.",
       "build": "A geração reproduzível usa o gerador do autor com Python e Visual Studio 2022 Build Tools com Clang. O launcher oferece o mesmo fluxo.",
       "general": "Pode engasgar na compilação de shaders ou perder FPS em cenas com muitos efeitos. O port possui ajuste de limite a 60 FPS.",
       "source_text": {
@@ -8364,7 +8364,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/otavix010/gow-ascension-pc"
       }
     },
@@ -8373,8 +8373,8 @@
       "verification_status": "documented_in_readme",
       "source_url": "https://github.com/bc160201983/GoW-Ascension-Recomp/releases/tag/v0.2.0",
       "verified_at": "2026-11-28",
-      "system": "Windows 10 ou 11 x64. O guia oficial lista as dependências do compilador para build a partir das fontes.",
-      "installation": "Use o pacote Windows v0.2.0 e selecione a ISO ou pasta de uma edição de disco compatível de PS3 (BCUS98232 ou BCES01741).",
+      "system": "Windows 10/11 x64, CPU com AVX2 e GPU com Direct3D 12 / Shader Model 6, conforme o projeto oficial.",
+      "installation": "Selecione sua pasta ou ISO decriptada BCES01741/BCUS98232 v1.00. A preparação usa os módulos oficiais da release 0.2.0 e abre o launcher completo, preservando suas configurações. O jogo continua lendo a mídia original; não a mova após instalar.",
       "build": "A release documenta importação direta no launcher. Para compilar a partir das fontes, siga o guia do autor para a edição e o EBOOT compatíveis.",
       "general": "Há relatos de queda de FPS em templos e engasgos na primeira compilação de shaders. Partidas online exigem a mesma região e o passe original.",
       "source_text": {
@@ -8423,7 +8423,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/bc160201983/GoW-Ascension-Recomp"
       }
     },
@@ -8433,7 +8433,7 @@
       "source_url": "https://github.com/sethlikepie/Gow2HD-Windows/releases/tag/v0.1.0",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, CPU AVX2, GPU Direct3D 12 e cerca de 7,5 a 14 GB livres conforme a origem da mídia.",
-      "installation": "Forneça a versão PSN americana NPUA80491 v01.00, em pasta ou pacote próprio, e sua licença correspondente ou o executável já preparado na forma aceita pelo projeto.",
+      "installation": "Selecione sua pasta ou PKG completo NPUA80491 v01.00 e sua licença RAP ou EBOOT.ELF. O build.py oficial baixa ferramentas verificadas e compila o jogo localmente. Se usar uma pasta, mantenha-a disponível para jogar. Nenhum jogo ou licença está incluído.",
       "build": "O launcher oficial baixa ferramentas verificadas e gera gow2hd.exe localmente. Existe build alternativo pelas fontes publicadas.",
       "general": "Checkpoints foram testados em Rodes. Algumas cenas podem ter carregamento demorado e comportamentos ainda não testados em QTEs ou chefes.",
       "source_text": {
@@ -8482,7 +8482,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/sethlikepie/Gow2HD-Windows"
       }
     },
@@ -8492,7 +8492,7 @@
       "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64 e GPU com Direct3D 12 ou Vulkan. O upstream estima 1,5 GB para ferramentas e ambos os jogos.",
-      "installation": "Abra o launcher oficial e indique sua imagem de Chains of Olympus (UCUS98653). A imagem europeia UCES00842 tem suporte em prévia.",
+      "installation": "Selecione sua ISO ou CHD original PSP USA UCUS98653. O AllFix verifica o launcher oficial 1.6.0, prepara as ferramentas portateis e executa o build oficial somente deste jogo. A midia e copiada sem alterar o original; jogos e saves ficam separados. As edicoes europeias ainda sao preview upstream e nao fazem parte deste perfil.",
       "build": "O launcher compila localmente o alvo COO a partir da sua mídia. A instalação pode ser feita apenas para este título.",
       "general": "Preview. O autor documenta passagens automatizadas pelos níveis, mas ainda não homologou a campanha completa. Há relato de falha no segundo chefe em uma versão anterior.",
       "source_text": {
@@ -8541,7 +8541,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Este perfil usa a edição americana; as edições europeias continuam em prévia no upstream.",
         "official_repository": "https://github.com/DrummingBird1/gow-psp-recomp"
       }
     },
@@ -8551,7 +8551,7 @@
       "source_url": "https://github.com/DrummingBird1/gow-psp-recomp/releases/tag/v1.6.0",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64 e GPU com Direct3D 12 ou Vulkan. Cenas mais pesadas podem exigir o preset leve em CPUs antigas.",
-      "installation": "Abra o launcher e indique sua imagem de Ghost of Sparta (UCUS98737). As edições europeias UCES01401 e UCES01473 estão em prévia.",
+      "installation": "Selecione sua ISO ou CHD original PSP USA UCUS98737. O AllFix verifica o launcher oficial 1.6.0, prepara as ferramentas portateis e executa o build oficial somente deste jogo. A midia e copiada sem alterar o original; jogos e saves ficam separados. As edicoes europeias ainda sao preview upstream e nao fazem parte deste perfil.",
       "build": "O launcher oficial compila o alvo GOS. É possível instalar apenas este título.",
       "general": "Preview. O rastreador registra cinemáticas lentas na v1.6.0 e problemas de progressão na batalha do vórtice em versões anteriores.",
       "source_text": {
@@ -8600,7 +8600,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial. Este perfil usa a edição americana; as edições europeias continuam em prévia no upstream.",
         "official_repository": "https://github.com/DrummingBird1/gow-psp-recomp"
       }
     },
@@ -8610,7 +8610,7 @@
       "source_url": "https://github.com/Vnnc1/gow-native-pc/releases/tag/v0.6.1",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, GPU OpenGL 4.3 com suporte à barreira de textura, 8 GB de RAM (16 GB recomendados na compilação).",
-      "installation": "Use gow-native-pc-setup.exe ou o ZIP Windows e selecione a ISO própria NTSC-U SCUS-97399 ou edição compatível indicada no guia.",
+      "installation": "Selecione sua mídia americana SCUS-97399. O All-Fix executa o pipeline oficial Vnnc1, incluindo as otimizações padrão e o launcher completo. Escolha uma raiz curta de instalação (por exemplo C:\\Jogos): o BuildRoot oficial aceita até 40 caracteres. Nenhum jogo está incluído.",
       "build": "O launcher oficial gera e compila o código a partir do disco. A versão 0.6.1 inclui um perfil PGO para o build.",
       "general": "60 FPS depende da cena e do hardware. A versão 0.6.1 registra correções para falhas nas cinemáticas e minijogos.",
       "source_text": {
@@ -8659,7 +8659,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/Vnnc1/gow-native-pc"
       }
     },
@@ -8669,7 +8669,7 @@
       "source_url": "https://github.com/YYOzcan/Tobiichi-Port/blob/471c83180a8df575cff4abd3fae6c043b5096925/README.md",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64, CPU com AVX2, OpenGL 4.3, 8 GB de RAM (16 GB recomendados na compilação).",
-      "installation": "Use a imagem própria NTSC-U SCUS-97399. No Windows, rode o instalador de ferramentas e o script oficial de instalação incluído nas fontes.",
+      "installation": "Selecione sua ISO SCUS-97399. O instalador oficial Tobiichi extrai, recompila, prepara Qt, executa a otimização inicial e cria os atalhos. Requer Python 3 com pip; as ferramentas Microsoft usam o aceite de termos do All-Fix. Nenhum jogo está incluído.",
       "build": "O procedimento documenta dependências, extração, geração C++ e compilação local pelo instalar.cmd. A página de releases estava vazia.",
       "general": "A primeira compilação pode levar 30 a 90 minutos. A instalação das ferramentas do autor pode pedir privilégio de administrador.",
       "source_text": {
@@ -8718,7 +8718,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/YYOzcan/Tobiichi-Port"
       }
     },
@@ -8728,7 +8728,7 @@
       "source_url": "https://github.com/otavix010/god-of-war-pc/blob/e8b46370ec196c27c459d06c0f01db8809bccf4b/README.md",
       "verified_at": "2026-11-28",
       "system": "Windows 10 ou 11 x64 e GPU com OpenGL 3.3. Requer Visual Studio 2022 Build Tools com C++ e CMake. O gerador oferece SSE4 ou AVX2 conforme a CPU.",
-      "installation": "No Otavix Launcher, selecione a sua ISO NTSC-U SCUS-97399. O repositório também oferece o caminho gerar.cmd e jogar.cmd.",
+      "installation": "Selecione sua ISO original americana SCUS-97399. O All-Fix executa gerar.ps1 e usa jogar.cmd do próprio projeto. Escolha uma pasta sem espaços. A ISO permanece no local original e precisa continuar disponível para jogar.",
       "build": "Usa o motor publicado pelo mantenedor e recompila localmente o código do jogo. A versão de runtime e os requisitos de geração são listados no changelog.",
       "general": "Beta. O desempenho medido varia com a CPU e a cena. O registro de desempenho upstream cobre o começo da campanha.",
       "source_text": {
@@ -8777,7 +8777,7 @@
             "scope": "upstream_external"
           }
         ],
-        "notice_pt": "Instalação pelo procedimento oficial do projeto. A integração ao GetAll está pendente.",
+        "notice_pt": "Integração experimental disponível no GetAll 1.5.79, com AllFix SDK 1.5.73, pelo procedimento oficial.",
         "official_repository": "https://github.com/otavix010/god-of-war-pc"
       }
     }

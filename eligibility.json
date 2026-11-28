@@ -15028,8 +15028,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.1.39.6"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "bt3-recomp": {
       "project_id": "bt3-recomp",
@@ -15065,8 +15072,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "build-e22a34b"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "dbz-budokai-3-hd-collection": {
       "project_id": "dbz-budokai-3-hd-collection",
@@ -15117,8 +15131,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v1.5.7.1"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "naruto-rise-recomp": {
       "project_id": "naruto-rise-recomp",
@@ -15169,8 +15190,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.4.2-beta"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "broken-bond-recomp": {
       "project_id": "broken-bond-recomp",
@@ -15221,8 +15249,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.2.0-beta"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "naruto-storm-generations-port-nativo": {
       "project_id": "naruto-storm-generations-port-nativo",
@@ -15273,8 +15308,15 @@
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação.",
         "O mantenedor declara a fonte do port fechada. A revisão identificou as origens declaradas das ferramentas e verificou a integridade do ZIP Windows oficial."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.3.5"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "clashofninja-recomp-naruto2": {
       "project_id": "clashofninja-recomp-naruto2",
@@ -15325,8 +15367,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v1.7.2"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow-ascension-pc-otavix": {
       "project_id": "gow-ascension-pc-otavix",
@@ -15362,8 +15411,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "build-1202db2"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow-ascension-recomp": {
       "project_id": "gow-ascension-recomp",
@@ -15414,8 +15470,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.2.0"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow2hd-windows": {
       "project_id": "gow2hd-windows",
@@ -15466,8 +15529,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "build-2da08f3"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow-psp-recomp-chains-of-olympus": {
       "project_id": "gow-psp-recomp-chains-of-olympus",
@@ -15518,8 +15588,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v1.6.0"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow-psp-recomp-ghost-of-sparta": {
       "project_id": "gow-psp-recomp-ghost-of-sparta",
@@ -15570,8 +15647,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v1.6.0"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "gow-native-pc-vnnc1": {
       "project_id": "gow-native-pc-vnnc1",
@@ -15622,8 +15706,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "v0.6.1"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "tobiichi-port": {
       "project_id": "tobiichi-port",
@@ -15659,8 +15750,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "build-471c831"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     },
     "god-of-war-pc-otavix": {
       "project_id": "god-of-war-pc-otavix",
@@ -15696,8 +15794,15 @@
       "review_limits": [
         "Revisão documental. Instalação e gameplay com mídia original pelo All-Fix aguardam homologação."
       ],
-      "automation_catalog_state": "temporarily_unavailable",
-      "automation_contract_tags": []
+      "automation_catalog_state": "available_contract",
+      "automation_contract_tags": [
+        "build-e8b4637"
+      ],
+      "automation_continuation": {
+        "reviewed_at": "2026-11-28",
+        "assessment": "Official installation integration implemented under a closed SDK 1.5.73 contract. Package, parser, tool and negative-media checks are recorded separately from original-media installation, first boot and gameplay.",
+        "record": "docs/audits/catalog-additions-20261128/INTEGRACOES.md"
+      }
     }
   }
 }
