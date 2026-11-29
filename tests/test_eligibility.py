@@ -25,6 +25,16 @@ def reviewed():
 
 
 class AdmissionTests(unittest.TestCase):
+    def test_backfill_missing_release_date_then_preserve_it(self):
+        previous = {"games": [{"id": "game", "added_at": "2026-11-22"}]}
+        dated = copy.deepcopy(previous)
+        dated["games"][0]["release_date"] = "1998-11-21"
+        validate_addition_history(dated, previous)
+        previous["games"][0]["release_date"] = None
+        validate_addition_history(dated, previous)
+        with self.assertRaisesRegex(ValueError, "preserve a data de lançamento"):
+            validate_addition_history(previous, dated)
+
     def test_build_readme_release_and_fixture_are_not_gameplay(self):
         for kind in ("readme", "release_exists", "build_success", "title_screen", "synthetic_test"):
             record = reviewed()
@@ -97,6 +107,26 @@ class AdmissionTests(unittest.TestCase):
         archive["projects"]["port"]["project"].pop("name")
         with self.assertRaisesRegex(ValueError, "complete excluded project"):
             validate_archival_history(revised, archive, original)
+
+    def test_archive_can_preserve_both_public_and_development_snapshots(self):
+        game = {"id": "game", "name": "Original game"}
+        project = {"id": "port", "name": "Original port"}
+        original = {"games": [{**game, "projects": [project]}]}
+        revised = {"games": []}
+        archive = {"projects": {"port": {
+            "game_id": "game",
+            "game": {**game, "release_date": "1998-11-21"},
+            "project": {**project, "added_at": "2026-11-22"},
+            "previous_public_snapshot": {"game": game, "project": project},
+        }}}
+        validate_archival_history(revised, archive, original)
+
+        altered = copy.deepcopy(archive)
+        altered["projects"]["port"]["previous_public_snapshot"]["project"]["name"] = "Changed"
+        with self.assertRaisesRegex(ValueError, "complete excluded project"):
+            validate_archival_history(revised, altered, original)
+        with self.assertRaisesRegex(ValueError, "previous_public_snapshot"):
+            validate_archival_history(revised, altered, revised, archive)
 
     def test_game_history_and_project_association_cannot_disappear(self):
         original = {"games": [{"id": "game", "release_date": "1998-11-21",

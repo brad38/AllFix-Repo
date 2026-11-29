@@ -18,6 +18,7 @@ on:
       - .github/workflows/validate-catalog.yml
   push:
     branches:
+      - main
       - 'work/catalog-eligibility-*'
       - 'work/catalog-release-index'
       - work/catalog-addon-additions-20261128

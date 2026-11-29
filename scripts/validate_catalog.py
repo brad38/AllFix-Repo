@@ -104,8 +104,9 @@ def validate_addition_history(catalog: dict, base: dict) -> None:
     old_games = {g["id"]: g for g in base["games"]}
     for game in catalog["games"]:
         previous_game = old_games.get(game["id"])
-        if previous_game is not None:
-            require(game.get("release_date") == previous_game.get("release_date"),
+        previous_date = previous_game.get("release_date") if previous_game is not None else None
+        if previous_date is not None:
+            require(game.get("release_date") == previous_date,
                     f"{game['id']}: preserve a data de lançamento existente")
 
 
@@ -127,9 +128,12 @@ def validate_archival_history(catalog: dict, excluded: dict, base: dict,
                 continue
             require(pid in archived, f"{pid}: removed project missing from exclusion register")
             record = archived[pid]
-            require(record.get("project") == project,
+            snapshot = record
+            if (record.get("project"), record.get("game")) != (project, old_game):
+                snapshot = record.get("previous_public_snapshot", record)
+            require(snapshot.get("project") == project,
                     f"{pid}: preserve the complete excluded project snapshot")
-            require(record.get("game_id") == game["id"] and record.get("game") == old_game,
+            require(record.get("game_id") == game["id"] and snapshot.get("game") == old_game,
                     f"{pid}: preserve the complete excluded game snapshot")
 
     for pid, previous in (previous_excluded or {}).get("projects", {}).items():
@@ -147,6 +151,9 @@ def validate_archival_history(catalog: dict, excluded: dict, base: dict,
         for key in ("project", "game", "game_id", "requirements", "about"):
             require(archived[pid].get(key) == previous.get(key),
                     f"{pid}: preserve existing archived {key} metadata")
+        if "previous_public_snapshot" in previous:
+            require(archived[pid].get("previous_public_snapshot") == previous["previous_public_snapshot"],
+                    f"{pid}: preserve existing archived previous_public_snapshot metadata")
 
 
 

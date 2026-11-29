@@ -149,6 +149,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "dr-mario-64",
+          "title": "Dr. Mario 64",
+          "platform_group": "Nintendo 64",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/c3884b938f2ccc63708d922671c5ea23.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/3a0d1535e1f1929f76f28f007a57584c.jpg",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "drmario64-recomp",
+          "source": {
+            "url": "https://github.com/AngheloAlf/drmario64_recomp",
+            "provider": "github",
+            "github_repository": "AngheloAlf/drmario64_recomp",
+            "releases_url": "https://github.com/AngheloAlf/drmario64_recomp/releases"
+          },
+          "fallback_name": "drmario64_recomp",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "gga64recomp": {
@@ -315,6 +340,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "goemon-s-great-adventure",
+          "title": "Goemon's Great Adventure",
+          "platform_group": "Nintendo 64",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/69b717a1d64f62465d96885dcaf9a77d.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/889e24afeec5410f5a52d1ed9e09fba0.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "gga64recomp",
+          "source": {
+            "url": "https://github.com/StopSine/GGA64Recomp",
+            "provider": "github",
+            "github_repository": "StopSine/GGA64Recomp",
+            "releases_url": "https://github.com/StopSine/GGA64Recomp/releases"
+          },
+          "fallback_name": "GGA64Recomp",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "wind-waker-recomp": {
@@ -464,6 +514,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "the-legend-of-zelda-the-wind-waker",
+          "title": "The Legend of Zelda: The Wind Waker",
+          "platform_group": "GameCube",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/304678bd2a45713cc7bfcb1a9e19c8e4.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/3afa7b5aa70fc9e1f9e1464cc636e5bd.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "wind-waker-recomp",
+          "source": {
+            "url": "https://github.com/elliotttate/Wind-Waker-Recomp",
+            "provider": "github",
+            "github_repository": "elliotttate/Wind-Waker-Recomp",
+            "releases_url": "https://github.com/elliotttate/Wind-Waker-Recomp/releases"
+          },
+          "fallback_name": "Wind-Waker-Recomp",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "twilight-princess-courage-reborn": {
@@ -609,6 +684,31 @@
           "description_source_url": null,
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
+        }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "the-legend-of-zelda-twilight-princess",
+          "title": "The Legend of Zelda: Twilight Princess",
+          "platform_group": "GameCube",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/36d6a670240681fbbf69cbba0c9065ce.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/581c81b11afa90b13a0649c5af9ac4bb.jpg",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "twilight-princess-courage-reborn",
+          "source": {
+            "url": "https://www.pcgamer.com/games/action/zelda-twilight-princess-pc-port-inches-closer-to-release-with-new-showcase-video-and-modders-have-already-added-linkle-into-the-game/",
+            "provider": "external",
+            "github_repository": null,
+            "releases_url": null
+          },
+          "fallback_name": "Twilight Princess: Courage Reborn",
+          "windows": {
+            "installation_enabled": false
+          }
         }
       }
     },
@@ -763,6 +863,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "metroid-prime",
+          "title": "Metroid Prime",
+          "platform_group": "GameCube",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/0327d825efc9703e56afaa2e9e1cef9e.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/43a1b6e30d834c57456f0f6f727026b8.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "metaforce",
+          "source": {
+            "url": "https://github.com/AxioDL/metaforce",
+            "provider": "github",
+            "github_repository": "AxioDL/metaforce",
+            "releases_url": null
+          },
+          "fallback_name": "Metaforce",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "doldecomp-mkdd-decompilacao-base": {
@@ -896,6 +1021,31 @@
           "description_source_url": null,
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
+        }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "mario-kart-double-dash",
+          "title": "Mario Kart: Double Dash!!",
+          "platform_group": "GameCube",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/c22ad3828656e72b71489a0e3b20df58.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/8410d493ab02b59ce1f6b4803d9dbb38.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "doldecomp-mkdd-decompilacao-base",
+          "source": {
+            "url": "https://github.com/doldecomp/mkdd",
+            "provider": "github",
+            "github_repository": "doldecomp/mkdd",
+            "releases_url": "https://github.com/doldecomp/mkdd/releases"
+          },
+          "fallback_name": "doldecomp/mkdd (Decompilação-base)",
+          "windows": {
+            "installation_enabled": false
+          }
         }
       }
     },
@@ -1039,6 +1189,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "the-legend-of-zelda-the-minish-cap",
+          "title": "The Legend of Zelda: The Minish Cap",
+          "platform_group": "Game Boy Advance",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/a687f78b9842c87225e74921765feb1b.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/3683c77437ca00b55864049ba7f51124.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "tmc-decompilacao-base",
+          "source": {
+            "url": "https://github.com/zeldaret/tmc",
+            "provider": "github",
+            "github_repository": "zeldaret/tmc",
+            "releases_url": "https://github.com/zeldaret/tmc/releases"
+          },
+          "fallback_name": "tmc (Decompilação-base)",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "mml1-megaman-legends-decomp": {
@@ -1180,6 +1355,31 @@
           "description_source_url": null,
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
+        }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "mega-man-legends-rockman-dash",
+          "title": "Mega Man Legends / Rockman DASH",
+          "platform_group": "PlayStation 1",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/de46b308829039baf89d3f4aee7e22a9.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/5d6d0cae2ebed7f09d27cb0482f6875d.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "mml1-megaman-legends-decomp",
+          "source": {
+            "url": "https://github.com/ChrisNonyminus/mml1",
+            "provider": "github",
+            "github_repository": "ChrisNonyminus/mml1",
+            "releases_url": "https://github.com/ChrisNonyminus/mml1/releases"
+          },
+          "fallback_name": "mml1 (Megaman Legends Decomp)",
+          "windows": {
+            "installation_enabled": false
+          }
         }
       }
     },
@@ -1342,6 +1542,31 @@
           "description_source_url": null,
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
+        }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "sonic-the-hedgehog-1-2-2013",
+          "title": "Sonic the Hedgehog 1 & 2 (2013)",
+          "platform_group": "Android",
+          "category": null,
+          "cover": null,
+          "banner": null,
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "sonic-1-forever-sonic-2-absolute",
+          "source": {
+            "url": "https://teamforeverdev.github.io/projects.html",
+            "provider": "external",
+            "github_repository": null,
+            "releases_url": null
+          },
+          "fallback_name": "Sonic 1 Forever & Sonic 2 Absolute",
+          "windows": {
+            "installation_enabled": false
+          }
         }
       }
     },
@@ -1652,6 +1877,31 @@
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
         }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "spider-man-edge-of-time",
+          "title": "Spider-Man: Edge of Time",
+          "platform_group": "Xbox 360",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/61c6ddc8fa35f40c7eb51fc06d66499a.png",
+          "banner": "https://cdn2.steamgriddb.com/hero/332da72e6fc156f0340836378416136c.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "project-2099",
+          "source": {
+            "url": "https://github.com/GenryTheFox0/Project-2099",
+            "provider": "github",
+            "github_repository": "GenryTheFox0/Project-2099",
+            "releases_url": "https://github.com/GenryTheFox0/Project-2099/releases"
+          },
+          "fallback_name": "Project 2099",
+          "windows": {
+            "installation_enabled": false
+          }
+        }
       }
     },
     "burnout3-recomp": {
@@ -1858,6 +2108,31 @@
           "description_source_url": null,
           "review_status": "reviewed_pt_br",
           "description_type": "resumo_editorial_do_jogo"
+        }
+      },
+      "previous_public_snapshot": {
+        "game": {
+          "id": "burnout-3-takedown",
+          "title": "Burnout 3: Takedown",
+          "platform_group": "Xbox Original",
+          "category": null,
+          "cover": "https://cdn2.steamgriddb.com/grid/3b74f65970cf0bf9f29190c0d6b50bf3.jpg",
+          "banner": "https://cdn2.steamgriddb.com/hero/0b61e0b51eb2377cb824c8bb24dab3c0.png",
+          "screenshots": [],
+          "featured": false
+        },
+        "project": {
+          "id": "burnout3-recomp",
+          "source": {
+            "url": "https://github.com/sp00nznet/burnout3",
+            "provider": "github",
+            "github_repository": "sp00nznet/burnout3",
+            "releases_url": "https://github.com/sp00nznet/burnout3/releases"
+          },
+          "fallback_name": "Burnout 3 Recomp",
+          "windows": {
+            "installation_enabled": false
+          }
         }
       }
     }

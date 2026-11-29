@@ -12,7 +12,7 @@ Ao adicionar ou trocar um projeto, atualize o catálogo e os documentos compleme
 
 As referências legadas registradas em `release-preview-refs.json` têm manifestos separados em `release-previews/<commit>/releases.json`. O coletor usa os jogos e as fontes do catálogo daquele commit. Para uma nova prévia, fixe um commit que tenha o catálogo e o seu índice publicados juntos. O Desktop confere o hash do catálogo nesse modo.
 
-A branch `work/catalog-release-index` serve para homologação antes de incorporar a automação à branch pública. O Desktop compilado com `-p:StoreCatalogChannel=development` usa essa branch. O build padrão usa `main`.
+A Loja distribuída usa a branch pública `main` para catálogo, versões, históricos e armazenamento. Na homologação local, `-p:StoreCatalogChannel=development` seleciona `work/catalog-release-index`. Use o build padrão para a distribuição.
 
 ## Verificação
 

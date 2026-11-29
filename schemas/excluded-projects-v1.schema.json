@@ -50,6 +50,15 @@
           },
           "about": {
             "type": "object"
+          },
+          "previous_public_snapshot": {
+            "type": "object",
+            "required": ["project", "game"],
+            "properties": {
+              "project": { "type": "object", "required": ["id", "source"] },
+              "game": { "type": "object", "required": ["id"] }
+            },
+            "additionalProperties": false
           }
         },
         "additionalProperties": true
