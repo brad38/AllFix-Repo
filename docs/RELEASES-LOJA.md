@@ -8,6 +8,8 @@ A rotina roda na hora 17 de cada hora na branch padrão, ao receber alterações
 
 Ao adicionar ou trocar um projeto, atualize o catálogo e os documentos complementares como de costume. A rotina publica os metadados. Enquanto ela roda, o Desktop cruza o ID do jogo, o ID do projeto e a origem para continuar utilizando as entradas compatíveis. Projetos novos ou com origem alterada aguardam a publicação do novo índice.
 
+A rotina de capas e banners publica o catálogo e o hash correspondente em `releases.json` no mesmo commit. Ela só reaproveita o índice se todos os pares de projeto e origem continuarem iguais.
+
 ## Prévia
 
 As referências legadas registradas em `release-preview-refs.json` têm manifestos separados em `release-previews/<commit>/releases.json`. O coletor usa os jogos e as fontes do catálogo daquele commit. Para uma nova prévia, fixe um commit que tenha o catálogo e o seu índice publicados juntos. O Desktop confere o hash do catálogo nesse modo.

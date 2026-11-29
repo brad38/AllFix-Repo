@@ -348,16 +348,33 @@ def validate(path, projects, ref, catalog_hash, root):
                     raise ValueError(f"Invalid official asset: {repo}/{tag}")
 
 
+def align_catalog(root, catalog):
+    """Pair a presentation-only catalog change with the existing release metadata."""
+    path = index_path(root, "")
+    current = read(path)
+    projects = source_map(json.loads(catalog))
+    if current is None or current["projects"] != projects:
+        raise ValueError("Collect releases before publishing a catalog with different project sources")
+    validate(path, projects, None, current["catalog_sha256"], root)
+    current["catalog_sha256"] = fingerprint(catalog)
+    write(path, current)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument("--http-cache", type=Path)
     parser.add_argument("--seed", action="store_true", help="Generate an honest pending snapshot without calling project APIs")
     parser.add_argument("--validate", action="store_true")
+    parser.add_argument("--align-catalog", action="store_true",
+                        help="Update the catalog hash without querying sources when the project mapping is unchanged")
     parser.add_argument("--allow-pending-catalog", action="store_true")
     args = parser.parse_args()
     root = args.root
     catalog = (root / "catalog.json").read_bytes().replace(b"\r\n", b"\n")
+    if args.align_catalog:
+        align_catalog(root, catalog)
+        return
     refs = read(root / "release-preview-refs.json", [])
     if any(not isinstance(ref, str) or not REF.fullmatch(ref) for ref in refs):
         parser.error("Invalid preview ref")

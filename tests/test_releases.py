@@ -37,6 +37,27 @@ def releases(repo, numbers):
 
 
 class ReleaseIndexTest(unittest.TestCase):
+    def test_catalog_artwork_refresh_reuses_release_data_only_with_same_sources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            body = catalog(("game", [("port", "org/repo")]))
+            path = root / "releases.json"
+            server = Source({"org/repo": releases("org/repo", range(1, 12))})
+            index.collect(root, body, {}, server)
+            old = index.read(path)
+            changed = json.loads(body)
+            changed["games"][0]["cover"] = "https://example.org/cover.png"
+            artwork = index.encode(changed)
+            index.align_catalog(root, artwork)
+            updated = index.read(path)
+            self.assertEqual(updated, dict(old, catalog_sha256=index.fingerprint(artwork)))
+            self.assertEqual(server.calls, ["org/repo"])
+
+            changed["games"][0]["projects"][0]["source"]["github_repository"] = "org/other"
+            with self.assertRaisesRegex(ValueError, "different project sources"):
+                index.align_catalog(root, index.encode(changed))
+            self.assertEqual(index.read(path), updated)
+
     def test_shared_sources_new_game_new_project_release_and_old_tag(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
